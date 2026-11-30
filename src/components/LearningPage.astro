@@ -19,7 +19,8 @@ const copy = lang === "zh"
   : { title: "Learning Journal", description: "My notes on financial markets, corporate finance, and accounting, with historical cases, practice exercises, and bilingual terminology.", back: "Back to the learning journal" };
 const topics = {
   "accounting-fundamentals": lang === "zh" ? "會計基礎" : "Accounting Fundamentals",
-  "monetary-policy": lang === "zh" ? "貨幣政策與市場反應" : "Monetary Policy and Market Reactions"
+  "monetary-policy": lang === "zh" ? "貨幣政策與市場反應" : "Monetary Policy and Market Reactions",
+  "risk-and-return": lang === "zh" ? "報酬與風險" : "Risk and Return"
 } satisfies Record<CollectionEntry<"learning">["data"]["topic"], string>;
 const entries = entry ? [] : sortByDateDesc(byLang(await getCollection("learning"), lang));
 const rendered = entry ? await render(entry) : undefined;
@@ -49,12 +50,24 @@ const Content = rendered?.Content;
       {Object.entries(topics).map(([topic, label]) => {
         const notes = entries.filter((note) => note.data.topic === topic);
         return notes.length > 0 && (
-          <section aria-labelledby={topic}>
+          <section class="learning-topic" aria-labelledby={topic}>
             <h2 id={topic}>{label}</h2>
-            <ContentList entries={notes} />
+            <ContentList entries={notes.map((note) => ({
+              ...note,
+              data: {
+                ...note.data,
+                title: note.data.title.replace(/^(?:D\d+|Week\s+\d+(?:\s+(?:延伸|follow-up))?)\s*[｜|]\s*/i, ""),
+              },
+            }))} />
           </section>
         );
       })}
     </div>
   </BaseLayout>
 )}
+
+<style>
+  .learning-topic + .learning-topic {
+    margin-top: 32px;
+  }
+</style>
