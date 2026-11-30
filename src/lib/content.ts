@@ -1,7 +1,7 @@
-import type { CollectionEntry } from "astro:content";
 import type { Lang } from "@/data/site";
 
-type AnyEntry = CollectionEntry<"trends">;
+type DatedEntry = { id: string; data: { date: Date } };
+type LocalizedEntry = { data: { lang?: Lang } };
 
 type TranslationEntry = {
   id: string;
@@ -12,7 +12,7 @@ type TranslationEntry = {
   };
 };
 
-export function sortByDateDesc<T extends AnyEntry>(entries: T[]) {
+export function sortByDateDesc<T extends DatedEntry>(entries: T[]) {
   return entries.sort(
     (a, b) =>
       b.data.date.valueOf() - a.data.date.valueOf() ||
@@ -20,15 +20,15 @@ export function sortByDateDesc<T extends AnyEntry>(entries: T[]) {
   );
 }
 
-export function latest<T extends AnyEntry>(entries: T[], count = 1) {
+export function latest<T extends DatedEntry>(entries: T[], count = 1) {
   return sortByDateDesc([...entries]).slice(0, count);
 }
 
-export function byLang<T extends AnyEntry>(entries: T[], lang: Lang) {
+export function byLang<T extends LocalizedEntry>(entries: T[], lang: Lang) {
   return entries.filter((entry) => entryLang(entry) === lang);
 }
 
-export function entryLang(entry: { data: { lang?: Lang } }): Lang {
+export function entryLang(entry: LocalizedEntry): Lang {
   return entry.data.lang ?? "zh";
 }
 

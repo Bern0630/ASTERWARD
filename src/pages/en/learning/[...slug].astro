@@ -1,0 +1,10 @@
+---
+import LearningPage from "@/components/LearningPage.astro";
+import { learningPaths } from "@/lib/learning";
+
+export function getStaticPaths() {
+  return learningPaths("en");
+}
+---
+
+<LearningPage {...Astro.props} lang="en" />

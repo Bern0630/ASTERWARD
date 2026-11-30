@@ -22,6 +22,14 @@ const trends = defineCollection({
   })
 });
 
+const learning = defineCollection({
+  loader: glob({ base: "./src/content/learning", pattern: "**/*.{md,mdx}" }),
+  schema: baseSchema.omit({ type: true }).extend({
+    topic: z.enum(["accounting-fundamentals", "monetary-policy"])
+  })
+});
+
 export const collections = {
-  trends
+  trends,
+  learning
 };

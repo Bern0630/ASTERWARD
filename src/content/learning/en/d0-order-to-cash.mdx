@@ -1,0 +1,48 @@
+---
+title: "D0 | From Order to Cash"
+date: 2026-11-30
+summary: "A simulated NT$50,000 sale shows when revenue is recognized, when cash reaches the bank, and how the receipt is applied to an invoice."
+topic: accounting-fundamentals
+tags: ["Order to Cash", "Revenue Recognition", "Accounts Receivable", "Cash Application"]
+lang: en
+translationKey: d0-order-to-cash
+---
+
+import LearningFlow from "@/components/LearningFlow.astro";
+
+## Learning notes
+
+On my first pass through the exercise, I put sales revenue on the day the company took the order. When I redid the flow, I tracked three dates: when the customer placed the order, when the seller fulfilled it, and when the money reached the bank. That made it easier to see why a company could report revenue and still be waiting for the customer to pay at month-end.
+
+## Simulated workflow | A Taiwanese parts supplier
+
+The supplier takes an order for NT$50,000. In this example, it fulfills its obligation and gains an unconditional right to payment when the customer accepts delivery. Taxes and fees are excluded.
+
+<LearningFlow steps={[
+  { title: "November 28 | Record the order", evidence: "The customer order records the items, price, and payment terms." },
+  { title: "December 3 | Deliver the goods and obtain acceptance", evidence: "The acceptance record supports the delivery date. The supplier records NT$50,000 in sales revenue and accounts receivable." },
+  { title: "Issue the invoice", evidence: "The invoice records the amount due and the payment deadline. Its number helps identify the invoice when the customer pays." },
+  { title: "December 20 | Confirm the bank credit", evidence: "The supplier checks its own bank transaction record for the NT$50,000 credit. The customer's transfer screenshot from the previous day helps trace the payment." },
+  { title: "Apply the receipt to the invoice", evidence: "The cash application record shows how the payment cleared the outstanding invoice balance." }
+]} />
+
+## A sale and a payment in different months
+
+Suppose a U.S. equipment supplier completes delivery on December 28 and gains an unconditional right to USD 3,000. The customer pays in full on January 5. Each financial statement shows a different part of the transaction.
+
+| Financial statement | What it shows |
+| --- | --- |
+| Income statement | USD 3,000 in sales revenue in December. |
+| Balance sheet | A USD 3,000 receivable on December 31. When the customer pays in January, cash increases and the receivable is cleared. |
+| Statement of cash flows | A USD 3,000 operating cash inflow in January. |
+
+## Accounting terminology
+
+| Topic | English | 中文 | Meaning in the exercise |
+| --- | --- | --- | --- |
+| Business processes | Order to cash (O2C) | 訂單到收款 | The workflow from accepting an order through collecting and applying payment. |
+| Financial accounting | Revenue recognition | 收入認列 | Determining when and at what amount to record revenue. |
+| Financial accounting | Accounts receivable (AR) | 應收帳款 | An outstanding amount the seller has an unconditional right to collect. |
+| Cash and settlement | Cash application | 收款核銷 | Matching a receipt to an open invoice and reducing its outstanding balance. |
+
+Both cases are simulated. For the accounting concepts, see the IFRS Foundation's summaries of [IFRS 15 Revenue from Contracts with Customers](https://www.ifrs.org/issued-standards/list-of-standards/ifrs-15-revenue-from-contracts-with-customers/) and [IAS 7 Statement of Cash Flows](https://www.ifrs.org/issued-standards/list-of-standards/ias-7-statement-of-cash-flows/).

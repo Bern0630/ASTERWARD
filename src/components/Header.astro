@@ -16,7 +16,8 @@ const currentPath = basePath && Astro.url.pathname.startsWith(basePath)
 const navItems = NAV_ITEMS[lang];
 const currentWithoutEnglishPrefix = currentPath.startsWith("/en") ? currentPath.slice(3) || "/" : currentPath;
 const languageTarget = alternateUrl ?? localizedPath(currentWithoutEnglishPrefix, lang === "zh" ? "en" : "zh");
-const isArticlePath = /^\/(?:en\/)?trends\/[^/]+\/?$/.test(currentPath);
+const isArticlePath = /^\/(?:en\/)?(?:trends|learning)\/[^/]+\/?$/.test(currentPath);
+const languageLabel = lang === "zh" ? "English" : "繁體中文";
 const showLanguageLink = Boolean(alternateUrl) || !isArticlePath;
 ---
 
@@ -43,7 +44,7 @@ const showLanguageLink = Boolean(alternateUrl) || !isArticlePath;
       }
       {
         showLanguageLink && (
-          <a class="language-link" href={withBase(languageTarget)} aria-label="Switch language">
+          <a class="language-link" href={withBase(languageTarget)} aria-label={languageLabel}>
             {lang === "zh" ? "EN" : "中文"}
           </a>
         )
@@ -65,6 +66,7 @@ const showLanguageLink = Boolean(alternateUrl) || !isArticlePath;
             <a href={withBase(localizedPath(item.href, lang))}>{item.label}</a>
           ))
         }
+        {showLanguageLink && <a href={withBase(languageTarget)}>{languageLabel}</a>}
         {
           showLanguageLink && (
             <a class="language-link" href={withBase(languageTarget)}>

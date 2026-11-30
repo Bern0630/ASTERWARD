@@ -18,6 +18,15 @@ src/content/trends/
 
 The previous `briefs`, `crossignal`, `second-order`, and `deep-dives` collections and routes are paused. Their source files remain under `OLD_VERSION/`; do not move them back into the active site unless an archived article is intentionally republished after editorial review.
 
+## 專案文件位置
+
+- [網站文章](src/content/trends/)｜中文正文與 `en/` 英文版本。
+- [研究素材](research-inputs/)｜研究輸入、[文章草稿](research-inputs/drafts/)與[期貨研究原型](research-inputs/futures-research-lab/futures_research_lab_v01.zip)。
+- [研究筆記](research-notes/)｜供內部查核的來源及證據紀錄。
+- [IG 社群素材](IG_Sharing/)｜貼文圖檔與壓縮包，[品牌圖檔](IG_Sharing/brand/)集中在 `brand/`。
+- [開發文件](docs/superpowers/)｜網站的設計規格與實作計畫。
+- [舊版存檔](OLD_VERSION/)｜改版前的文章、模板與網站程式。
+
 ## Architecture
 
 - Astro

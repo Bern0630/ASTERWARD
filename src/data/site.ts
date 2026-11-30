@@ -34,10 +34,12 @@ export const SITE_COPY = {
 export const NAV_ITEMS = {
   zh: [
     { label: "研究", href: "/trends/" },
+    { label: "學習歷程", href: "/learning/" },
     { label: "關於", href: "/about/" }
   ],
   en: [
     { label: "Research", href: "/trends/" },
+    { label: "Learning Journal", href: "/learning/" },
     { label: "About", href: "/about/" }
   ]
 } satisfies Record<Lang, { label: string; href: string }[]>;

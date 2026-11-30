@@ -1,0 +1,60 @@
+---
+import { getCollection, render, type CollectionEntry } from "astro:content";
+import ContentList from "@/components/ContentList.astro";
+import ArticleLayout from "@/layouts/ArticleLayout.astro";
+import BaseLayout from "@/layouts/BaseLayout.astro";
+import type { Lang } from "@/data/site";
+import { byLang, localizedPath, sortByDateDesc } from "@/lib/content";
+import { withBase } from "@/lib/paths";
+
+interface Props {
+  lang: Lang;
+  entry?: CollectionEntry<"learning">;
+  alternateUrl?: string;
+}
+
+const { lang, entry, alternateUrl } = Astro.props;
+const copy = lang === "zh"
+  ? { title: "學習歷程", description: "我學習金融市場、企業財務與會計的筆記，包含歷史事件、模擬案例和中英術語。", back: "返回學習歷程" }
+  : { title: "Learning Journal", description: "My notes on financial markets, corporate finance, and accounting, with historical cases, practice exercises, and bilingual terminology.", back: "Back to the learning journal" };
+const topics = {
+  "accounting-fundamentals": lang === "zh" ? "會計基礎" : "Accounting Fundamentals",
+  "monetary-policy": lang === "zh" ? "貨幣政策與市場反應" : "Monetary Policy and Market Reactions"
+} satisfies Record<CollectionEntry<"learning">["data"]["topic"], string>;
+const entries = entry ? [] : sortByDateDesc(byLang(await getCollection("learning"), lang));
+const rendered = entry ? await render(entry) : undefined;
+const Content = rendered?.Content;
+---
+
+{entry && rendered && Content ? (
+  <ArticleLayout
+    title={entry.data.title}
+    date={entry.data.date}
+    summary={entry.data.summary}
+    tags={[topics[entry.data.topic], ...entry.data.tags]}
+    headings={rendered.headings}
+    lang={lang}
+    alternateUrl={alternateUrl}
+  >
+    <p><a href={withBase(localizedPath("/learning/", lang))}>{copy.back}</a></p>
+    <Content />
+  </ArticleLayout>
+) : (
+  <BaseLayout title={copy.title} description={copy.description} lang={lang} alternateUrl={alternateUrl}>
+    <section class="site-shell archive-header">
+      <h1>{copy.title}</h1>
+      <p>{copy.description}</p>
+    </section>
+    <div class="site-shell archive-list">
+      {Object.entries(topics).map(([topic, label]) => {
+        const notes = entries.filter((note) => note.data.topic === topic);
+        return notes.length > 0 && (
+          <section aria-labelledby={topic}>
+            <h2 id={topic}>{label}</h2>
+            <ContentList entries={notes} />
+          </section>
+        );
+      })}
+    </div>
+  </BaseLayout>
+)}
