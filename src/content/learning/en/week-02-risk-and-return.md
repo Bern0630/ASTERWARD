@@ -1,5 +1,5 @@
 ---
-title: "Week 02 | A higher return, but how far did it fall along the way?"
+title: "A higher return, but how far did it fall along the way?"
 date: 2026-11-30
 summary: "Two simulated ETF paths for practicing cumulative return, annualized return, and maximum drawdown."
 topic: risk-and-return

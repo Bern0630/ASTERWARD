@@ -3,7 +3,8 @@ import type { MarkdownHeading } from "astro";
 import Tags from "@/components/Tags.astro";
 import BaseLayout from "@/layouts/BaseLayout.astro";
 import { type Lang } from "@/data/site";
-import { formatDate } from "@/lib/content";
+import { formatDate, localizedPath } from "@/lib/content";
+import { withBase } from "@/lib/paths";
 
 interface Props {
   title: string;
@@ -16,6 +17,7 @@ interface Props {
   lang?: Lang;
   alternateUrl?: string;
   showResearchLabels?: boolean;
+  archive?: "trends" | "learning";
 }
 
 const {
@@ -29,7 +31,11 @@ const {
   lang = "zh",
   alternateUrl,
   showResearchLabels = false,
+  archive,
 } = Astro.props;
+const archiveLabel = archive === "learning"
+  ? (lang === "zh" ? "返回學習歷程" : "Back to the Learning Journal")
+  : (lang === "zh" ? "返回研究" : "Back to Research");
 const toc = headings.filter((heading) => heading.depth === 2 || heading.depth === 3);
 const legacySessionTitles = lang === "zh"
   ? ["台股盤前", "主要市場晚間更新"]
@@ -145,6 +151,14 @@ const tocEntries = toc.map((heading) => {
       <div class="article-body" data-brief-body>
         <slot />
       </div>
+      {archive && (
+        <div class="article-end">
+          <a class="article-return" href={withBase(localizedPath(`/${archive}/`, lang))}>
+            <span class="archive-icon" aria-hidden="true"></span>
+            <span>{archiveLabel}</span>
+          </a>
+        </div>
+      )}
     </div>
 
     {
@@ -281,3 +295,99 @@ const tocEntries = toc.map((heading) => {
     });
   </script>
 </BaseLayout>
+
+<style>
+  .article-end {
+    display: flex;
+    align-items: center;
+    gap: clamp(0.75rem, 3vw, 1.5rem);
+    margin-top: 2.75rem;
+  }
+
+  .article-end::after {
+    content: "";
+    flex: 1;
+    height: 1px;
+    background: linear-gradient(90deg, #78a6c880, transparent);
+  }
+
+  .article-return {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.85rem;
+    padding: 0.6rem 1.4rem 0.6rem 0.65rem;
+    min-height: 3.5rem;
+    border: 1px solid #78a6c899;
+    border-radius: 999px;
+    background: linear-gradient(120deg, #253d53, #131c29 72%);
+    box-shadow: inset 0 1px 0 #b9dfff26, 0 0 18px #78a6c822;
+    color: #f0f7ff;
+    font-weight: 700;
+    text-decoration: none;
+    transition: transform 180ms ease, box-shadow 220ms ease, border-color 220ms ease;
+  }
+
+  .article-return::before {
+    content: "";
+    position: absolute;
+    z-index: -1;
+    inset: 0;
+    background: linear-gradient(110deg, transparent 25%, #c4e8ff42 50%, transparent 75%);
+    transform: translateX(-110%);
+  }
+
+  .article-return:hover,
+  .article-return:focus-visible {
+    border-color: #b9e1ff;
+    box-shadow: inset 0 1px 0 #b9dfff45, 0 4px 24px #78a6c850;
+    transform: translateY(-2px);
+  }
+
+  .article-return:hover::before,
+  .article-return:focus-visible::before {
+    animation: archive-sheen 550ms ease-out;
+  }
+
+  .article-return:active {
+    transform: scale(0.98);
+  }
+
+  .article-return:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 4px;
+  }
+
+  .archive-icon {
+    width: 2rem;
+    height: 2rem;
+    flex: 0 0 auto;
+    border: 1px solid #b9e1ff80;
+    border-radius: 50%;
+    background:
+      linear-gradient(#152b3d, #152b3d) center 36% / 11px 2px no-repeat,
+      linear-gradient(#152b3d, #152b3d) center 52% / 11px 2px no-repeat,
+      linear-gradient(#152b3d, #152b3d) 43% 68% / 7px 2px no-repeat,
+      linear-gradient(145deg, #c3e5ff, #79abc9);
+  }
+
+  @keyframes archive-sheen {
+    to { transform: translateX(110%); }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .article-return,
+    .article-return:hover,
+    .article-return:focus-visible,
+    .article-return:active {
+      transition: none;
+      transform: none;
+    }
+
+    .article-return::before {
+      display: none;
+    }
+  }
+</style>

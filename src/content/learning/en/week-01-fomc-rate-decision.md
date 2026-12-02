@@ -1,5 +1,5 @@
 ---
-title: "Week 01 follow-up | Why did Treasury yields fall when the Fed raised rates?"
+title: "Why did Treasury yields fall when the Fed raised rates?"
 date: 2026-11-23
 summary: "The July 2022 FOMC decision helped me distinguish the level of a rate, the size of a hike, and the market reaction."
 topic: monetary-policy

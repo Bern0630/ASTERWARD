@@ -4,8 +4,7 @@ import ContentList from "@/components/ContentList.astro";
 import ArticleLayout from "@/layouts/ArticleLayout.astro";
 import BaseLayout from "@/layouts/BaseLayout.astro";
 import type { Lang } from "@/data/site";
-import { byLang, localizedPath, sortByDateDesc } from "@/lib/content";
-import { withBase } from "@/lib/paths";
+import { byLang, sortByDateDesc } from "@/lib/content";
 
 interface Props {
   lang: Lang;
@@ -15,8 +14,8 @@ interface Props {
 
 const { lang, entry, alternateUrl } = Astro.props;
 const copy = lang === "zh"
-  ? { title: "學習歷程", description: "我學習金融市場、企業財務與會計的筆記，包含歷史事件、模擬案例和中英術語。", back: "返回學習歷程" }
-  : { title: "Learning Journal", description: "My notes on financial markets, corporate finance, and accounting, with historical cases, practice exercises, and bilingual terminology.", back: "Back to the learning journal" };
+  ? { title: "學習歷程", description: "我學習金融市場、企業財務與會計的筆記，包含歷史事件、模擬案例和中英術語。" }
+  : { title: "Learning Journal", description: "My notes on financial markets, corporate finance, and accounting, with historical cases, practice exercises, and bilingual terminology." };
 const topics = {
   "accounting-fundamentals": lang === "zh" ? "會計基礎" : "Accounting Fundamentals",
   "monetary-policy": lang === "zh" ? "貨幣政策與市場反應" : "Monetary Policy and Market Reactions",
@@ -36,8 +35,8 @@ const Content = rendered?.Content;
     headings={rendered.headings}
     lang={lang}
     alternateUrl={alternateUrl}
+    archive="learning"
   >
-    <p><a href={withBase(localizedPath("/learning/", lang))}>{copy.back}</a></p>
     <Content />
   </ArticleLayout>
 ) : (
@@ -52,13 +51,7 @@ const Content = rendered?.Content;
         return notes.length > 0 && (
           <section class="learning-topic" aria-labelledby={topic}>
             <h2 id={topic}>{label}</h2>
-            <ContentList entries={notes.map((note) => ({
-              ...note,
-              data: {
-                ...note.data,
-                title: note.data.title.replace(/^(?:D\d+|Week\s+\d+(?:\s+(?:延伸|follow-up))?)\s*[｜|]\s*/i, ""),
-              },
-            }))} />
+            <ContentList entries={notes} />
           </section>
         );
       })}

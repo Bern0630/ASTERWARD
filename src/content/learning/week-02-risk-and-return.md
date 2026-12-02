@@ -1,5 +1,5 @@
 ---
-title: "Week 02｜期末報酬較高，途中跌了多少？"
+title: "期末報酬較高，途中跌了多少？"
 date: 2026-11-30
 summary: "用兩條假設 ETF 路徑練習累積報酬、年化報酬和最大回撤。"
 topic: risk-and-return
