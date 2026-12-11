@@ -6,7 +6,7 @@
 - Week 01：**已通過**。知識檢核初測 2／7，經兩輪補測後七個主題均答對。開放式案例 B 已完成，Assignment 001 已交初稿並完成逐段修正。詳見 [Week 01 評量紀錄](weekly-reviews/week-01.md)。
 - 課後延伸：**Market Event Canvas 已完成**。已保存 [2022-07-27 FOMC 案例](research-cases/2022-07-27-fomc.md) 及待驗證事項。
 - Week 02：**已通過**。初測 7／8，補答後 8／8，章末 ETF 比較已完成。詳見 [Week 02 評量與試算](weekly-reviews/week-02.md)。
-- 主線下次接續：Week 03「景氣循環」，尚未開始。目前依整合學習計畫先續做 [D1 真實財報案例](learning-journal.md#2026-12-10d1-學習-checkpoint)。
+- 主線下次接續：Week 03「景氣循環」，尚未開始。目前依整合學習計畫先續做 [D1 真實財報案例](learning-journal.md#2026-12-11-d1-學習-checkpoint)。
 
 | 週次 | 主題 | 狀態 |
 |---|---|---|

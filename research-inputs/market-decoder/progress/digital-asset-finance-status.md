@@ -1,6 +1,6 @@
 # 企業數位資產財務整合｜學習進度
 
-- 最後更新：2026-12-10（台北時間）
+- 最後更新：2026-12-11（台北時間）
 - 路線：[D0–D6 學習路線](../learning-paths/digital-asset-finance.md)
 - 並行課程：[Market Decoder 12 週進度](learning-status.md)
 - 已通過模組：**1／7**
@@ -23,4 +23,4 @@
 - 模擬產出：完成訂單到收款流程圖，列出履約、請款、入帳與核銷各步驟的查核紀錄。[D0 評量與流程圖](module-reviews/d0.md)
 - 需持續留意：回答財報題時，寫出報表名稱與會計項目。敘述作業流程時，明確說出收款核銷的動作。
 - 教學與紀錄方式：一次一題，先作答再解析。解析可搭配延伸案例，進度檔與學習日誌在章節結束時統一更新。
-- 目前接續位置見[最新學習 checkpoint](learning-journal.md#2026-12-10d1-學習-checkpoint)。
+- 目前接續位置見[最新學習 checkpoint](learning-journal.md#2026-12-11-d1-學習-checkpoint)。
