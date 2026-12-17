@@ -72,30 +72,47 @@ export function verifyGeneratedSite(rootDir) {
   const baseLayout = read("src/layouts/BaseLayout.astro");
   const globalStyles = read("src/styles/global.css");
 
-  for (const [lang, home, latestTitle, previousArticles] of [
-    ["zh", zhHome, "當加密交易所也能買美股：RWA、百倍槓桿如何牽動華爾街？", [
-      ["2008 全球金融風暴：從房貸泡沫到全球銀行救援的完整歷史", "NOV 08, 2026"],
-      ["前三季成長仍在，第四季市場為什麼開始重估風險？", "OCT 16, 2026"]
-    ]],
-    ["en", enHome, "When Crypto Exchanges Offer U.S. Stocks: How RWAs and 100x Leverage Reach Wall Street", [
-      ["The 2008 Global Financial Crisis: From the Housing Bubble to a Worldwide Bank Rescue", "NOV 08, 2026"],
-      ["Growth Held Through Q3. Why Is the Market Repricing Risk in Q4?", "OCT 16, 2026"]
-    ]]
-  ]) {
+  const trendSources = filesUnder("src/content/trends")
+    .filter((path) => /\.mdx?$/.test(path))
+    .map((path) => {
+      const parts = path.split(/[\\/]/);
+      const slug = parts.at(-1).replace(/\.mdx?$/, "");
+      const frontmatter = read(path)?.match(/^---\r?\n([\s\S]*?)\r?\n---/)?.[1];
+      const date = frontmatter?.match(/^date:[ \t]*["']?([^"'\s]+)["']?[ \t]*$/m)?.[1];
+      const language = frontmatter?.match(/^lang:[ \t]*["']?(zh|en)["']?[ \t]*$/m)?.[1] ?? "zh";
+      const timestamp = Date.parse(date ?? "");
+      if (!Number.isFinite(timestamp)) {
+        fail("homepage-source-date", `missing or invalid date: ${path}`);
+        return null;
+      }
+      return {
+        id: parts.includes("en") ? `en/${slug}` : slug,
+        slug, timestamp, language
+      };
+    })
+    .filter(Boolean);
+
+  for (const [lang, home] of [["zh", zhHome], ["en", enHome]]) {
     if (home === undefined) continue;
     if (!home.includes("ASTERWARD") || home.includes("SECURRENT")) fail(`homepage-${lang}-brand`, "brand is invalid");
-    const heroCount = (home.match(/<article class="hero-feature/g) ?? []).length;
-    if (heroCount !== 1) fail(`homepage-${lang}-hero`, `expected 1 hero feature, found ${heroCount}`);
-    const previousCount = (home.match(/<article class="feature-brief/g) ?? []).length;
-    if (previousCount !== 2) fail(`homepage-${lang}-previous-count`, `expected 2 previous cards, found ${previousCount}`);
-    const previousCards = Array.from(home.matchAll(/<article class="feature-brief">([\s\S]*?)<\/article>/g))
-      .map((match) => match[1]).join("\n");
-    const missingPrevious = previousArticles
-      .filter(([title, date]) => !previousCards.includes(title) || !previousCards.includes(date))
-      .map(([title, date]) => `${title} (${date})`);
-    if (previousCards.includes(latestTitle) || missingPrevious.length > 0) {
-      fail(`homepage-${lang}-ordering`, `latest in previous=${previousCards.includes(latestTitle)}; missing=${missingPrevious.join(" | ") || "none"}`);
-    }
+    const featured = Array.from(home.matchAll(/<article class="hero-feature">([\s\S]*?)<\/article>/g));
+    const previous = Array.from(home.matchAll(/<article class="feature-brief">([\s\S]*?)<\/article>/g));
+    const expected = trendSources.filter((entry) => entry.language === lang)
+      .sort((a, b) => b.timestamp - a.timestamp || a.id.localeCompare(b.id))
+      .slice(0, 3);
+    const expectedHeroCount = Math.min(expected.length, 1);
+    const expectedPreviousCount = Math.max(expected.length - 1, 0);
+    if (featured.length !== expectedHeroCount) fail(`homepage-${lang}-hero`, `expected ${expectedHeroCount} hero feature(s), found ${featured.length}`);
+    if (previous.length !== expectedPreviousCount) fail(`homepage-${lang}-previous-count`, `expected ${expectedPreviousCount} previous card(s), found ${previous.length}`);
+    const actual = [...featured, ...previous];
+    const prefix = lang === "en" ? "/en" : "";
+    expected.forEach(({ slug, timestamp }, idx) => {
+      const card = actual[idx]?.[1] ?? "";
+      if (!card.includes(`${prefix}/trends/${slug}/"`) ||
+          !card.includes(`datetime="${new Date(timestamp).toISOString()}"`)) {
+        fail(`homepage-${lang}-ordering`, `expected ${slug} in card ${idx + 1} with its publication date`);
+      }
+    });
     if (!home.includes('class="hero-intro"')) fail(`homepage-${lang}-intro`, "editorial hero introduction is missing");
     if (!home.includes("fonts.googleapis.com/css2?family=Noto+Sans+TC")) fail(`homepage-${lang}-font`, "Noto Sans TC link is missing");
   }
@@ -106,8 +123,6 @@ export function verifyGeneratedSite(rootDir) {
     if (!/\.hero-feature h2 a\s*\{[^}]*display:\s*block;[^}]*width:\s*100%;/s.test(globalStyles)) fail("homepage-hover-line", "feature title hover line does not span the full column width");
   }
 
-  if (zhHome !== undefined && !zhHome.includes("當加密交易所也能買美股：RWA、百倍槓桿如何牽動華爾街？")) fail("homepage-zh-feature", "latest research title is missing");
-  if (enHome !== undefined && !enHome.includes("When Crypto Exchanges Offer U.S. Stocks: How RWAs and 100x Leverage Reach Wall Street")) fail("homepage-en-feature", "latest research title is missing");
   if (zhResearch !== undefined && !zhResearch.includes("2008 全球金融風暴：從房貸泡沫到全球銀行救援的完整歷史")) fail("research-index-zh", "new research title is missing");
   if (enResearch !== undefined && !enResearch.includes("The 2008 Global Financial Crisis: From the Housing Bubble to a Worldwide Bank Rescue")) fail("research-index-en", "new research title is missing");
 
