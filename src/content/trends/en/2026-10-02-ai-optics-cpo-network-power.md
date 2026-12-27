@@ -13,7 +13,7 @@ I originally wanted to understand why Malaysia and Southeast Asia were attractin
 
 As I looked into data centers, I became more interested in the infrastructure demands created by GPU computing. Adding GPUs does more than raise electricity consumption. The chips must exchange enormous amounts of data, and if the network cannot keep up, more computing power may not be used efficiently.
 
-My question gradually shifted from “Why are data centers being built in Southeast Asia?” to “How do large numbers of GPUs communicate with one another?” That led to switches, optical modules, silicon photonics, and CPO, as well as the power and cooling needed to move more data. This article focuses on that part of the story: why the bottleneck moves from the individual chip into the network and power infrastructure as AI systems grow.
+My question gradually shifted from "Why are data centers being built in Southeast Asia?" to "How do large numbers of GPUs communicate with one another?" That led to switches, optical modules, silicon photonics, and CPO, as well as the power and cooling needed to move more data. This article focuses on that part of the story: why the bottleneck moves from the individual chip into the network and power infrastructure as AI systems grow.
 
 > Data in this article is current through October 2, 2026, Taiwan time. Companies are discussed as research examples, not investment recommendations or stock-price forecasts.
 

@@ -45,7 +45,7 @@ Glass core substrates therefore should not be reduced to a story in which an old
 
 ### Similar Terms That Describe Different Things
 
-Several uses of the word “glass” need to be separated:
+Several uses of the word "glass" need to be separated:
 
 - **Glass-core substrate:** glass remains as the permanent supporting core inside the package substrate.
 - **Glass carrier:** glass temporarily supports dies during panel-level packaging and may be removed later.
@@ -104,7 +104,7 @@ Asahi Kasei's new photosensitive film remains under customer evaluation, placing
 
 These cases are a reminder that the advanced-packaging materials opportunity is not limited to glass. Insulating films, ceramics, and process materials may gain demand from larger packages even if glass-core adoption takes longer than expected.
 
-## “Working on It” Is Not the Same as “Making Money From It”
+## "Working on It" Is Not the Same as "Making Money From It"
 
 Technology news often encourages investors to skip the middle of the process and count an R&D result as future earnings. Commercialization normally proceeds through several separate stages:
 
@@ -118,11 +118,11 @@ DNP's glass-core program illustrates the distinction. The company established a 
 
 Dongwoo Fine-Chem, a Sumitomo Chemical subsidiary, has signed a joint-venture agreement with Samsung Electro-Mechanics to establish a glass-core substrate company. The venture targets a supply system in the second half of fiscal 2027. This is closer to commercialization than an exhibition because the partners are committing capital and planning development, manufacturing, and sales. Public information still does not establish future utilization, customer allocation, or profitability.[6]
 
-The 2027–2028 period is therefore worth watching, but these dates first represent **supplier readiness**, not confirmed dates for broad customer adoption.
+The 2027-2028 period is therefore worth watching, but these dates first represent **supplier readiness**, not confirmed dates for broad customer adoption.
 
 ## How I Would Decide Whether a Company Truly Benefits
 
-I separate companies into three groups rather than placing all of them inside an “AI beneficiary” basket.
+I separate companies into three groups rather than placing all of them inside an "AI beneficiary" basket.
 
 ### Companies With Existing Related Revenue
 
@@ -155,7 +155,7 @@ Taiwan Glass was one of my first questions because I wanted to know whether a tr
 
 Its glass-fiber cloth already serves electronic-material applications, but glass-fiber cloth and glass-core substrates are different products. The former may reinforce organic substrates or copper-clad laminates; the latter uses glass as the package substrate's core structure.[11]
 
-Taiwan Glass can therefore be a starting point for broader materials research. It should not be classified as a glass-core beneficiary merely because both products contain the word “glass.” Evidence of a relevant product, customer qualification, or order would be required.
+Taiwan Glass can therefore be a starting point for broader materials research. It should not be classified as a glass-core beneficiary merely because both products contain the word "glass." Evidence of a relevant product, customer qualification, or order would be required.
 
 The better method is to identify the exact layer a company supplies, determine whether it is developing a new product, and then ask whether a customer is willing to pay for it.
 

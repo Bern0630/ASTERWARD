@@ -20,7 +20,8 @@ The previous `briefs`, `crossignal`, `second-order`, and `deep-dives` collection
 
 ## 專案文件位置
 
-- [網站文章](src/content/trends/)｜中文正文與 `en/` 英文版本。
+- [研究文章](src/content/trends/)｜中文正文與 `en/` 英文版本。
+- [每週操盤筆記](src/content/weekly/)｜中文週報與 `en/` 英文版本。匯入時使用 `type: "weekly"`。
 - [研究素材](research-inputs/)｜研究輸入、[文章草稿](research-inputs/drafts/)與[期貨研究原型](research-inputs/futures-research-lab/futures_research_lab_v01.zip)。
 - [研究筆記](research-notes/)｜供內部查核的來源及證據紀錄。
 - [IG 社群素材](IG_Sharing/)｜貼文圖檔與壓縮包，[品牌圖檔](IG_Sharing/brand/)集中在 `brand/`。
@@ -135,6 +136,7 @@ cd ~/Desktop/ASTERWARD
 
 ```text
 src/content/trends/en/<相同檔名>.md
+src/content/weekly/en/<相同檔名>.md
 ```
 
 英文配對稿尚未存在時，文章頁不會顯示失效的 `EN` 按鈕；英文稿建立並使用相同的 `translationKey` 後，中英文切換會自動出現。

@@ -1,5 +1,5 @@
 import { existsSync, readFileSync, readdirSync } from "node:fs";
-import { join } from "node:path";
+import { dirname, join } from "node:path";
 
 const articleSlug = "2026-10-16-us-taiwan-market-q4-outlook";
 const previousArticleSlugs = [
@@ -50,13 +50,14 @@ export function verifyGeneratedSite(rootDir) {
   const missing = requiredFiles.filter((file) => !exists(file));
   if (missing.length > 0) fail("required-files", `missing required files:\n${missing.join("\n")}`);
 
-  const chineseArticleFiles = filesUnder("src/content/trends")
+  const articleFiles = ["trends", "weekly"].flatMap((collection) => filesUnder(`src/content/${collection}`));
+  const chineseArticleFiles = articleFiles
     .filter((path) => path.endsWith(".md") && !path.split(/[\\/]/).includes("en"));
   for (const sourcePath of chineseArticleFiles) {
     const slug = sourcePath.split(/[\\/]/).at(-1).replace(/\.md$/, "");
     const html = read(`dist/trends/${slug}/index.html`);
     if (html === undefined) continue;
-    const hasEnglishSource = exists(`src/content/trends/en/${slug}.md`);
+    const hasEnglishSource = exists(join(dirname(sourcePath), "en", `${slug}.md`));
     const hasEnglishLink = html.includes(`/en/trends/${slug}/`);
     if (hasEnglishSource !== hasEnglishLink) {
       fail("language-switch", `${slug} translation source=${hasEnglishSource}, generated link=${hasEnglishLink}`);
@@ -74,7 +75,7 @@ export function verifyGeneratedSite(rootDir) {
   const baseLayout = read("src/layouts/BaseLayout.astro");
   const globalStyles = read("src/styles/global.css");
 
-  const trendSources = filesUnder("src/content/trends")
+  const trendSources = articleFiles
     .filter((path) => /\.mdx?$/.test(path))
     .map((path) => {
       const parts = path.split(/[\\/]/);
@@ -82,7 +83,7 @@ export function verifyGeneratedSite(rootDir) {
       const frontmatter = read(path)?.match(/^---\r?\n([\s\S]*?)\r?\n---/)?.[1];
       const date = frontmatter?.match(/^date:[ \t]*["']?([^"'\s]+)["']?[ \t]*$/m)?.[1];
       const language = frontmatter?.match(/^lang:[ \t]*["']?(zh|en)["']?[ \t]*$/m)?.[1] ?? "zh";
-      const weekly = /^type:[ \t]*["']?weekly["']?[ \t]*$/m.test(frontmatter ?? "");
+      const weekly = parts.includes("weekly");
       const timestamp = Date.parse(date ?? "");
       if (!Number.isFinite(timestamp)) {
         fail("homepage-source-date", `missing or invalid date: ${path}`);

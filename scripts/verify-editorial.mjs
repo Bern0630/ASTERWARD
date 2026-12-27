@@ -1,7 +1,7 @@
 import { existsSync, readFileSync, readdirSync } from "node:fs";
 import { basename, dirname, join } from "node:path";
 
-const collections = ["trends"];
+const collections = ["trends", "weekly"];
 const requiredFields = ["title", "date", "type", "summary", "lang"];
 let failed = false;
 

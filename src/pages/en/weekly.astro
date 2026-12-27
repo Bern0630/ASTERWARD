@@ -4,9 +4,9 @@ import ContentList from "@/components/ContentList.astro";
 import BaseLayout from "@/layouts/BaseLayout.astro";
 import { byLang, sortByDateDesc } from "@/lib/content";
 
-const notes = await getCollection("trends", (entry) => entry.data.type === "weekly");
+const notes = await getCollection("weekly");
 const entries = sortByDateDesc(byLang(notes, "en"));
-const description = "How markets reacted last week, when this week’s data will be released and what could change the outlook.";
+const description = "How markets reacted last week, when this week's data will be released and what could change the outlook.";
 ---
 
 <BaseLayout title="Weekly Trading Notes" description={description} lang="en" alternateUrl="/weekly/">
@@ -15,6 +15,6 @@ const description = "How markets reacted last week, when this week’s data will
     <p>{description}</p>
   </section>
   <section class="site-shell archive-list">
-    <ContentList entries={entries} />
+    <ContentList entries={entries} collectionPath="trends" />
   </section>
 </BaseLayout>

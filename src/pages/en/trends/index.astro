@@ -5,7 +5,7 @@ import BaseLayout from "@/layouts/BaseLayout.astro";
 import { byLang, sortByDateDesc } from "@/lib/content";
 
 let lang: "zh" | "en" = "en";
-const research = await getCollection("trends", (entry) => entry.data.type === "trend");
+const research = await getCollection("trends");
 const entries = sortByDateDesc(byLang(research, lang));
 ---
 

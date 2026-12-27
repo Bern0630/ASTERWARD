@@ -19,7 +19,7 @@ function parseArguments(argv) {
     source: argv[0],
     dryRun: false,
     yes: false,
-    contentDir: resolve("src/content/trends"),
+    contentDir: undefined,
     buildCommand: `${JSON.stringify(process.execPath)} node_modules/astro/bin/astro.mjs check && ${JSON.stringify(process.execPath)} node_modules/astro/bin/astro.mjs build`
   };
   for (let index = 1; index < argv.length; index += 1) {
@@ -95,14 +95,16 @@ async function main() {
   metadata.translationKey = metadata.slug;
 
   showMetadata(metadata);
-  await mkdir(options.contentDir, { recursive: true });
-  const destination = join(options.contentDir, `${metadata.slug}.md`);
+  const collection = metadata.type === "weekly" ? "weekly" : "trends";
+  const contentDir = options.contentDir ?? resolve("src/content", collection, metadata.lang === "en" ? "en" : "");
+  const destination = join(contentDir, `${metadata.slug}.md`);
   if (await exists(destination)) throw new Error(`已有同名文章：${destination}`);
   if (options.dryRun) {
     console.log("試跑完成，未寫入任何檔案。");
     return;
   }
 
+  await mkdir(contentDir, { recursive: true });
   const temporary = join(dirname(destination), `.${metadata.slug}.${process.pid}.tmp`);
   const output = serializeArticle(metadata, parsed.body);
   await writeFile(temporary, output, { encoding: "utf8", flag: "wx" });

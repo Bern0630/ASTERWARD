@@ -36,7 +36,7 @@ Higher funding costs did not immediately stall the economy. Consumption, informa
 
 The pressure came from prices. Headline CPI inflation rose from 3.4% in August to 3.7% in September, while core CPI was 2.6%. Energy accounted for a meaningful part of the increase, but overall inflation remained above the Fed's objective.[2]
 
-In September, the Fed raised its policy range by 25 basis points to 3.75%–4.00%. Its statement described economic activity as solid and private spending as resilient, while also noting that inflation remained elevated.[3]
+In September, the Fed raised its policy range by 25 basis points to 3.75%-4.00%. Its statement described economic activity as solid and private spending as resilient, while also noting that inflation remained elevated.[3]
 
 That leaves two forces at work in Q4. Investment and demand still support growth, but inflation and funding costs raise the return hurdle that new projects must clear.
 
@@ -85,11 +85,11 @@ A delay at any stage can lengthen the return period.
 
 ### TSMC shows that part of the demand has become profit
 
-TSMC reported third-quarter revenue of NT$1.494 trillion, up 50.9% year over year. Net income attributable to shareholders reached NT$763.1 billion, up 68.7%, and gross margin was 66.4%.[11]
+TSMC reported third-quarter revenue of NT\$1.494 trillion, up 50.9% year over year. Net income attributable to shareholders reached NT\$763.1 billion, up 68.7%, and gross margin was 66.4%.[11]
 
 For TSMC, advanced-node demand is no longer just an order forecast or industry projection. It has become reported revenue and profit.
 
-The company guided to fourth-quarter revenue of US$52.3 billion to US$54.3 billion, above Q3's US$46.72 billion. That supports continued growth, but guidance is still a forecast. Actual results will depend on shipments, foreign exchange, early production costs for advanced nodes, and customer demand.
+The company guided to fourth-quarter revenue of US\$52.3 billion to US\$54.3 billion, above Q3's US\$46.72 billion. That supports continued growth, but guidance is still a forecast. Actual results will depend on shipments, foreign exchange, early production costs for advanced nodes, and customer demand.
 
 Gross margin remained high but fell 1.3 percentage points from Q2, mainly because of initial N2 dilution. Revenue growth, technology investment, and margins do not have to improve at the same time.
 

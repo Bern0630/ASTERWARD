@@ -38,7 +38,7 @@ Micron reported the following results for its fiscal fourth quarter ended Septem
 | Adjusted earnings per share | $33.42 |
 | GAAP gross margin | 86.8% |
 | Adjusted gross margin | 87.0% |
-| Next-quarter revenue guidance | $60.0–$63.0 billion |
+| Next-quarter revenue guidance | \$60.0-\$63.0 billion |
 | Next-quarter adjusted gross-margin guidance | Approximately 86.25% |
 
 At the $61.5 billion midpoint, next-quarter revenue could rise about 13% from the reported quarter. Yet adjusted gross-margin guidance is slightly below the latest result. Higher revenue therefore does not automatically mean that margins continue expanding.
@@ -111,13 +111,13 @@ Such arrangements can reduce financing friction and expand long-term equipment d
 
 ### Oracle: revenue growth and a larger capital need can coexist
 
-Oracle's fiscal 2027 first-quarter revenue rose 30% to $19.3 billion, cloud revenue grew 62%, and IaaS revenue grew 121%. Operating cash flow reached $23 billion, yet free cash flow was negative $5 billion. The company also completed a $20 billion common-stock issuance to support its capital program.[8]
+Oracle's fiscal 2027 first-quarter revenue rose 30% to \$19.3 billion, cloud revenue grew 62%, and IaaS revenue grew 121%. Operating cash flow reached \$23 billion, yet free cash flow was negative \$5 billion. The company also completed a \$20 billion common-stock issuance to support its capital program.[8]
 
 This does not show that Oracle's investment will fail. It shows that a data-center operator can report rapid demand, revenue, and operating-cash-flow growth while its construction program consumes even more cash. Revenue alone misses equipment spending, depreciation, interest, and external financing.
 
 ### CoreWeave: high backlog visibility comes with high interest and construction spending
 
-CoreWeave reported second-quarter 2026 revenue of $2.575 billion, up from $1.212 billion a year earlier. Revenue backlog was approximately $104 billion, indicating substantial demand and contractual visibility.[10]
+CoreWeave reported second-quarter 2026 revenue of \$2.575 billion, up from \$1.212 billion a year earlier. Revenue backlog was approximately \$104 billion, indicating substantial demand and contractual visibility.[10]
 
 The same quarter also showed:
 

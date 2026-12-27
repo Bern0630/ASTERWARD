@@ -7,9 +7,8 @@ import { byLang, entryUrl, formatDate, latest } from "@/lib/content";
 import { withBase } from "@/lib/paths";
 
 let lang: "zh" | "en" = "zh";
-const articles = byLang(await getCollection("trends"), lang);
-const research = latest(articles.filter((entry) => entry.data.type === "trend"), 3);
-const [weeklyNote] = latest(articles.filter((entry) => entry.data.type === "weekly"));
+const research = latest(byLang(await getCollection("trends"), lang), 3);
+const [weeklyNote] = latest(byLang(await getCollection("weekly"), lang));
 const latestResearch = research[0];
 const additionalResearch = research.slice(1);
 const siteCopy = SITE_COPY[lang];
