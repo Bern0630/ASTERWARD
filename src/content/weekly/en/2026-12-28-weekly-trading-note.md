@@ -23,7 +23,7 @@ In Asia, strong export figures from Taiwan and Malaysia sit alongside shrinking 
 
 ## Last week's selloff and rebound
 
-<figure class="weekly-chart">
+<figure class="market-chart">
   <figcaption><strong>TAIEX closing levels, December 18-24</strong><br>Thursday's rebound erased 34% of the previous two days' losses. The index ended the week down 1.03%.</figcaption>
   <svg viewBox="0 0 510 238" width="100%" role="img" aria-label="The TAIEX closed at 38,437.38 on December 18, 39,520.69 on December 21, 38,667.49 on December 22, 37,271.13 on December 23 and 38,040.02 on December 24.">
     <g stroke="currentColor" stroke-opacity=".16">
@@ -95,7 +95,7 @@ Growth in one business can offset a slowdown in another. To see whether employer
 
 The comparison uses each market's December 18 and 24 closing levels. U.S. exchanges closed early on December 24, in the early hours of December 25 in Taiwan.
 
-<figure class="weekly-chart weekly-comparison">
+<figure class="market-chart weekly-comparison">
   <figcaption><strong>Weekly returns in the U.S., Taiwan and Malaysia</strong><br>Malaysia led the gains. Both U.S. indexes rose, while Taiwan ended the week lower despite Thursday's rebound.</figcaption>
   <div class="weekly-returns">
     <div><span>FBM KLCI</span><span class="return-track" aria-hidden="true"><span style="--change: 2.05"></span></span><strong>+2.05%</strong></div>
@@ -201,22 +201,6 @@ Use the last quote at 21:29 as your baseline. Compare percentage moves in NQ and
 Compare Thursday's two reactions. What did short-term Treasuries suggest about the next rate hike after the minutes came out? Did that view hold up after the jobs data? If the two moves went in opposite directions, record which one lasted longer. On Monday, use the opening sessions in Taiwan and Malaysia to see whether the New Year's Eve moves carried over into Asia.
 
 <style>
-.weekly-chart, .weekly-scenarios details {
-  margin: 1.25rem 0;
-  padding: clamp(0.75rem, 3vw, 1.5rem);
-  background: var(--surface);
-  border: 1px solid var(--border);
-  border-radius: var(--radius);
-}
-.weekly-chart svg {
-  display: block;
-  margin: 1rem auto;
-  max-width: 640px;
-}
-.weekly-chart small {
-  display: block;
-  line-height: 1.6;
-}
 .weekly-returns {
   margin: 1.25rem 0;
   font-size: 0.9rem;

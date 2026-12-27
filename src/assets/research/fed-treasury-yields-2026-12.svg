@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 510 232" width="510" height="232">
+  <title>US Treasury yields, December 8-11, 2026</title>
+  <g font-family="system-ui, sans-serif" font-size="17" fill="#d4d6d9">
+    <g stroke="#d4d6d9" stroke-opacity=".16">
+      <path d="M47 64H490 M47 104H490 M47 144H490 M47 184H490"/>
+    </g>
+    <path d="M47 24H490" stroke="#d4d6d9" stroke-opacity=".65"/>
+    <path d="M204 8V184" stroke="#d4d6d9" stroke-opacity=".45" stroke-dasharray="4 5"/>
+    <g text-anchor="end">
+      <text x="36" y="30">0</text>
+      <text x="36" y="70">-4</text>
+      <text x="36" y="110">-8</text>
+      <text x="36" y="150">-12</text>
+      <text x="36" y="190">-16</text>
+    </g>
+    <g text-anchor="middle">
+      <text x="68" y="218">12/08</text>
+      <text x="204" y="218">12/09</text>
+      <text x="340" y="218">12/10</text>
+      <text x="476" y="218">12/11</text>
+    </g>
+    <g fill="#78a6c8" font-size="18" font-weight="600" text-anchor="middle">
+      <polyline points="68,24 204,74 340,74 476,114" fill="none" stroke="#78a6c8" stroke-width="3" stroke-linejoin="round"/>
+      <circle cx="68" cy="24" r="4.5"/>
+      <circle cx="204" cy="74" r="4.5"/>
+      <circle cx="340" cy="74" r="4.5"/>
+      <circle cx="476" cy="114" r="4.5"/>
+      <text x="204" y="58">-5</text>
+      <text x="340" y="58">-5</text>
+      <text x="476" y="98">-9</text>
+    </g>
+    <g fill="#5fc5b9" font-size="18" font-weight="600" text-anchor="middle">
+      <polyline points="68,24 204,114 340,104 476,154" fill="none" stroke="#5fc5b9" stroke-width="3" stroke-linejoin="round"/>
+      <circle cx="204" cy="114" r="4.5"/>
+      <circle cx="340" cy="104" r="4.5"/>
+      <circle cx="476" cy="154" r="4.5"/>
+      <text x="204" y="138">-9</text>
+      <text x="340" y="128">-8</text>
+      <text x="476" y="178">-13</text>
+    </g>
+  </g>
+</svg>

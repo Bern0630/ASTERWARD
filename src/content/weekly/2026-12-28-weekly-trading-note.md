@@ -24,7 +24,7 @@ author: "ASTERWARD"
 
 ## 上週復盤｜一根急跌背後有幾件事？
 
-<figure class="weekly-chart">
+<figure class="market-chart">
   <figcaption><strong>台灣加權指數｜12 月 18 日至 24 日收盤</strong><br>週四收復前兩天跌幅的 34%，全週仍跌 1.03%。</figcaption>
   <svg viewBox="0 0 510 238" width="100%" role="img" aria-label="台股 12 月 18 日收 38437.38 點，21 日升至 39520.69 點，22 日回落至 38667.49 點，23 日跌至 37271.13 點，24 日反彈至 38040.02 點。">
     <g stroke="currentColor" stroke-opacity=".16">
@@ -96,7 +96,7 @@ author: "ASTERWARD"
 
 以下比較各市場 12 月 18 日至 24 日的當地收盤，漲跌幅以 18 日為基準。美股 24 日提早收盤，換算為台灣時間 25 日凌晨。
 
-<figure class="weekly-chart weekly-comparison">
+<figure class="market-chart weekly-comparison">
   <figcaption><strong>美股、台股、馬股｜一週漲跌幅</strong><br>馬股領漲，兩個美股指數也收高。台股週四反彈後，全週仍收跌。</figcaption>
   <div class="weekly-returns">
     <div><span>富時隆綜指</span><span class="return-track" aria-hidden="true"><span style="--change: 2.05"></span></span><strong>+2.05%</strong></div>
@@ -202,22 +202,6 @@ author: "ASTERWARD"
 把週四的兩次反應放在一起。凌晨紀要公布後，短債市場怎麼看下一次升息？晚間就業數據公布後，這個判斷還成立嗎？若兩次反應方向相反，記下是哪一次讓價格偏離原位更久。下週一再用台股與馬股開盤後的表現，檢查跨年夜的變動有沒有傳到亞洲。
 
 <style>
-.weekly-chart, .weekly-scenarios details {
-  margin: 1.25rem 0;
-  padding: clamp(0.75rem, 3vw, 1.5rem);
-  background: var(--surface);
-  border: 1px solid var(--border);
-  border-radius: var(--radius);
-}
-.weekly-chart svg {
-  display: block;
-  margin: 1rem auto;
-  max-width: 640px;
-}
-.weekly-chart small {
-  display: block;
-  line-height: 1.6;
-}
 .weekly-returns {
   margin: 1.25rem 0;
   font-size: 0.9rem;

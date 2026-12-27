@@ -27,7 +27,14 @@ author: "ASTERWARD"
 
 *資料：Fed H.15／美國財政部，使用觀察日而非發布日。1 bp（基點）＝0.01 個百分點。美國財政部名目曲線使用約 15:30 的指示性買價報價估算，並非逐筆成交。*[資料口徑](https://home.treasury.gov/policy-issues/treasury-borrowing/interest-rate-statistics/treasury-yield-curve-methodology)
 
-![以 12/8 為基準，12/9 美國 2 年期殖利率下跌 5 基點，10 年期下跌 9 基點；12/10 分別為 −5 和 −8 基點。](../../assets/research/fed-treasury-yields-2026-12.png)
+<figure class="market-chart">
+  <figcaption><strong>Fed 升息當天，美債殖利率下滑</strong><br>以 12 月 8 日為基準，單位為基點（bp）。日期為 2026 年 12 月 8 日至 11 日（美東時間）。</figcaption>
+  <div class="yield-legend"><span>2 年期</span><span>10 年期</span></div>
+
+![相較 12 月 8 日，9 日、10 日與 11 日的 2 年期殖利率分別下跌 5、5、9 個基點，10 年期分別下跌 9、8、13 個基點。](../../assets/research/fed-treasury-yields-2026-12.svg)
+
+  <small>虛線標示 12 月 9 日的升息決議。<a href="https://www.federalreserve.gov/releases/H15/">聯準會 H.15</a></small>
+</figure>
 
 FOMC 在 12 月 9 日 **14:00 美東時間**發布決策（台灣時間 12 月 10 日 03:00）；CPI 在美東隔天 **08:30** 公布（台灣時間 12 月 10 日 21:30）。日資料看得出跌幅早於 CPI，卻分不出有多少跌在聲明前、有多少跌在聲明或記者會後。
 

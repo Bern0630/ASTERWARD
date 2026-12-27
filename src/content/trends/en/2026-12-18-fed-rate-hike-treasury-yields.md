@@ -24,7 +24,14 @@ That decline was already visible in the daily data before the November CPI relea
 
 *Source: Fed H.15 and the U.S. Treasury. Dates are observation dates. One basis point is 0.01 percentage point. Treasury estimates its nominal curve from indicative bid quotes around 3:30 p.m. ET, not individual trades.* [Treasury methodology](https://home.treasury.gov/policy-issues/treasury-borrowing/interest-rate-statistics/treasury-yield-curve-methodology)
 
-![Relative to December 8, the 2-year yield was down 5 bp and the 10-year yield was down 9 bp on December 9; on December 10 they were down 5 bp and 8 bp, respectively.](../../../assets/research/fed-treasury-yields-2026-12.png)
+<figure class="market-chart">
+  <figcaption><strong>Treasury yields fell on the day the Fed raised rates</strong><br>Change from December 8 in basis points (bp), December 8-11, 2026 (ET).</figcaption>
+  <div class="yield-legend"><span>2-year</span><span>10-year</span></div>
+
+![By December 9, 10 and 11, the 2-year yield had fallen 5, 5 and 9 bp from December 8. The 10-year yield had fallen 9, 8 and 13 bp.](../../../assets/research/fed-treasury-yields-2026-12.svg)
+
+  <small>The dashed line marks the December 9 rate decision. <a href="https://www.federalreserve.gov/releases/H15/">Federal Reserve H.15</a></small>
+</figure>
 
 The FOMC statement came out at **2:00 p.m. ET on December 9**; CPI followed at **8:30 a.m. ET on December 10**. The daily figures establish that yields fell before CPI was released. They do not show how much of the move happened before the statement, after it, or during the press conference.
 
