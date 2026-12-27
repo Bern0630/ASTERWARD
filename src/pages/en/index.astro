@@ -7,7 +7,7 @@ import { byLang, entryUrl, formatDate, latest } from "@/lib/content";
 import { withBase } from "@/lib/paths";
 
 let lang: "zh" | "en" = "en";
-const research = latest(byLang(await getCollection("trends"), lang), 3);
+const research = latest(byLang(await getCollection("trends", (entry) => entry.data.type === "trend"), lang), 3);
 const latestResearch = research[0];
 const additionalResearch = research.slice(1);
 const siteCopy = SITE_COPY[lang];

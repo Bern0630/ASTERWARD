@@ -34,6 +34,7 @@ export const SITE_COPY = {
 export const NAV_ITEMS = {
   zh: [
     { label: "研究", href: "/trends/" },
+    { label: "每週操盤筆記", href: "/weekly/" },
     { label: "學習歷程", href: "/learning/" },
     { label: "關於", href: "/about/" }
   ],

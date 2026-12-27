@@ -1,7 +1,7 @@
 ---
 title: "每週操盤筆記｜晶片股急跌又反彈，跨年夜要看哪三個訊號？"
 date: 2026-12-28
-type: "trend"
+type: "weekly"
 summary: "上週美股收高，台股跌破三萬八後反彈，馬股連漲三天。從晶片出口政策、核心通膨與就業數據回看市場反應，再追蹤本週美債標售、聯準會紀要和初領失業救濟金。"
 tags: ["操盤筆記", "美股期貨", "PCE", "聯準會", "外銷訂單"]
 lang: "zh"
@@ -94,6 +94,17 @@ author: "ASTERWARD"
 ## 三地股市在聖誕假期前怎麼收
 
 以下比較各市場 12 月 18 日至 24 日的當地收盤，漲跌幅以 18 日為基準。美股 24 日提早收盤，換算為台灣時間 25 日凌晨。
+
+<figure class="weekly-chart weekly-comparison">
+  <figcaption><strong>美股、台股、馬股｜一週漲跌幅</strong><br>馬股領漲，兩個美股指數也收高。台股週四反彈後，全週仍收跌。</figcaption>
+  <div class="weekly-returns">
+    <div><span>富時隆綜指</span><span class="return-track" aria-hidden="true"><span style="--change: 2.05"></span></span><strong>+2.05%</strong></div>
+    <div><span>標普 500</span><span class="return-track" aria-hidden="true"><span style="--change: 1.8"></span></span><strong>+1.8%</strong></div>
+    <div><span>Nasdaq 綜合</span><span class="return-track" aria-hidden="true"><span style="--change: 1.2"></span></span><strong>+1.2%</strong></div>
+    <div><span>台灣加權</span><span class="return-track" aria-hidden="true"><span class="negative" style="--change: 1.03"></span></span><strong>−1.03%</strong></div>
+  </div>
+  <small>2026 年 12 月 18 日至 24 日，按各地收盤計算。中線為 0%，左側為下跌，右側為上漲。</small>
+</figure>
 
 | 指數 | 12/24 收盤 | 一週變化 |
 |---|---:|---:|
@@ -205,6 +216,45 @@ author: "ASTERWARD"
 .weekly-chart small {
   display: block;
   line-height: 1.6;
+}
+.weekly-returns {
+  margin: 1.25rem 0;
+  font-size: 0.9rem;
+  font-variant-numeric: tabular-nums;
+}
+.weekly-returns > div {
+  display: grid;
+  grid-template-columns: 6.5em minmax(0, 1fr) 4.7em;
+  align-items: center;
+  gap: 0.5em;
+  margin: 0.7em 0;
+}
+.weekly-returns strong {
+  text-align: right;
+}
+.return-track {
+  position: relative;
+  height: 1.25em;
+}
+.return-track::before {
+  content: "";
+  position: absolute;
+  left: 50%;
+  top: -0.5em;
+  bottom: -0.5em;
+  border-left: 1px solid var(--muted);
+}
+.return-track > span {
+  position: absolute;
+  left: 50%;
+  width: calc(var(--change) * 20%);
+  height: 100%;
+  background: var(--accent);
+}
+.return-track > .negative {
+  left: auto;
+  right: 50%;
+  background: #e39c78;
 }
 .weekly-scenarios details {
   margin: 0.65rem 0;

@@ -14,6 +14,7 @@ const requiredFiles = [
   "dist/about/index.html",
   "dist/en/about/index.html",
   "dist/trends/index.html",
+  "dist/weekly/index.html",
   "dist/en/trends/index.html",
   `dist/trends/${articleSlug}/index.html`,
   `dist/en/trends/${articleSlug}/index.html`,
@@ -64,6 +65,7 @@ export function verifyGeneratedSite(rootDir) {
   const zhHome = read("dist/index.html");
   const enHome = read("dist/en/index.html");
   const zhResearch = read("dist/trends/index.html");
+  const weeklyArchive = read("dist/weekly/index.html");
   const enResearch = read("dist/en/trends/index.html");
   const zhArticle = read(`dist/trends/${articleSlug}/index.html`);
   const enArticle = read(`dist/en/trends/${articleSlug}/index.html`);
@@ -80,6 +82,7 @@ export function verifyGeneratedSite(rootDir) {
       const frontmatter = read(path)?.match(/^---\r?\n([\s\S]*?)\r?\n---/)?.[1];
       const date = frontmatter?.match(/^date:[ \t]*["']?([^"'\s]+)["']?[ \t]*$/m)?.[1];
       const language = frontmatter?.match(/^lang:[ \t]*["']?(zh|en)["']?[ \t]*$/m)?.[1] ?? "zh";
+      const weekly = /^type:[ \t]*["']?weekly["']?[ \t]*$/m.test(frontmatter ?? "");
       const timestamp = Date.parse(date ?? "");
       if (!Number.isFinite(timestamp)) {
         fail("homepage-source-date", `missing or invalid date: ${path}`);
@@ -87,7 +90,7 @@ export function verifyGeneratedSite(rootDir) {
       }
       return {
         id: parts.includes("en") ? `en/${slug}` : slug,
-        slug, timestamp, language
+        slug, timestamp, language, weekly
       };
     })
     .filter(Boolean);
@@ -97,7 +100,7 @@ export function verifyGeneratedSite(rootDir) {
     if (!home.includes("ASTERWARD") || home.includes("SECURRENT")) fail(`homepage-${lang}-brand`, "brand is invalid");
     const featured = Array.from(home.matchAll(/<article class="hero-feature">([\s\S]*?)<\/article>/g));
     const previous = Array.from(home.matchAll(/<article class="feature-brief">([\s\S]*?)<\/article>/g));
-    const expected = trendSources.filter((entry) => entry.language === lang)
+    const expected = trendSources.filter((entry) => entry.language === lang && !entry.weekly)
       .sort((a, b) => b.timestamp - a.timestamp || a.id.localeCompare(b.id))
       .slice(0, 3);
     const expectedHeroCount = Math.min(expected.length, 1);
@@ -115,6 +118,20 @@ export function verifyGeneratedSite(rootDir) {
     });
     if (!home.includes('class="hero-intro"')) fail(`homepage-${lang}-intro`, "editorial hero introduction is missing");
     if (!home.includes("fonts.googleapis.com/css2?family=Noto+Sans+TC")) fail(`homepage-${lang}-font`, "Noto Sans TC link is missing");
+  }
+
+  const weeklyNotes = trendSources.filter((entry) => entry.language === "zh" && entry.weekly)
+    .sort((a, b) => b.timestamp - a.timestamp || a.id.localeCompare(b.id));
+  for (const { slug } of weeklyNotes) {
+    const link = `/trends/${slug}/"`;
+    const article = read(`dist/trends/${slug}/index.html`);
+    if (!weeklyArchive?.includes(link) || !article?.includes('/weekly/"')) {
+      fail("weekly-archive", `missing archive or return link for ${slug}`);
+    }
+    if (zhResearch?.includes(link)) fail("weekly-research", `${slug} appears in research`);
+  }
+  if (weeklyNotes.length && !zhHome?.includes(`/trends/${weeklyNotes[0].slug}/"`)) {
+    fail("weekly-home", "latest weekly note is missing from the homepage");
   }
 
   if (globalStyles !== undefined) {

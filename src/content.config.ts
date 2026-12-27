@@ -18,7 +18,7 @@ const baseSchema = z.object({
 const trends = defineCollection({
   loader: glob({ base: "./src/content/trends", pattern: "**/*.{md,mdx}" }),
   schema: baseSchema.extend({
-    type: z.literal("trend")
+    type: z.enum(["trend", "weekly"])
   })
 });
 
