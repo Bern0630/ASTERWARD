@@ -7,7 +7,9 @@ import { byLang, entryUrl, formatDate, latest } from "@/lib/content";
 import { withBase } from "@/lib/paths";
 
 let lang: "zh" | "en" = "en";
-const research = latest(byLang(await getCollection("trends", (entry) => entry.data.type === "trend"), lang), 3);
+const articles = byLang(await getCollection("trends"), lang);
+const research = latest(articles.filter((entry) => entry.data.type === "trend"), 3);
+const [weeklyNote] = latest(articles.filter((entry) => entry.data.type === "weekly"));
 const latestResearch = research[0];
 const additionalResearch = research.slice(1);
 const siteCopy = SITE_COPY[lang];
@@ -93,5 +95,26 @@ const copy = {
         <p>New research begins with a question worth investigating and is published only after the evidence has been tested.</p>
       </section>
     ) : null
+  }
+  {
+    weeklyNote && (
+      <section class="site-shell section" aria-labelledby="weekly-heading">
+        <div class="section-header">
+          <h2 id="weekly-heading">Weekly Trading Notes</h2>
+          <a class="text-link" href={withBase("/en/weekly/")}>Past editions →</a>
+        </div>
+        <article class="content-item">
+          <time datetime={weeklyNote.data.date.toISOString()}>
+            {formatDate(weeklyNote.data.date, "long", lang)}
+          </time>
+          <h3>
+            <a href={withBase(entryUrl("trends", weeklyNote.id, lang))}>
+              {weeklyNote.data.title.replace(/^Weekly Trading Notes \| /, "")}
+            </a>
+          </h3>
+          <p>{weeklyNote.data.summary}</p>
+        </article>
+      </section>
+    )
   }
 </BaseLayout>

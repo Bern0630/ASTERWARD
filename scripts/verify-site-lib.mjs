@@ -15,6 +15,7 @@ const requiredFiles = [
   "dist/en/about/index.html",
   "dist/trends/index.html",
   "dist/weekly/index.html",
+  "dist/en/weekly/index.html",
   "dist/en/trends/index.html",
   `dist/trends/${articleSlug}/index.html`,
   `dist/en/trends/${articleSlug}/index.html`,
@@ -65,7 +66,6 @@ export function verifyGeneratedSite(rootDir) {
   const zhHome = read("dist/index.html");
   const enHome = read("dist/en/index.html");
   const zhResearch = read("dist/trends/index.html");
-  const weeklyArchive = read("dist/weekly/index.html");
   const enResearch = read("dist/en/trends/index.html");
   const zhArticle = read(`dist/trends/${articleSlug}/index.html`);
   const enArticle = read(`dist/en/trends/${articleSlug}/index.html`);
@@ -120,18 +120,22 @@ export function verifyGeneratedSite(rootDir) {
     if (!home.includes("fonts.googleapis.com/css2?family=Noto+Sans+TC")) fail(`homepage-${lang}-font`, "Noto Sans TC link is missing");
   }
 
-  const weeklyNotes = trendSources.filter((entry) => entry.language === "zh" && entry.weekly)
-    .sort((a, b) => b.timestamp - a.timestamp || a.id.localeCompare(b.id));
-  for (const { slug } of weeklyNotes) {
-    const link = `/trends/${slug}/"`;
-    const article = read(`dist/trends/${slug}/index.html`);
-    if (!weeklyArchive?.includes(link) || !article?.includes('/weekly/"')) {
-      fail("weekly-archive", `missing archive or return link for ${slug}`);
+  for (const [lang, home, research] of [["zh", zhHome, zhResearch], ["en", enHome, enResearch]]) {
+    const prefix = lang === "en" ? "/en" : "";
+    const weeklyArchive = read(`dist${prefix}/weekly/index.html`);
+    const weeklyNotes = trendSources.filter((entry) => entry.language === lang && entry.weekly)
+      .sort((a, b) => b.timestamp - a.timestamp || a.id.localeCompare(b.id));
+    for (const { slug } of weeklyNotes) {
+      const link = `${prefix}/trends/${slug}/"`;
+      const article = read(`dist${prefix}/trends/${slug}/index.html`);
+      if (!weeklyArchive?.includes(link) || !article?.includes(`${prefix}/weekly/"`)) {
+        fail("weekly-archive", `missing archive or return link for ${slug} (${lang})`);
+      }
+      if (research?.includes(link)) fail("weekly-research", `${slug} appears in research (${lang})`);
     }
-    if (zhResearch?.includes(link)) fail("weekly-research", `${slug} appears in research`);
-  }
-  if (weeklyNotes.length && !zhHome?.includes(`/trends/${weeklyNotes[0].slug}/"`)) {
-    fail("weekly-home", "latest weekly note is missing from the homepage");
+    if (weeklyNotes.length && !home?.includes(`${prefix}/trends/${weeklyNotes[0].slug}/"`)) {
+      fail("weekly-home", `latest weekly note is missing from the homepage (${lang})`);
+    }
   }
 
   if (globalStyles !== undefined) {

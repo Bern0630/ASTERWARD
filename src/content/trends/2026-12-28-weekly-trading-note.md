@@ -5,6 +5,7 @@ type: "weekly"
 summary: "上週美股收高，台股跌破三萬八後反彈，馬股連漲三天。從晶片出口政策、核心通膨與就業數據回看市場反應，再追蹤本週美債標售、聯準會紀要和初領失業救濟金。"
 tags: ["操盤筆記", "美股期貨", "PCE", "聯準會", "外銷訂單"]
 lang: "zh"
+translationKey: "2026-12-28-weekly-trading-note"
 author: "ASTERWARD"
 ---
 市勢觀測所｜Asterward

@@ -36,7 +36,7 @@ const {
 const archiveLabels = {
   learning: lang === "zh" ? "返回學習歷程" : "Back to the Learning Journal",
   trends: lang === "zh" ? "返回研究" : "Back to Research",
-  weekly: "返回每週操盤筆記"
+  weekly: lang === "zh" ? "返回每週操盤筆記" : "Back to Weekly Trading Notes"
 };
 const toc = headings.filter((heading) => heading.depth === 2 || heading.depth === 3);
 const legacySessionTitles = lang === "zh"

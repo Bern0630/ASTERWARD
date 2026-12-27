@@ -40,6 +40,7 @@ export const NAV_ITEMS = {
   ],
   en: [
     { label: "Research", href: "/trends/" },
+    { label: "Weekly Trading Notes", href: "/weekly/" },
     { label: "Learning Journal", href: "/learning/" },
     { label: "About", href: "/about/" }
   ]

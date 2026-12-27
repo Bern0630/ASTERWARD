@@ -24,7 +24,7 @@ const { Content, headings } = await render(entry);
   headings={headings}
   lang="en"
   alternateUrl={alternateUrl}
-  archive="trends"
+  archive={entry.data.type === "weekly" ? "weekly" : "trends"}
 >
   <Content />
 </ArticleLayout>
