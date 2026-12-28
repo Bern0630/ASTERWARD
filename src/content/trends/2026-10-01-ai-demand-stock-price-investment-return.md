@@ -29,7 +29,7 @@ author: "ASTERWARD"
 
 ### 財報先證明了需求與定價能力
 
-美光公布截至 2026 年 9 月 3 日的 2026 會計年度第四季財報：[3]
+美光公布截至 2026 年 9 月 3 日的 2026 會計年度第四季財報： [Micron Technology][ref-3]
 
 | 指標 | 財報結果 |
 |---|---:|
@@ -43,7 +43,7 @@ author: "ASTERWARD"
 
 以營收指引中位數 615 億美元計算，下一季營收仍可能較本季增加約 13%。不過，調整後毛利率指引略低於本季，說明營收增加不必然帶來毛利率同步擴張。
 
-SK 海力士與三星半導體部門也呈現相同方向：HBM、伺服器記憶體與企業級 SSD 需求強勁，供應吃緊與價格改善推升營收。[4][5]
+SK 海力士與三星半導體部門也呈現相同方向：HBM、伺服器記憶體與企業級 SSD 需求強勁，供應吃緊與價格改善推升營收。 [SK hynix][ref-4] · [Samsung Electronics][ref-5]
 
 但這些數字有三個不能跳過的限制：
 
@@ -61,13 +61,13 @@ SK 海力士與三星半導體部門也呈現相同方向：HBM、伺服器記�
 
 因此，需求與獲利是公司基本面的問題；本益比則受到利率、風險偏好、成長能維持多久，以及市場原先已反映多少期待所影響。
 
-美國時間 9 月 30 日，美光是在正常交易時段結束後才公布財報。當天道瓊下跌 0.86%、S&P 500 下跌 0.25%、Nasdaq 上漲 0.24%，不能倒過來說成是美光財報造成。[1] 把兩組訊號放在一起的意義，是看見產業需求強勁時，利率與估值仍可使市場分化。
+美國時間 9 月 30 日，美光是在正常交易時段結束後才公布財報。當天道瓊下跌 0.86%、S&P 500 下跌 0.25%、Nasdaq 上漲 0.24%，不能倒過來說成是美光財報造成。 [路透美股報導][ref-1] 把兩組訊號放在一起的意義，是看見產業需求強勁時，利率與估值仍可使市場分化。
 
 **公司賺更多，不代表股票一定更貴。**
 
 ## 高利率的壓力，不只在股價上
 
-2026 年 9 月 30 日，美國 10 年期公債殖利率盤中觸及約 5.304%。[2] 長期殖利率偏高，除了壓低高估值資產的現值，也會提高企業新借款、舊債再融資與長期建設案的回報門檻。
+2026 年 9 月 30 日，美國 10 年期公債殖利率盤中觸及約 5.304%。 [The Wall Street Journal][ref-2] 長期殖利率偏高，除了壓低高估值資產的現值，也會提高企業新借款、舊債再融資與長期建設案的回報門檻。
 
 10 年期殖利率不等於 Fed 政策利率。它可以粗略拆成：
 
@@ -103,7 +103,7 @@ AI 基礎建設規模很大，供應商有時會用投資、擔保或採購承�
 
 ### NVIDIA：擔保不是已支付現金，但不能忽略
 
-NVIDIA 在 2027 會計年度第二季 10-Q 披露，為 SB Energy 相關資料中心專案提供最高合計 1,050 億美元的信用支持。專案涉及約 4.25 GW IT 負載，服務 OpenAI 關聯企業的租約。[7]
+NVIDIA 在 2027 會計年度第二季 10-Q 披露，為 SB Energy 相關資料中心專案提供最高合計 1,050 億美元的信用支持。專案涉及約 4.25 GW IT 負載，服務 OpenAI 關聯企業的租約。 [NVIDIA][ref-7]
 
 這是符合條件時的最大總曝險上限，不是 NVIDIA 已經支付 1,050 億美元。擔保會隨九個建設階段逐步生效，主要在特定租戶違約時觸發，第一期預計在 NVIDIA 2029 會計年度完成。
 
@@ -111,13 +111,13 @@ NVIDIA 在 2027 會計年度第二季 10-Q 披露，為 SB Energy 相關資料�
 
 ### Oracle：收入快速成長，資金投入也更大
 
-Oracle FY2027 第一季總營收成長 30% 至 193 億美元，雲端營收成長 62%，IaaS 成長 121%；營業現金流達 230 億美元，但自由現金流仍為負 50 億美元，公司同季完成 200 億美元普通股發行以支應資本投資。[8]
+Oracle FY2027 第一季總營收成長 30% 至 193 億美元，雲端營收成長 62%，IaaS 成長 121%；營業現金流達 230 億美元，但自由現金流仍為負 50 億美元，公司同季完成 200 億美元普通股發行以支應資本投資。 [Oracle][ref-8]
 
 這不表示 Oracle 的投資一定失敗，而是說明資料中心業者可能同時出現需求成長、收入成長與龐大現金缺口。只看營收，會漏掉設備支出、折舊、利息與外部融資。
 
 ### CoreWeave：訂單能見度很高，利息與建設支出也很高
 
-CoreWeave 2026 年第二季營收為 25.75 億美元，高於去年同期的 12.12 億美元；期末收入積壓約 1,040 億美元，顯示需求與合約能見度很高。[10]
+CoreWeave 2026 年第二季營收為 25.75 億美元，高於去年同期的 12.12 億美元；期末收入積壓約 1,040 億美元，顯示需求與合約能見度很高。 [CoreWeave][ref-10]
 
 但同一季資料也顯示：
 
@@ -127,7 +127,7 @@ CoreWeave 2026 年第二季營收為 25.75 億美元，高於去年同期的 12.
 - 購置不動產與設備支出為 64.22 億美元；
 - 公司在季末持有大量有追索權與無追索權債務。
 
-這正是「需求真實」與「投資回收仍需驗證」可以同時成立的例子。收入積壓也不是已收現金；CoreWeave 說明，積壓金額仍取決於交付與服務可用性等條件。[10]
+這正是「需求真實」與「投資回收仍需驗證」可以同時成立的例子。收入積壓也不是已收現金；CoreWeave 說明，積壓金額仍取決於交付與服務可用性等條件。 [CoreWeave][ref-10]
 
 **最後要看，有多少收入來自持續付費的客戶。**
 
@@ -173,44 +173,27 @@ AI 需求強勁與部分股票下跌並不矛盾。供應商財報回答的是�
 
 只有當這條鏈逐步成立，需求才真正轉化為可以持續的生意。
 
-## 資料與文獻來源
+## 資料來源
 
-[1] Reuters，2026-09-30。  
-*S&P 500 dips, Nasdaq higher after data shows moderate inflation rise.*  
-https://www.reuters.com/business/us-stock-futures-inch-up-yields-ease-inflation-report-looms-2026-09-30/
 
-[2] The Wall Street Journal，2026-09-30。  
-*Treasury Yields Hit Fresh Highs.*  
-https://www.wsj.com/economy/central-banking/u-s-treasury-yields-fall-on-dovish-leaning-fed-speech-d6451171
+- **Reuters，2026-09-30** — [S&P 500 dips, Nasdaq higher after data shows moderate inflation rise][ref-1]
+- **The Wall Street Journal，2026-09-30** — [Treasury Yields Hit Fresh Highs][ref-2]
+- **Micron Technology，2026-09-30** — [Micron Technology, Inc. Reports Record Fiscal Fourth-Quarter and Full-Year 2026 Results][ref-3]
+- **SK hynix，2026-07-29** — [SK hynix Announces 2Q26 Financial Results][ref-4]
+- **Samsung Electronics，2026-07-30** — [Samsung Electronics Announces Second Quarter 2026 Results][ref-5]
+- **S&P Dow Jones Indices** — [Dow Jones Industrial Average®][ref-6]
+- **NVIDIA，2026 年提交** — [Form 10-Q, Fiscal 2027 Second Quarter][ref-7]
+- **Oracle，2026-09-10** — [Oracle Announces Q1 Results Driven by Triple Digit Growth in Cloud Infrastructure Revenues][ref-8]
+- **Reuters，2026-09-30** — [AI borrowers face tough sell in risky corners of US credit market][ref-9]
+- **CoreWeave，2026-08-11** — [CoreWeave Reports Strong Second Quarter 2026 Results][ref-10]
 
-[3] Micron Technology，2026-09-30。  
-*Micron Technology, Inc. Reports Record Fiscal Fourth-Quarter and Full-Year 2026 Results.*  
-https://investors.micron.com/news/press-release/2026/Micron-Technology-Inc--Reports-Record-Fiscal-Fourth-Quarter-and-Full-Year-2026-Results/default.aspx
-
-[4] SK hynix，2026-07-29。  
-*SK hynix Announces 2Q26 Financial Results.*  
-https://news.skhynix.com/en/q2-2026-business-results/
-
-[5] Samsung Electronics，2026-07-30。  
-*Samsung Electronics Announces Second Quarter 2026 Results.*  
-https://news.samsung.com/global/samsung-electronics-announces-second-quarter-2026-results
-
-[6] S&P Dow Jones Indices。  
-*Dow Jones Industrial Average®.*  
-https://www.spglobal.com/spdji/en/indices/equity/dow-jones-industrial-average/
-
-[7] NVIDIA，2026 年提交。  
-*Form 10-Q, Fiscal 2027 Second Quarter.*  
-https://investor.nvidia.com/files/doc_financials/2027/NVDA-2027-Q2-10Q-Final-including-exhibits.pdf
-
-[8] Oracle，2026-09-10。  
-*Oracle Announces Q1 Results Driven by Triple Digit Growth in Cloud Infrastructure Revenues.*  
-https://investor.oracle.com/investor-news/news-details/2026/Oracle-Announces-Q1-Results-Driven-by-Triple-Digit-Growth-in-Cloud-Infrastructure-Revenues/default.aspx
-
-[9] Reuters，2026-09-30。  
-*AI borrowers face tough sell in risky corners of US credit market.*  
-https://www.reuters.com/legal/transactional/ai-borrowers-face-tough-sell-risky-corners-us-credit-market-2026-09-30/
-
-[10] CoreWeave，2026-08-11。  
-*CoreWeave Reports Strong Second Quarter 2026 Results.*  
-https://investors.coreweave.com/news/news-details/2026/CoreWeave-Reports-Strong-Second-Quarter-2026-Results/default.aspx
+[ref-1]: https://www.reuters.com/business/us-stock-futures-inch-up-yields-ease-inflation-report-looms-2026-09-30/
+[ref-2]: https://www.wsj.com/economy/central-banking/u-s-treasury-yields-fall-on-dovish-leaning-fed-speech-d6451171
+[ref-3]: https://investors.micron.com/news/press-release/2026/Micron-Technology-Inc--Reports-Record-Fiscal-Fourth-Quarter-and-Full-Year-2026-Results/default.aspx
+[ref-4]: https://news.skhynix.com/en/q2-2026-business-results/
+[ref-5]: https://news.samsung.com/global/samsung-electronics-announces-second-quarter-2026-results
+[ref-6]: https://www.spglobal.com/spdji/en/indices/equity/dow-jones-industrial-average/
+[ref-7]: https://investor.nvidia.com/files/doc_financials/2027/NVDA-2027-Q2-10Q-Final-including-exhibits.pdf
+[ref-8]: https://investor.oracle.com/investor-news/news-details/2026/Oracle-Announces-Q1-Results-Driven-by-Triple-Digit-Growth-in-Cloud-Infrastructure-Revenues/default.aspx
+[ref-9]: https://www.reuters.com/legal/transactional/ai-borrowers-face-tough-sell-risky-corners-us-credit-market-2026-09-30/
+[ref-10]: https://investors.coreweave.com/news/news-details/2026/CoreWeave-Reports-Strong-Second-Quarter-2026-Results/default.aspx

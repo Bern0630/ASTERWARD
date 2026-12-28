@@ -10,7 +10,7 @@ author: "ASTERWARD"
 ---
 On December 9, 2026, the Federal Reserve raised the federal funds target range by 25 basis points to **4.00%-4.25%**. Compared with the previous trading day, the 2-year Treasury yield fell from **4.83% to 4.78%** and the 10-year yield fell from **5.01% to 4.92%**.
 
-That decline was already visible in the daily data before the November CPI release. Of the 9-basis-point drop in the 10-year nominal yield, 7 basis points showed up in the real yield. The next day's CPI release cannot explain the previous day's move. [Fed decision](https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm) / [Fed H.15](https://www.federalreserve.gov/releases/H15/)
+That decline was already visible in the daily data before the November CPI release. Of the 9-basis-point drop in the 10-year nominal yield, 7 basis points showed up in the real yield. The next day's CPI release cannot explain the previous day's move. [Fed decision](https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm) · [Fed H.15](https://www.federalreserve.gov/releases/H15/)
 
 ## What happened, and when?
 
@@ -39,7 +39,7 @@ The FOMC statement came out at **2:00 p.m. ET on December 9**; CPI followed at *
 
 Long-term yields reflect expected short-term rates over the life of the bond and the compensation investors require for taking interest-rate risk, known as the **term premium**. The Fed can raise rates today while the 10-year yield falls if expected future short rates or the term premium fall enough.
 
-That does not mean the Fed turned dovish. The median December projection for the policy rate at the end of 2027 rose to **4.6% from 4.1% in September**. The dots summarize policymakers' individual judgments. They are neither commitments nor market prices. [Fed projections](https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20261209.htm) / [New York Fed: term premia](https://www.newyorkfed.org/research/data_indicators/term-premia-tabs)
+That does not mean the Fed turned dovish. The median December projection for the policy rate at the end of 2027 rose to **4.6% from 4.1% in September**. The dots summarize policymakers' individual judgments. They are neither commitments nor market prices. [Fed projections](https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20261209.htm) · [New York Fed: term premia](https://www.newyorkfed.org/research/data_indicators/term-premia-tabs)
 
 ## Most of the decline showed up in real yields
 
@@ -61,5 +61,5 @@ Start with fed funds futures or overnight index swaps and compare implied rates 
 
 If expected short rates or the term premium fall further, long-bond prices could benefit. If core inflation stays sticky or investors demand more compensation for holding long bonds, yields could rise again. The missing evidence is the change in **market-implied 2027 policy rates over the same intraday window**.
 
-**Original daily series:** [2-year nominal](https://fred.stlouisfed.org/series/DGS2) / [10-year nominal](https://fred.stlouisfed.org/series/DGS10) / [10-year real](https://fred.stlouisfed.org/series/DFII10).\
+**Original daily series:** [FRED 2-year nominal](https://fred.stlouisfed.org/series/DGS2) · [FRED 10-year nominal](https://fred.stlouisfed.org/series/DGS10) · [FRED 10-year real](https://fred.stlouisfed.org/series/DFII10).\
 Historical market analysis, not individualized investment advice.

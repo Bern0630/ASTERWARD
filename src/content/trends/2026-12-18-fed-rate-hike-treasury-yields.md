@@ -13,7 +13,7 @@ author: "ASTERWARD"
 
 12 月 9 日，Fed 把政策利率目標區間上調 1 碼，來到 **4.00%–4.25%**。同一天，美國 2 年期公債殖利率從 **4.83% 降到 4.78%**，10 年期從 **5.01% 降到 4.92%**。
 
-最值得留意的是時間順序：**這段下跌在 CPI 公布前就已經出現在日資料裡。** 而且，10 年期殖利率跌的 9 個基點中，有 7 個基點對應到實質殖利率下滑。簡單說，「隔天公布的通膨降了，所以前一天殖利率跌」不是這次的答案。[Fed 決策](https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm) · [Fed H.15](https://www.federalreserve.gov/releases/H15/)
+最值得留意的是時間順序：**這段下跌在 CPI 公布前就已經出現在日資料裡。** 而且，10 年期殖利率跌的 9 個基點中，有 7 個基點對應到實質殖利率下滑。簡單說，「隔天公布的通膨降了，所以前一天殖利率跌」不是這次的答案。 [Fed 決策](https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm) · [Fed H.15](https://www.federalreserve.gov/releases/H15/)
 
 ## 先把事情排回正確的順序
 
@@ -25,7 +25,7 @@ author: "ASTERWARD"
 | 12/10 | 公布 11 月 CPI | 4.78% | 4.93% | 2.80% | +15 bp |
 | 12/11 | 事件週週五 | 4.74% | 4.88% | 2.79% | +14 bp |
 
-*資料：Fed H.15／美國財政部，使用觀察日而非發布日。1 bp（基點）＝0.01 個百分點。美國財政部名目曲線使用約 15:30 的指示性買價報價估算，並非逐筆成交。*[資料口徑](https://home.treasury.gov/policy-issues/treasury-borrowing/interest-rate-statistics/treasury-yield-curve-methodology)
+*資料：Fed H.15／美國財政部，使用觀察日而非發布日。1 bp（基點）＝0.01 個百分點。美國財政部名目曲線使用約 15:30 的指示性買價報價估算，並非逐筆成交。* [美國財政部殖利率計算方法](https://home.treasury.gov/policy-issues/treasury-borrowing/interest-rate-statistics/treasury-yield-curve-methodology)
 
 <figure class="market-chart">
   <figcaption><strong>Fed 升息當天，美債殖利率下滑</strong><br>以 12 月 8 日為基準，單位為基點（bp）。日期為 2026 年 12 月 8 日至 11 日（美東時間）。</figcaption>
@@ -33,7 +33,7 @@ author: "ASTERWARD"
 
 ![相較 12 月 8 日，9 日、10 日與 11 日的 2 年期殖利率分別下跌 5、5、9 個基點，10 年期分別下跌 9、8、13 個基點。](../../assets/research/fed-treasury-yields-2026-12.svg)
 
-  <small>虛線標示 12 月 9 日的升息決議。<a href="https://www.federalreserve.gov/releases/H15/">聯準會 H.15</a></small>
+  <small>虛線標示 12 月 9 日的升息決議。 <a href="https://www.federalreserve.gov/releases/H15/">聯準會 H.15</a></small>
 </figure>
 
 FOMC 在 12 月 9 日 **14:00 美東時間**發布決策（台灣時間 12 月 10 日 03:00）；CPI 在美東隔天 **08:30** 公布（台灣時間 12 月 10 日 21:30）。日資料看得出跌幅早於 CPI，卻分不出有多少跌在聲明前、有多少跌在聲明或記者會後。
@@ -42,7 +42,7 @@ FOMC 在 12 月 9 日 **14:00 美東時間**發布決策（台灣時間 12 月 1
 
 Fed 調整的是隔夜資金的政策利率。買 2 年或 10 年公債的人，除了看今天的利率，還要想未來幾年的短期利率會在哪裡，以及為了承擔長期利率變動，需要多少額外補償，也就是**期限溢酬**。
 
-所以，今天升息和長債殖利率下跌可以同時發生。只要市場對未來短期利率的定價，或持有長債要求的補償降得夠多，長債殖利率就可能下降。但別急著把這次解讀成 Fed 轉鴿：12 月點陣圖的 **2027 年底政策利率中位數是 4.6%**，高於 9 月的 **4.1%**。那是官員各自判斷的中位數，既不是承諾，也不是市場的押注。[Fed 經濟預測](https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20261209.htm) · [紐約聯準銀行：期限溢酬](https://www.newyorkfed.org/research/data_indicators/term-premia-tabs)
+所以，今天升息和長債殖利率下跌可以同時發生。只要市場對未來短期利率的定價，或持有長債要求的補償降得夠多，長債殖利率就可能下降。但別急著把這次解讀成 Fed 轉鴿：12 月點陣圖的 **2027 年底政策利率中位數是 4.6%**，高於 9 月的 **4.1%**。那是官員各自判斷的中位數，既不是承諾，也不是市場的押注。 [Fed 經濟預測](https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20261209.htm) · [紐約聯準銀行：期限溢酬](https://www.newyorkfed.org/research/data_indicators/term-premia-tabs)
 
 ## 10 年期跌了 9 個基點，主要跌在哪裡？
 
@@ -54,9 +54,9 @@ Fed 調整的是隔夜資金的政策利率。買 2 年或 10 年公債的人，
 | 10 年期實質殖利率 | 2.88% | 2.81% | −7 bp |
 | 名目減實質（通膨補償代理） | 2.13% | 2.11% | −2 bp |
 
-這筆帳只能說，下滑主要反映在實質殖利率。它不能告訴我們市場是不是在押經濟轉弱：實質殖利率也會受未來實質利率與期限溢酬影響；名目債和 TIPS 的流動性差異，也會影響兩者的利差。所以這裡的通膨補償，不等於純粹的通膨預期。[Fed H.15](https://www.federalreserve.gov/releases/H15/)
+這筆帳只能說，下滑主要反映在實質殖利率。它不能告訴我們市場是不是在押經濟轉弱：實質殖利率也會受未來實質利率與期限溢酬影響；名目債和 TIPS 的流動性差異，也會影響兩者的利差。所以這裡的通膨補償，不等於純粹的通膨預期。 [Fed H.15](https://www.federalreserve.gov/releases/H15/)
 
-隔天的 CPI 同樣不能只看標題。11 月整體 CPI 月減 **0.1%**，核心 CPI 仍月增 **0.2%**；汽油價格月跌 **8.6%**，是拉低整體指數的最大因素。公布日 2 年期持平、10 年期小升 **1 bp**。這不代表 CPI 沒有盤中影響，只代表日資料不支持拿這份公布結果解釋前一天的跌幅。[BLS CPI](https://www.bls.gov/news.release/archives/cpi_12102026.htm)
+隔天的 CPI 同樣不能只看標題。11 月整體 CPI 月減 **0.1%**，核心 CPI 仍月增 **0.2%**；汽油價格月跌 **8.6%**，是拉低整體指數的最大因素。公布日 2 年期持平、10 年期小升 **1 bp**。這不代表 CPI 沒有盤中影響，只代表日資料不支持拿這份公布結果解釋前一天的跌幅。 [BLS CPI](https://www.bls.gov/news.release/archives/cpi_12102026.htm)
 
 ## 下一步要查的是：市場有沒有真的下修利率路徑？
 
@@ -70,5 +70,5 @@ Fed 調整的是隔夜資金的政策利率。買 2 年或 10 年公債的人，
 
 ---
 
-**原始日序列**：[2 年期名目 DGS2](https://fred.stlouisfed.org/series/DGS2) · [10 年期名目 DGS10](https://fred.stlouisfed.org/series/DGS10) · [10 年期實質 DFII10](https://fred.stlouisfed.org/series/DFII10)。  
+**原始日序列**：[FRED 2 年期名目 DGS2](https://fred.stlouisfed.org/series/DGS2) · [FRED 10 年期名目 DGS10](https://fred.stlouisfed.org/series/DGS10) · [FRED 10 年期實質 DFII10](https://fred.stlouisfed.org/series/DFII10)。\
 本文為歷史事件分析，不構成個別投資建議。

@@ -29,7 +29,7 @@ The further I looked, the clearer it became that reported results, corporate ear
 
 ### The results first confirm demand and pricing power
 
-Micron reported the following results for its fiscal fourth quarter ended September 3, 2026:[3]
+Micron reported the following results for its fiscal fourth quarter ended September 3, 2026: [Micron Technology][ref-3]
 
 | Metric | Result |
 |---|---:|
@@ -43,7 +43,7 @@ Micron reported the following results for its fiscal fourth quarter ended Septem
 
 At the $61.5 billion midpoint, next-quarter revenue could rise about 13% from the reported quarter. Yet adjusted gross-margin guidance is slightly below the latest result. Higher revenue therefore does not automatically mean that margins continue expanding.
 
-SK hynix and Samsung's semiconductor division point in the same direction. HBM, server memory, and enterprise SSD demand remained strong, while tighter supply and better pricing supported revenue.[4][5]
+SK hynix and Samsung's semiconductor division point in the same direction. HBM, server memory, and enterprise SSD demand remained strong, while tighter supply and better pricing supported revenue. [SK hynix][ref-4] · [Samsung Electronics][ref-5]
 
 Three limitations matter:
 
@@ -61,13 +61,13 @@ Suppose expected earnings are 10 per share and the market pays 30 times earnings
 
 Demand and profit are operating questions. The valuation multiple also depends on interest rates, risk appetite, the durability of growth, and how much good news was already priced in.
 
-Micron released its results after the regular US trading session on September 30. That day's 0.86% decline in the Dow, 0.25% decline in the S&P 500, and 0.24% gain in the Nasdaq therefore should not be attributed backward to Micron's report.[1] The useful comparison is that strong industry demand can coexist with market divergence caused by rates and valuation.
+Micron released its results after the regular US trading session on September 30. That day's 0.86% decline in the Dow, 0.25% decline in the S&P 500, and 0.24% gain in the Nasdaq therefore should not be attributed backward to Micron's report. [Reuters equities][ref-1] The useful comparison is that strong industry demand can coexist with market divergence caused by rates and valuation.
 
 **A company can earn more without its stock becoming more expensive.**
 
 ## High Rates Pressure More Than Stock Valuations
 
-The US 10-year Treasury yield touched approximately 5.304% intraday on September 30, 2026.[2] A high long-term yield reduces the present value of long-duration assets and raises the hurdle rate for new borrowing, refinancing, and long-lived construction projects.
+The US 10-year Treasury yield touched approximately 5.304% intraday on September 30, 2026. [The Wall Street Journal][ref-2] A high long-term yield reduces the present value of long-duration assets and raises the hurdle rate for new borrowing, refinancing, and long-lived construction projects.
 
 The 10-year yield is not the Federal Reserve's policy rate. It can be simplified as:
 
@@ -103,7 +103,7 @@ Financing support is not proof of a bubble. The relevant questions are who carri
 
 ### NVIDIA: a guarantee is not cash already paid, but it still matters
 
-In its fiscal 2027 second-quarter Form 10-Q, NVIDIA disclosed up to $105 billion of credit support for SB Energy data-center projects. The projects involve approximately 4.25 GW of IT load and leases serving an OpenAI-related entity.[7]
+In its fiscal 2027 second-quarter Form 10-Q, NVIDIA disclosed up to $105 billion of credit support for SB Energy data-center projects. The projects involve approximately 4.25 GW of IT load and leases serving an OpenAI-related entity. [NVIDIA][ref-7]
 
 The $105 billion is maximum gross exposure under specified conditions, not cash already paid by NVIDIA. The support becomes effective across nine project phases and is mainly triggered by specified tenant defaults. The first phase is expected to be completed in NVIDIA's fiscal 2029.
 
@@ -111,13 +111,13 @@ Such arrangements can reduce financing friction and expand long-term equipment d
 
 ### Oracle: revenue growth and a larger capital need can coexist
 
-Oracle's fiscal 2027 first-quarter revenue rose 30% to \$19.3 billion, cloud revenue grew 62%, and IaaS revenue grew 121%. Operating cash flow reached \$23 billion, yet free cash flow was negative \$5 billion. The company also completed a \$20 billion common-stock issuance to support its capital program.[8]
+Oracle's fiscal 2027 first-quarter revenue rose 30% to \$19.3 billion, cloud revenue grew 62%, and IaaS revenue grew 121%. Operating cash flow reached \$23 billion, yet free cash flow was negative \$5 billion. The company also completed a \$20 billion common-stock issuance to support its capital program. [Oracle][ref-8]
 
 This does not show that Oracle's investment will fail. It shows that a data-center operator can report rapid demand, revenue, and operating-cash-flow growth while its construction program consumes even more cash. Revenue alone misses equipment spending, depreciation, interest, and external financing.
 
 ### CoreWeave: high backlog visibility comes with high interest and construction spending
 
-CoreWeave reported second-quarter 2026 revenue of \$2.575 billion, up from \$1.212 billion a year earlier. Revenue backlog was approximately \$104 billion, indicating substantial demand and contractual visibility.[10]
+CoreWeave reported second-quarter 2026 revenue of \$2.575 billion, up from \$1.212 billion a year earlier. Revenue backlog was approximately \$104 billion, indicating substantial demand and contractual visibility. [CoreWeave][ref-10]
 
 The same quarter also showed:
 
@@ -127,7 +127,7 @@ The same quarter also showed:
 - $6.422 billion of property and equipment purchases; and
 - substantial recourse and non-recourse debt at quarter end.
 
-This is a clear example of genuine demand and unproven investment recovery coexisting. Backlog is not cash already collected. CoreWeave states that recognizing it still depends on delivery and service availability requirements.[10]
+This is a clear example of genuine demand and unproven investment recovery coexisting. Backlog is not cash already collected. CoreWeave states that recognizing it still depends on delivery and service availability requirements. [CoreWeave][ref-10]
 
 **The final question is how much revenue comes from customers who can keep paying.**
 
@@ -175,42 +175,25 @@ That is the point at which strong demand becomes a durable business.
 
 ## Sources
 
-[1] Reuters, September 30, 2026.  
-*S&P 500 dips, Nasdaq higher after data shows moderate inflation rise.*  
-https://www.reuters.com/business/us-stock-futures-inch-up-yields-ease-inflation-report-looms-2026-09-30/
 
-[2] The Wall Street Journal, September 30, 2026.  
-*Treasury Yields Hit Fresh Highs.*  
-https://www.wsj.com/economy/central-banking/u-s-treasury-yields-fall-on-dovish-leaning-fed-speech-d6451171
+- **Reuters, September 30, 2026** — [S&P 500 dips, Nasdaq higher after data shows moderate inflation rise][ref-1]
+- **The Wall Street Journal, September 30, 2026** — [Treasury Yields Hit Fresh Highs][ref-2]
+- **Micron Technology, September 30, 2026** — [Micron Technology, Inc. Reports Record Fiscal Fourth-Quarter and Full-Year 2026 Results][ref-3]
+- **SK hynix, July 29, 2026** — [SK hynix Announces 2Q26 Financial Results][ref-4]
+- **Samsung Electronics, July 30, 2026** — [Samsung Electronics Announces Second Quarter 2026 Results][ref-5]
+- **S&P Dow Jones Indices** — [Dow Jones Industrial Average®][ref-6]
+- **NVIDIA, filed in 2026** — [Form 10-Q, Fiscal 2027 Second Quarter][ref-7]
+- **Oracle, September 10, 2026** — [Oracle Announces Q1 Results Driven by Triple Digit Growth in Cloud Infrastructure Revenues][ref-8]
+- **Reuters, September 30, 2026** — [AI borrowers face tough sell in risky corners of US credit market][ref-9]
+- **CoreWeave, August 11, 2026** — [CoreWeave Reports Strong Second Quarter 2026 Results][ref-10]
 
-[3] Micron Technology, September 30, 2026.  
-*Micron Technology, Inc. Reports Record Fiscal Fourth-Quarter and Full-Year 2026 Results.*  
-https://investors.micron.com/news/press-release/2026/Micron-Technology-Inc--Reports-Record-Fiscal-Fourth-Quarter-and-Full-Year-2026-Results/default.aspx
-
-[4] SK hynix, July 29, 2026.  
-*SK hynix Announces 2Q26 Financial Results.*  
-https://news.skhynix.com/en/q2-2026-business-results/
-
-[5] Samsung Electronics, July 30, 2026.  
-*Samsung Electronics Announces Second Quarter 2026 Results.*  
-https://news.samsung.com/global/samsung-electronics-announces-second-quarter-2026-results
-
-[6] S&P Dow Jones Indices.  
-*Dow Jones Industrial Average®.*  
-https://www.spglobal.com/spdji/en/indices/equity/dow-jones-industrial-average/
-
-[7] NVIDIA, filed in 2026.  
-*Form 10-Q, Fiscal 2027 Second Quarter.*  
-https://investor.nvidia.com/files/doc_financials/2027/NVDA-2027-Q2-10Q-Final-including-exhibits.pdf
-
-[8] Oracle, September 10, 2026.  
-*Oracle Announces Q1 Results Driven by Triple Digit Growth in Cloud Infrastructure Revenues.*  
-https://investor.oracle.com/investor-news/news-details/2026/Oracle-Announces-Q1-Results-Driven-by-Triple-Digit-Growth-in-Cloud-Infrastructure-Revenues/default.aspx
-
-[9] Reuters, September 30, 2026.  
-*AI borrowers face tough sell in risky corners of US credit market.*  
-https://www.reuters.com/legal/transactional/ai-borrowers-face-tough-sell-risky-corners-us-credit-market-2026-09-30/
-
-[10] CoreWeave, August 11, 2026.  
-*CoreWeave Reports Strong Second Quarter 2026 Results.*  
-https://investors.coreweave.com/news/news-details/2026/CoreWeave-Reports-Strong-Second-Quarter-2026-Results/default.aspx
+[ref-1]: https://www.reuters.com/business/us-stock-futures-inch-up-yields-ease-inflation-report-looms-2026-09-30/
+[ref-2]: https://www.wsj.com/economy/central-banking/u-s-treasury-yields-fall-on-dovish-leaning-fed-speech-d6451171
+[ref-3]: https://investors.micron.com/news/press-release/2026/Micron-Technology-Inc--Reports-Record-Fiscal-Fourth-Quarter-and-Full-Year-2026-Results/default.aspx
+[ref-4]: https://news.skhynix.com/en/q2-2026-business-results/
+[ref-5]: https://news.samsung.com/global/samsung-electronics-announces-second-quarter-2026-results
+[ref-6]: https://www.spglobal.com/spdji/en/indices/equity/dow-jones-industrial-average/
+[ref-7]: https://investor.nvidia.com/files/doc_financials/2027/NVDA-2027-Q2-10Q-Final-including-exhibits.pdf
+[ref-8]: https://investor.oracle.com/investor-news/news-details/2026/Oracle-Announces-Q1-Results-Driven-by-Triple-Digit-Growth-in-Cloud-Infrastructure-Revenues/default.aspx
+[ref-9]: https://www.reuters.com/legal/transactional/ai-borrowers-face-tough-sell-risky-corners-us-credit-market-2026-09-30/
+[ref-10]: https://investors.coreweave.com/news/news-details/2026/CoreWeave-Reports-Strong-Second-Quarter-2026-Results/default.aspx

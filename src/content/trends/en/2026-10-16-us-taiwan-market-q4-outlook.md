@@ -30,23 +30,23 @@ I therefore looked at U.S. corporate capital spending alongside Taiwan's exports
 
 ### United States: Demand remains resilient, but inflation limits policy flexibility
 
-U.S. real GDP grew at annualized quarterly rates of 2.5% in Q1 and 2.2% in Q2. Real final sales to private domestic purchasers rose 4.6% in Q2. Because this measure consists of consumer spending and private fixed investment, it is closer to final private demand than GDP that also includes inventories and government spending.[1]
+U.S. real GDP grew at annualized quarterly rates of 2.5% in Q1 and 2.2% in Q2. Real final sales to private domestic purchasers rose 4.6% in Q2. Because this measure consists of consumer spending and private fixed investment, it is closer to final private demand than GDP that also includes inventories and government spending. [BEA GDP][ref-1]
 
 Higher funding costs did not immediately stall the economy. Consumption, information equipment, and data-center construction continued to support business demand.
 
-The pressure came from prices. Headline CPI inflation rose from 3.4% in August to 3.7% in September, while core CPI was 2.6%. Energy accounted for a meaningful part of the increase, but overall inflation remained above the Fed's objective.[2]
+The pressure came from prices. Headline CPI inflation rose from 3.4% in August to 3.7% in September, while core CPI was 2.6%. Energy accounted for a meaningful part of the increase, but overall inflation remained above the Fed's objective. [BLS CPI][ref-2]
 
-In September, the Fed raised its policy range by 25 basis points to 3.75%-4.00%. Its statement described economic activity as solid and private spending as resilient, while also noting that inflation remained elevated.[3]
+In September, the Fed raised its policy range by 25 basis points to 3.75%-4.00%. Its statement described economic activity as solid and private spending as resilient, while also noting that inflation remained elevated. [Fed statement][ref-3]
 
 That leaves two forces at work in Q4. Investment and demand still support growth, but inflation and funding costs raise the return hurdle that new projects must clear.
 
-The labor market looks softer, not broken. Nonfarm payrolls increased by 29,000 in September and unemployment stood at 4.2%. Real average hourly earnings were 0.7% lower than a year earlier.[4][5] Business investment and output can grow without immediately improving household purchasing power.
+The labor market looks softer, not broken. Nonfarm payrolls increased by 29,000 in September and unemployment stood at 4.2%. Real average hourly earnings were 0.7% lower than a year earlier. [BLS employment][ref-4] · [BLS real earnings][ref-5] Business investment and output can grow without immediately improving household purchasing power.
 
 ### Taiwan: Exports and GDP are strong, but growth remains concentrated
 
-Taiwan's real GDP increased 15.43% year over year in Q1 and 12.93% in Q2, bringing first-half growth to 14.15%. These are year-over-year rates and should not be compared directly with annualized quarter-over-quarter U.S. figures.[6]
+Taiwan's real GDP increased 15.43% year over year in Q1 and 12.93% in Q2, bringing first-half growth to 14.15%. These are year-over-year rates and should not be compared directly with annualized quarter-over-quarter U.S. figures. [DGBAS][ref-6]
 
-Exports increased 44.6% year over year in Q3 and 46.2% over the first nine months. September exports rose 60.9% to US$87.22 billion.[7]
+Exports increased 44.6% year over year in Q3 and 46.2% over the first nine months. September exports rose 60.9% to US$87.22 billion. [Taiwan Ministry of Finance][ref-7]
 
 AI, high-performance computing, electronic-component upgrades, product launches, and pricing were the main drivers. Non-electronics and non-ICT exports also increased 25.4% in September. That hints at some improvement beyond technology, but one month is not enough to establish a broad recovery.
 
@@ -63,7 +63,7 @@ The table shows price returns through September 30. It excludes dividends and do
 | S&P 500 | About 11.8% |
 | Dow Jones Industrial Average | About 5.9% |
 
-The Taiwan Weighted Index climbed from 28,963.60 at the end of 2025 to 47,940.13 on September 30, 2026, a gain of roughly 65.5%.[8][9]
+The Taiwan Weighted Index climbed from 28,963.60 at the end of 2025 to 47,940.13 on September 30, 2026, a gain of roughly 65.5%. [TWSE annual data][ref-8] · [TWSE Sept. 30][ref-9]
 
 That is a powerful return, but it is not the average experience of the full market. Large-cap stocks exert an outsized influence on the index, and their prices reflect both reported earnings and expectations for future demand, margins, and capital spending.
 
@@ -71,7 +71,7 @@ The relevant Q4 question is:
 
 **Can actual earnings and company guidance continue to support the expectations already embedded in prices?**
 
-Holiday spending, product launches, and year-end portfolio positioning often support Q4 activity, but seasonality is not a probability forecast for this year's market. Apple also notes that holiday demand usually makes its fiscal first-quarter sales higher, while product launches affect when distribution channels build new inventory and clear old models.[10]
+Holiday spending, product launches, and year-end portfolio positioning often support Q4 activity, but seasonality is not a probability forecast for this year's market. Apple also notes that holiday demand usually makes its fiscal first-quarter sales higher, while product launches affect when distribution channels build new inventory and clear old models. [Apple 10-Q][ref-10]
 
 Supplier restocking, factory production, and consumer purchases do not necessarily occur in the same quarter. More supplier shipments show that goods have moved to the next stage, not that final demand has already been realized.
 
@@ -85,7 +85,7 @@ A delay at any stage can lengthen the return period.
 
 ### TSMC shows that part of the demand has become profit
 
-TSMC reported third-quarter revenue of NT\$1.494 trillion, up 50.9% year over year. Net income attributable to shareholders reached NT\$763.1 billion, up 68.7%, and gross margin was 66.4%.[11]
+TSMC reported third-quarter revenue of NT\$1.494 trillion, up 50.9% year over year. Net income attributable to shareholders reached NT\$763.1 billion, up 68.7%, and gross margin was 66.4%. [TSMC earnings][ref-11]
 
 For TSMC, advanced-node demand is no longer just an order forecast or industry projection. It has become reported revenue and profit.
 
@@ -104,7 +104,7 @@ Optical networking, CPO, advanced materials, and data-center power may all benef
 | Production | Capacity is installed and shipments have begun | Margins and orders will persist |
 | Realized | Related revenue, profit, and cash flow appear in results | Growth will be durable |
 
-Largan has said that a fiber-array product passed qualification with one customer and that it expects capacity to be in place by the end of Q2 2027. It targets the second half of 2027 for volume production of its fiber-array unit.[12]
+Largan has said that a fiber-array product passed qualification with one customer and that it expects capacity to be in place by the end of Q2 2027. It targets the second half of 2027 for volume production of its fiber-array unit. [CNA Oct. 8][ref-12]
 
 Those are concrete qualification and capacity milestones. They are not evidence of a large 2026 revenue contribution. Glass materials, advanced packaging, and 800V power architectures should be judged the same way: demonstrations, joint development, qualification, production shipments, and financial contribution need separate records.
 
@@ -114,9 +114,9 @@ An industry direction can be valid while an individual company's revenue and pro
 
 After September CPI was released on October 14, markets reassessed rate risk, AI-infrastructure financing costs, and investment returns.
 
-The S&P 500 fell about 1.1% and the Nasdaq about 1.9% that day, with AI and semiconductor shares among the main sources of pressure.[13]
+The S&P 500 fell about 1.1% and the Nasdaq about 1.9% that day, with AI and semiconductor shares among the main sources of pressure. [AP][ref-13]
 
-On the following day, the Taiwan Weighted Index fell 1,655.96 points, or 3.41%, to 46,969.87.[14]
+On the following day, the Taiwan Weighted Index fell 1,655.96 points, or 3.41%, to 46,969.87. [TWSE Oct. 15][ref-14]
 
 | Investor group | Net trading on October 15 |
 |---|---:|
@@ -125,7 +125,7 @@ On the following day, the Taiwan Weighted Index fell 1,655.96 points, or 3.41%, 
 | Dealers | NT$95.824 billion net sold |
 | Total | NT$370.076 billion net sold |
 
-The three institutional groups were not all sellers. A meaningful share of dealer selling came from hedging and should not be read entirely as a bearish directional view. Foreign net selling also does not mean that the same amount of capital immediately left Taiwan.[15]
+The three institutional groups were not all sellers. A meaningful share of dealer selling came from hedging and should not be read entirely as a bearish directional view. Foreign net selling also does not mean that the same amount of capital immediately left Taiwan. [CNA Oct. 15][ref-15]
 
 **A one-day selloff does not prove that demand has reversed. It does, however, reveal how sensitive valuations have become.**
 
@@ -205,49 +205,37 @@ Stock prices, however, rose first. The Q4 question has moved beyond order volume
 
 ## Sources
 
-[1] U.S. Bureau of Economic Analysis, third estimate of Q2 2026 GDP.  
-https://www.bea.gov/news/2026/gdp-third-estimate-industries-corporate-profits-state-gdp-and-state-personal-income-2nd
 
-[2] U.S. Bureau of Labor Statistics, September 2026 Consumer Price Index.  
-https://www.bls.gov/news.release/archives/cpi_10142026.htm
-
-[3] Federal Reserve, September 2026 policy statement.  
-https://www.federalreserve.gov/newsevents/pressreleases/monetary20260916a.htm
-
-[4] U.S. Bureau of Labor Statistics, September 2026 Employment Situation.  
-https://www.bls.gov/news.release/archives/empsit_10022026.htm
-
-[5] U.S. Bureau of Labor Statistics, September 2026 real earnings.  
-https://www.bls.gov/news.release/realer.nr0.htm
-
-[6] Taiwan Directorate-General of Budget, Accounting and Statistics, Q2 2026 national income statistics.  
-https://www.dgbas.gov.tw/News_Content.aspx?n=3602&s=236591
-
-[7] Taiwan Ministry of Finance, September 2026 trade statistics.  
-https://www.mof.gov.tw/Eng/singlehtml/f48d641f159a4866b1d31c0916fbcc71?cntId=c4c81d1e185c4e85a192a0fb65f7cd64
-
-[8] Taiwan Stock Exchange, 2025 market data.  
-https://wwwc.twse.com.tw/downloads/zh/about/company/factbook/2026/0.0105.html
-
-[9] Taiwan Stock Exchange, September 30, 2026 market index report.  
-https://www.twse.com.tw/exchangeReport/MI_INDEX?date=20260930&response=html&type=ALLBUT0999
-
-[10] Apple, Form 10-Q discussion of seasonality and channel inventory.  
-https://www.sec.gov/Archives/edgar/data/320193/000032019326000006/aapl-20251227.htm
-
-[11] TSMC, Q3 2026 results and Q4 outlook.  
-https://investor.tsmc.com/chinese/quarterly-results/2026/q3
-
-[12] Central News Agency, Largan FA qualification and FAU production plan.  
-https://www.cna.com.tw/news/afe/202610080326.aspx
-
-[13] Associated Press, U.S. market close on October 14, 2026.  
-https://apnews.com/article/704d3190f0fba2908df07c85f26346ec
-
-[14] Taiwan Stock Exchange, October 15, 2026 market index report.  
-https://www.twse.com.tw/exchangeReport/MI_INDEX?date=20261015&response=html&type=ALLBUT0999
-
-[15] Central News Agency, institutional net trading on October 15, 2026.  
-https://www.cna.com.tw/news/afe/202610150277.aspx
+- **U.S. Bureau of Economic Analysis** — [third estimate of Q2 2026 GDP][ref-1]
+- **U.S. Bureau of Labor Statistics** — [September 2026 Consumer Price Index][ref-2]
+- **Federal Reserve** — [September 2026 policy statement][ref-3]
+- **U.S. Bureau of Labor Statistics** — [September 2026 Employment Situation][ref-4]
+- **U.S. Bureau of Labor Statistics** — [September 2026 real earnings][ref-5]
+- **Taiwan Directorate-General of Budget** — [Accounting and Statistics, Q2 2026 national income statistics][ref-6]
+- **Taiwan Ministry of Finance** — [September 2026 trade statistics][ref-7]
+- **Taiwan Stock Exchange** — [2025 market data][ref-8]
+- **Taiwan Stock Exchange** — [September 30, 2026 market index report][ref-9]
+- **Apple** — [Form 10-Q discussion of seasonality and channel inventory][ref-10]
+- **TSMC** — [Q3 2026 results and Q4 outlook][ref-11]
+- **Central News Agency** — [Largan FA qualification and FAU production plan][ref-12]
+- **Associated Press** — [U.S. market close on October 14, 2026][ref-13]
+- **Taiwan Stock Exchange** — [October 15, 2026 market index report][ref-14]
+- **Central News Agency** — [institutional net trading on October 15, 2026][ref-15]
 
 This article distinguishes reported results, company guidance, and research inferences. Historical returns do not predict future performance, and company plans are not the same as realized outcomes.
+
+[ref-1]: https://www.bea.gov/news/2026/gdp-third-estimate-industries-corporate-profits-state-gdp-and-state-personal-income-2nd
+[ref-2]: https://www.bls.gov/news.release/archives/cpi_10142026.htm
+[ref-3]: https://www.federalreserve.gov/newsevents/pressreleases/monetary20260916a.htm
+[ref-4]: https://www.bls.gov/news.release/archives/empsit_10022026.htm
+[ref-5]: https://www.bls.gov/news.release/realer.nr0.htm
+[ref-6]: https://www.dgbas.gov.tw/News_Content.aspx?n=3602&s=236591
+[ref-7]: https://www.mof.gov.tw/Eng/singlehtml/f48d641f159a4866b1d31c0916fbcc71?cntId=c4c81d1e185c4e85a192a0fb65f7cd64
+[ref-8]: https://wwwc.twse.com.tw/downloads/zh/about/company/factbook/2026/0.0105.html
+[ref-9]: https://www.twse.com.tw/exchangeReport/MI_INDEX?date=20260930&response=html&type=ALLBUT0999
+[ref-10]: https://www.sec.gov/Archives/edgar/data/320193/000032019326000006/aapl-20251227.htm
+[ref-11]: https://investor.tsmc.com/chinese/quarterly-results/2026/q3
+[ref-12]: https://www.cna.com.tw/news/afe/202610080326.aspx
+[ref-13]: https://apnews.com/article/704d3190f0fba2908df07c85f26346ec
+[ref-14]: https://www.twse.com.tw/exchangeReport/MI_INDEX?date=20261015&response=html&type=ALLBUT0999
+[ref-15]: https://www.cna.com.tw/news/afe/202610150277.aspx

@@ -16,9 +16,9 @@ author: "ASTERWARD"
 
 **第一，週四凌晨的聯準會紀要。** 12 月會議把政策利率上調一碼至 4.00% 至 4.25%，官員對 2027 年底利率的預測中位數卻從 9 月的 4.1% 升到 4.6%。這週要看委員如何權衡通膨再度升溫與就業降溫的風險。若兩年期美債殖利率和美元同步走高，科技股期貨、台幣與馬幣都值得跟著看。 [聯準會，12/9 決議](https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm) · [聯準會，12/9 經濟預測](https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20261209.htm)
 
-**第二，週二、週三凌晨的美債標售。** 美國財政部預計發行合計 1,830 億美元的兩年、五年與七年期公債。上週四，十年期殖利率已在 5.02%。若投標需求偏弱，殖利率再升，市場可能先調高股票估值採用的折現率。可以比較科技股期貨和大盤期貨，看看誰反應更大。 [美國財政部，11/4 發債規劃](https://home.treasury.gov/news/press-releases/sb0678) · [標售時間與前次結果，12/25](https://cedarglobalmarkets.com/2026/12/25/treasury-auctions-next-week-183-billion-2/)
+**第二，週二、週三凌晨的美債標售。** 美國財政部預計發行合計 1,830 億美元的兩年、五年與七年期公債。上週四，十年期殖利率已在 5.02%。若投標需求偏弱，殖利率再升，市場可能先調高股票估值採用的折現率。可以比較科技股期貨和大盤期貨，看看誰反應更大。 [美國財政部，11/4 發債規劃](https://home.treasury.gov/news/press-releases/sb0678) · [Cedar Global Markets，12/25 標售預覽](https://cedarglobalmarkets.com/2026/12/25/treasury-auctions-next-week-183-billion-2/)
 
-**第三，週四晚間的美國初領失業救濟金。** 上週消費者信心大跌，初領人數卻仍低。若企業開始裁員，市場對消費和獲利的預期也可能跟著下修。若初領維持低位，市場更可能繼續關注利率。這是本週適合拿來做五分鐘復盤的數據。 [U.S. Bank，12/23](https://www.usbank.com/content/dam/usbank/en/documents/pdfs/corporate-and-commercial-banking/econ-weekly-pdf-12-23-26.pdf#page=8)
+**第三，週四晚間的美國初領失業救濟金。** 上週消費者信心大跌，初領人數卻仍低。若企業開始裁員，市場對消費和獲利的預期也可能跟著下修。若初領維持低位，市場更可能繼續關注利率。這是本週適合拿來做五分鐘復盤的數據。 [U.S. Bank 經濟週報，12/23，第 8 頁](https://www.usbank.com/content/dam/usbank/en/documents/pdfs/corporate-and-commercial-banking/econ-weekly-pdf-12-23-26.pdf#page=8)
 
 亞洲市場還有一個問題。台灣和馬來西亞的出口相關數據很強，中國製造業新訂單卻仍在收縮。週一看馬國出口量，週四看中國新訂單，檢查需求回升有沒有擴散到更多產業。
 
@@ -42,20 +42,20 @@ author: "ASTERWARD"
       <text x="42" y="218">12/18</text><text x="148.5" y="218">12/21</text><text x="255" y="218">12/22</text><text x="361.5" y="218">12/23</text><text x="468" y="218">12/24</text>
     </g>
   </svg>
-  <small>單位為點，標籤取整數。虛線為前一週收盤。<a href="https://www.twse.com.tw/rwd/zh/afterTrading/FMTQIK?date=20261221&amp;response=html">臺灣證券交易所每日行情</a></small>
+  <small>單位為點，標籤取整數。虛線為前一週收盤。 <a href="https://www.twse.com.tw/rwd/zh/afterTrading/FMTQIK?date=20261221&amp;response=html">臺灣證券交易所每日行情</a></small>
 </figure>
 
 ### 週一至週三，台股三天走完一趟來回
 
 台股週一大漲 1,083.31 點，收在 39,520.69 點。週二回吐 853.20 點，週三再跌 1,396.36 點，收在 37,271.13 點。兩天合計跌掉 2,249.56 點，超過週一漲幅的兩倍。 [台灣證交所，12/21–24 每日行情](https://www.twse.com.tw/rwd/zh/afterTrading/FMTQIK?date=20261221&response=html) · [新光證券，12/23 盤後整理](https://www.skis.com.tw/Report/market/%E5%8F%B0%E8%82%A1%E7%9B%A4%E5%BE%8C%E6%95%B4%E7%90%86_20261223.html)
 
-台灣時間週三凌晨，美股已因晶片出口限制法案的消息承壓。Nasdaq 綜合指數跌 1.1%，標普 500 跌 0.4%，標普成分股裡上漲的家數仍占多數。台股當天下午收盤時，美國 PCE 要再等八小時才公布。若要找這段跌勢的原因，先查半導體權值股和美股科技股前一晚的表現。 [美聯社，美國時間 12/22 收盤](https://apnews.com/article/81b7338f9b46570a9ce82b7cd2427304) · [美國經濟分析局，12/23](https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026)
+台灣時間週三凌晨，美股已因晶片出口限制法案的消息承壓。Nasdaq 綜合指數跌 1.1%，標普 500 跌 0.4%，標普成分股裡上漲的家數仍占多數。台股當天下午收盤時，美國 PCE 要再等八小時才公布。若要找這段跌勢的原因，先查半導體權值股和美股科技股前一晚的表現。 [美聯社，美國時間 12/22 收盤](https://apnews.com/article/81b7338f9b46570a9ce82b7cd2427304) · [美國經濟分析局，12/23 個人所得與支出](https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026)
 
 ### 週三 21:30，通膨和訂單傳出不同訊號
 
-12 月 23 日晚間，美國公布 11 月核心個人消費支出物價指數（PCE）。年增率 **3.4%**，比市場預期高 0.1 個百分點。幾個小時後，Nasdaq 綜合指數收漲 **1.1%**。如果只看通膨標題，很容易錯過當晚市場同時收到的其他訊息。 [美國經濟分析局，12/23](https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026) · [U.S. Bank 彙整的市場共識，12/18](https://www.usbank.com/content/dam/usbank/en/documents/pdfs/corporate-and-commercial-banking/econ-weekly-pdf-12-18-26.pdf#page=7) · [美聯社美股收盤報導，12/23](https://apnews.com/article/17a566bf5272a1f013615c61d20430b2)
+12 月 23 日晚間，美國公布 11 月核心個人消費支出物價指數（PCE）。年增率 **3.4%**，比市場預期高 0.1 個百分點。幾個小時後，Nasdaq 綜合指數收漲 **1.1%**。如果只看通膨標題，很容易錯過當晚市場同時收到的其他訊息。 [美國經濟分析局，12/23 個人所得與支出](https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026) · [U.S. Bank 彙整的市場共識，12/18](https://www.usbank.com/content/dam/usbank/en/documents/pdfs/corporate-and-commercial-banking/econ-weekly-pdf-12-18-26.pdf#page=7) · [美聯社，美國時間 12/23 收盤](https://apnews.com/article/17a566bf5272a1f013615c61d20430b2)
 
-同一份報告裡，核心 PCE 月增 **0.2%**，符合共識，低於 10 月的 **0.3%**。扣掉物價影響後，實質消費月增 **0.3%**。交易者當晚同時看到通膨仍高、近期漲勢放慢，以及消費回升。晶片股也在前一天重挫後反彈，美國 10 年期公債殖利率則維持在 **5.02%** 左右。 [美國經濟分析局，12/23](https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026) · [美聯社市場報導，12/23](https://apnews.com/article/17a566bf5272a1f013615c61d20430b2)
+同一份報告裡，核心 PCE 月增 **0.2%**，符合共識，低於 10 月的 **0.3%**。扣掉物價影響後，實質消費月增 **0.3%**。交易者當晚同時看到通膨仍高、近期漲勢放慢，以及消費回升。晶片股也在前一天重挫後反彈，美國 10 年期公債殖利率則維持在 **5.02%** 左右。 [美國經濟分析局，12/23 個人所得與支出](https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026) · [美聯社，美國時間 12/23 收盤](https://apnews.com/article/17a566bf5272a1f013615c61d20430b2)
 
 當晚還有第三季 GDP 和耐久財訂單。
 
@@ -72,7 +72,7 @@ author: "ASTERWARD"
 | 11 月耐久財訂單扣除運輸後月增率 | −0.2% | 0.4% | 0.5% |
 | 截至 12/19 當週初領失業救濟金 | 18.1 萬人 | 19.0 萬人 | 18.1 萬人 |
 
-表中共識採 12/18 的 Bloomberg 調查快照。整體 PCE 月增率在路透調查中預期為 0.1%，因此同一個公布值會出現「高於預期」與「符合預期」兩種標題。復盤時要把預期來源和時間一起記下來。 [U.S. Bank，12/18 市場預期](https://www.usbank.com/content/dam/usbank/en/documents/pdfs/corporate-and-commercial-banking/econ-weekly-pdf-12-18-26.pdf#page=7) · [路透，12/23](https://uk.marketscreener.com/news/monthly-us-inflation-slows-as-expected-in-november-ce7959dadf8cf424) · [美國經濟分析局，12/23 GDP](https://www.bea.gov/sites/default/files/2026-12/gdp3q26-3rd.pdf) · [12/23 個人所得與支出](https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026) · [美國人口普查局，12/23 耐久財](https://www.census.gov/manufacturing/m3/adv/current/index.html) · [U.S. Bank，12/23 信心與就業回顧](https://www.usbank.com/content/dam/usbank/en/documents/pdfs/corporate-and-commercial-banking/econ-weekly-pdf-12-23-26.pdf)
+表中共識採 12/18 的 Bloomberg 調查快照。整體 PCE 月增率在路透調查中預期為 0.1%，因此同一個公布值會出現「高於預期」與「符合預期」兩種標題。復盤時要把預期來源和時間一起記下來。 [U.S. Bank 彙整的市場共識，12/18](https://www.usbank.com/content/dam/usbank/en/documents/pdfs/corporate-and-commercial-banking/econ-weekly-pdf-12-18-26.pdf#page=7) · [路透，12/23](https://uk.marketscreener.com/news/monthly-us-inflation-slows-as-expected-in-november-ce7959dadf8cf424) · [美國經濟分析局，12/23 GDP](https://www.bea.gov/sites/default/files/2026-12/gdp3q26-3rd.pdf) · [美國經濟分析局，12/23 個人所得與支出](https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026) · [美國人口普查局，12/23 耐久財](https://www.census.gov/manufacturing/m3/adv/current/index.html) · [U.S. Bank 經濟週報，12/23](https://www.usbank.com/content/dam/usbank/en/documents/pdfs/corporate-and-commercial-banking/econ-weekly-pdf-12-23-26.pdf)
 
 耐久財訂單比預期少了 1.1 個百分點，運輸設備訂單大減 4.3%。即使扣掉運輸，訂單仍比上月少。企業訂單轉弱和家庭支出回升同時出現，讓「經濟過熱」的解讀多了一個疑問。第三季 GDP 終值維持 4.3%，對當晚的交易來說，新增資訊相對有限。
 
@@ -90,7 +90,7 @@ author: "ASTERWARD"
 
 美國薪資服務商 Paychex 在 12/22 公布 2027 會計年度第二季財報，調整後每股盈餘 1.30 美元。公司維持全年營收成長 5% 至 6% 的預估，但下修管理服務成長區間，從 5% 至 6% 降到 4% 至 4.5%。人力外包與保險服務則從 7% 至 8% 上調至 8.5% 至 9.5%。 [Paychex，12/22 財報與指引](https://investor.paychex.com/sec-filings/all-sec-filings/content/0000723531-26-000011/0000723531-26-000011.pdf#page=5)
 
-一家公司可以靠不同業務抵銷成長放緩。要判斷美國雇主是否縮減招聘，還得看薪資服務客戶的員工人數和全國就業數據。上週消費者認為「工作機會充足」與「工作難找」的比例差距縮小 6.3 個百分點，剩 5.9 個百分點。信心轉弱、初領人數持平，兩者可以同時發生。企業可以先減少招聘，過一段時間才開始裁員。 [U.S. Bank，12/23](https://www.usbank.com/content/dam/usbank/en/documents/pdfs/corporate-and-commercial-banking/econ-weekly-pdf-12-23-26.pdf)
+一家公司可以靠不同業務抵銷成長放緩。要判斷美國雇主是否縮減招聘，還得看薪資服務客戶的員工人數和全國就業數據。上週消費者認為「工作機會充足」與「工作難找」的比例差距縮小 6.3 個百分點，剩 5.9 個百分點。信心轉弱、初領人數持平，兩者可以同時發生。企業可以先減少招聘，過一段時間才開始裁員。 [U.S. Bank 經濟週報，12/23](https://www.usbank.com/content/dam/usbank/en/documents/pdfs/corporate-and-commercial-banking/econ-weekly-pdf-12-23-26.pdf)
 
 ## 三地股市在聖誕假期前怎麼收
 
@@ -131,24 +131,24 @@ author: "ASTERWARD"
 | 台灣時間 | 事件 | 觀察重點 |
 |---|---|---|
 | 12/28 07:50 | 日本銀行會議意見摘要 | 升息至約 1.50% 後，委員如何看下一次調整的條件？ [日銀，12/25 更新](https://www.boj.or.jp/en/about/calendar/index.htm) |
-| 12/28 13:00 | 馬國生產者物價與貿易指數資料庫更新 | 10 月生產者物價年增 14.0%。用出口單價與數量拆解 11 月出口金額年增 75.4% 的來源。 [OpenDOSM，11/27 更新](https://open.dosm.gov.my/dashboard/producer-prices) · [貿易指數](https://open.dosm.gov.my/data-catalogue/tradeidx) · [11 月貿易，12/18](https://www.dosm.gov.my/portal-main/release-content/monthly-external-trade-statistics-nov2026) |
-| 12/28 16:00 | 台灣 11 月景氣指標 | 10 月紅燈、40 分。留意製造業營業氣候有沒有回升。 [統計日程](https://www.stat.gov.tw/News_NoticeCalendar_Future.aspx?date=2026-12-28&n=3907) · [國發會，11/27](https://www.ndc.gov.tw/News_Content.aspx?n=257D28E6C2DCC0F8&s=13C3582A7B7CEF86) |
+| 12/28 13:00 | 馬國生產者物價與貿易指數資料庫更新 | 10 月生產者物價年增 14.0%。用出口單價與數量拆解 11 月出口金額年增 75.4% 的來源。 [OpenDOSM，11/27 更新](https://open.dosm.gov.my/dashboard/producer-prices) · [OpenDOSM 貿易指數](https://open.dosm.gov.my/data-catalogue/tradeidx) · [馬國統計局，12/18 貿易報告](https://www.dosm.gov.my/portal-main/release-content/monthly-external-trade-statistics-nov2026) |
+| 12/28 16:00 | 台灣 11 月景氣指標 | 10 月紅燈、40 分。留意製造業營業氣候有沒有回升。 [主計總處統計日程](https://www.stat.gov.tw/News_NoticeCalendar_Future.aspx?date=2026-12-28&n=3907) · [國發會，11/27](https://www.ndc.gov.tw/News_Content.aspx?n=257D28E6C2DCC0F8&s=13C3582A7B7CEF86) |
 | 12/28 21:30 | 美國商品貿易與庫存初值 | 逆差共識 1,456 億美元，前值 1,497 億美元。批發庫存月增共識 0.6%，前值 1.0%。零售庫存共識 0.5%，前值 0.8%。 [美國人口普查局日程](https://www.census.gov/economic-indicators/calendar-listview-2026.html) |
-| 12/29 00:30、02:00 | 美國兩年、五年期公債標售 | 各 690 億、700 億美元。看得標殖利率與標售前市場報價的差距。 [財政部暫定日程](https://home.treasury.gov/system/files/221/Tentative-Auction-Schedule.pdf) · [12/25 標售預覽](https://cedarglobalmarkets.com/2026/12/25/treasury-auctions-next-week-183-billion-2/) |
+| 12/29 00:30、02:00 | 美國兩年、五年期公債標售 | 各 690 億、700 億美元。看得標殖利率與標售前市場報價的差距。 [財政部暫定日程](https://home.treasury.gov/system/files/221/Tentative-Auction-Schedule.pdf) · [Cedar Global Markets，12/25 標售預覽](https://cedarglobalmarkets.com/2026/12/25/treasury-auctions-next-week-183-billion-2/) |
 | 12/29 22:00 | 美國 FHFA 房價 | 10 月月增共識 0.1%，前值 0.0%。 [FHFA 日程](https://www.fhfa.gov/data/hpi) |
-| 12/30 02:00 | 美國七年期公債標售 | 440 億美元。看中期債券需求是否延續前一晚的表現。 [12/25 標售預覽](https://cedarglobalmarkets.com/2026/12/25/treasury-auctions-next-week-183-billion-2/) |
-| 12/30 22:45 | 芝加哥 PMI | 共識 56.0，前值 57.4。看新訂單與投入價格是否分歧。 [U.S. Bank，12/23](https://www.usbank.com/content/dam/usbank/en/documents/pdfs/corporate-and-commercial-banking/econ-weekly-pdf-12-23-26.pdf#page=8) |
+| 12/30 02:00 | 美國七年期公債標售 | 440 億美元。看中期債券需求是否延續前一晚的表現。 [Cedar Global Markets，12/25 標售預覽](https://cedarglobalmarkets.com/2026/12/25/treasury-auctions-next-week-183-billion-2/) |
+| 12/30 22:45 | 芝加哥 PMI | 共識 56.0，前值 57.4。看新訂單與投入價格是否分歧。 [U.S. Bank 經濟週報，12/23，第 8 頁](https://www.usbank.com/content/dam/usbank/en/documents/pdfs/corporate-and-commercial-banking/econ-weekly-pdf-12-23-26.pdf#page=8) |
 | **12/31 03:00** | **聯準會 12 月會議紀要** | 會議在 12/8–9 舉行，早於上週的 PCE 報告。看委員對下一次升息的條件有何分歧。 [聯準會日程](https://www.federalreserve.gov/newsevents/2026-december.htm) |
-| 12/31 09:30 | 中國官方製造業 PMI | 11 月總指數與新訂單均為 49.4。若總指數回到 50 以上，先查訂單有沒有同步改善。 [官方日程](https://www.stats.gov.cn/sj/fbrc/bnxxfb/) · [11/30 前值](https://www.stats.gov.cn/sj/zxfb/202611/t20261130_1965955.html) |
+| 12/31 09:30 | 中國官方製造業 PMI | 11 月總指數與新訂單均為 49.4。若總指數回到 50 以上，先查訂單有沒有同步改善。 [中國國家統計局日程](https://www.stats.gov.cn/sj/fbrc/bnxxfb/) · [中國國家統計局，11/30 PMI](https://www.stats.gov.cn/sj/zxfb/202611/t20261130_1965955.html) |
 | 12/31 12:00 | 馬國第三季金融健全指標 | 第二季不良貸款占總貸款 1.4%。對照撥備覆蓋率，觀察銀行資產品質。 [馬國央行，9/30 前值與日程](https://data.bnm.gov.my/nsdp/financial-soundness-indicators) |
 | 12/31 12:00 | 馬國 11 月國際準備與外幣流動性 | 對照短期外幣流出與可動用準備。 [馬國央行日程](https://data.bnm.gov.my/nsdp/reserves-template) |
-| **12/31 21:30** | **美國初領失業救濟金** | 共識 18.8 萬人，前值 18.1 萬人。留意四週均值及續領人數。 [U.S. Bank，12/23](https://www.usbank.com/content/dam/usbank/en/documents/pdfs/corporate-and-commercial-banking/econ-weekly-pdf-12-23-26.pdf#page=8) |
+| **12/31 21:30** | **美國初領失業救濟金** | 共識 18.8 萬人，前值 18.1 萬人。留意四週均值及續領人數。 [U.S. Bank 經濟週報，12/23，第 8 頁](https://www.usbank.com/content/dam/usbank/en/documents/pdfs/corporate-and-commercial-banking/econ-weekly-pdf-12-23-26.pdf#page=8) |
 
 ### 週一晚間至週三凌晨，先看債券市場
 
 假設週一公布的商品貿易逆差縮小。若出口增加，海外需求可能在改善。若進口與零售庫存同時下降，則要查美國企業是否減少補貨。兩種情況都能縮小逆差，對企業營收的含義卻不同。
 
-美債標售有兩個數字可以一起看。第一個是得標殖利率與標售前同期限新債市場報價的差距。第二個是投標倍數，也就是投標金額除以發行金額。11 月兩年、五年、七年期分別為 2.65、2.37、2.43 倍。比較時要用相同年期的前次結果。 [12/25 標售預覽與前次結果](https://cedarglobalmarkets.com/2026/12/25/treasury-auctions-next-week-183-billion-2/)
+美債標售有兩個數字可以一起看。第一個是得標殖利率與標售前同期限新債市場報價的差距。第二個是投標倍數，也就是投標金額除以發行金額。11 月兩年、五年、七年期分別為 2.65、2.37、2.43 倍。比較時要用相同年期的前次結果。 [Cedar Global Markets，12/25 標售預覽](https://cedarglobalmarkets.com/2026/12/25/treasury-auctions-next-week-183-billion-2/)
 
 若得標殖利率高於標售前報價，投標倍數也下滑，接著看美債殖利率升幅能否維持到 15 分鐘後。若 NQ 跌幅大於 ES，利率壓力是值得追查的解釋。若殖利率很快回落，但 NQ 繼續下跌，就回頭查大型科技股當時的消息。
 
