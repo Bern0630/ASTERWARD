@@ -1,6 +1,6 @@
 ---
 import { getCollection, render, type CollectionEntry } from "astro:content";
-import ContentList from "@/components/ContentList.astro";
+import LearningMap from "./LearningMap.astro";
 import ArticleLayout from "@/layouts/ArticleLayout.astro";
 import BaseLayout from "@/layouts/BaseLayout.astro";
 import type { Lang } from "@/data/site";
@@ -41,26 +41,6 @@ const Content = rendered?.Content;
   </ArticleLayout>
 ) : (
   <BaseLayout title={copy.title} description={copy.description} lang={lang} alternateUrl={alternateUrl}>
-    <section class="site-shell archive-header">
-      <h1>{copy.title}</h1>
-      <p>{copy.description}</p>
-    </section>
-    <div class="site-shell archive-list">
-      {Object.entries(topics).map(([topic, label]) => {
-        const notes = entries.filter((note) => note.data.topic === topic);
-        return notes.length > 0 && (
-          <section class="learning-topic" aria-labelledby={topic}>
-            <h2 id={topic}>{label}</h2>
-            <ContentList entries={notes} />
-          </section>
-        );
-      })}
-    </div>
+    <LearningMap lang={lang} entries={entries} title={copy.title} />
   </BaseLayout>
 )}
-
-<style>
-  .learning-topic + .learning-topic {
-    margin-top: 32px;
-  }
-</style>

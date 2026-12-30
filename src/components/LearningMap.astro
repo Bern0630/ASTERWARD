@@ -1,0 +1,143 @@
+---
+import type { CollectionEntry } from "astro:content";
+import type { Lang } from "@/data/site";
+import { entryUrl } from "@/lib/content";
+import { withBase } from "@/lib/paths";
+import ContentList from "./ContentList.astro";
+import roadmap from "../../docs/learning-roadmap.md?raw";
+import english from "../data/learning-en.txt?raw";
+
+interface Props { lang: Lang; entries: CollectionEntry<"learning">[]; title: string }
+const {lang, entries, title} = Astro.props;
+const zh = lang === "zh";
+const names = zh ? ["金融基礎","總經與金融市場","企業與財務分析","資產評價與實證研究","投資組合管理與決策"] :
+  ["Financial foundations","Economics and markets","Corporate analysis","Valuation and research","Portfolio management"];
+const labels = zh ? ["觀念","實作","延伸"] : ["Concept","Practice","Explore"];
+const translations = english.trim().split("\n");
+const rows = roadmap.split("\n").filter(line => /^\| \d{2} /.test(line));
+if (rows.length !== 30 || translations.length !== rows.length) throw Error("Check roadmap chapter count");
+const chapters = rows.map((line,index) => {
+  const [heading,...cells] = line.split("|").slice(1,-1).map(s=>s.trim());
+  const id = heading.slice(0,2);
+  const [en,...titles] = translations[index].split("|");
+  if (+id !== index+1 || cells.length !== 4 || titles.length !== 3) throw Error("Invalid roadmap chapter "+id);
+  const topics = cells.slice(0,3).map((cell,i)=>{
+    const key = cell.match(/learning\/([\w-]+)\.mdx?/)?.[1] ?? 'roadmap-'+id+'-'+(i+1);
+    const note = entries.find(e=> e.data.translationKey === key || e.id.replace(/^en\//,"") === key);
+    return {label:note?.data.title ?? (zh ? cell.replace(/\[(.*?)\]\(.*?\)（已有）/,"$1") : titles[i]),
+      note, url:note && withBase(entryUrl("learning",note.id,lang))};
+  });
+  return {id, name:zh ? heading.slice(3) : en, topics, done:topics.filter(t=>t.note).length};
+});
+const stages = names.map((name,i)=>{
+  const group = chapters.slice(i*6,i*6+6);
+  return {name, group, done:group.reduce((n,c)=>n+c.done,0), anchor:"stage-"+(i+1)};
+});
+const all = chapters.flatMap(c=>c.topics);
+const done = all.filter(t=>t.note).length;
+const next = all.find(t=>!t.note);
+const extra = entries.filter(e=>!all.some(t=>t.note===e));
+---
+<div class="site-shell map">
+  <header>
+    <div>
+      <small>ASTERWARD &nbsp; / &nbsp; CFA STUDY MAP</small>
+      <h1>{title}</h1>
+      <p>{zh ? "從一筆訂單到一份投資決策，沿著 5 個階段、30 章逐步練習。" : "From a single order to an investment decision in 5 stages and 30 chapters."}</p>
+    </div>
+    <div class="score">
+      <span>{zh?"已發表主題":"Published topics"}</span>
+      <div><strong>{done}</strong> / {all.length} <b>{(done/all.length*100).toFixed(1)}%</b></div>
+      <div class="bar"><i style={{width:done/all.length*100+"%"}}></i></div>
+    </div>
+  </header>
+  <div class="columns">
+    <nav aria-label={zh?"學習階段":"Stages"}>
+      {stages.map((s,i)=><a href={"#"+s.anchor}>
+        <span>0{i+1}</span><strong>{s.name}</strong><small>{s.done}/18</small>
+        <div class="bar"><i style={{width:s.done/18*100+"%"}}></i></div>
+      </a>)}
+      <button hidden id="expand">{zh?"展開全部章節":"Expand all chapters"}</button>
+    </nav>
+    <div class="course">
+      {next && <a class="next" href="#next-topic"><small>{zh?"下一題":"UP NEXT"}</small>{next.label}<span>↓</span></a>}
+      {stages.map((s,i)=><section id={s.anchor}>
+        <small>STAGE 0{i+1}</small>
+        <h2>{s.name}</h2>
+        {s.group.map(c=><details open={c.done>0 || c.topics.includes(next!)}>
+          <summary><span>{c.id}</span>{c.name}<small>{c.done} / 3</small></summary>
+          {c.topics.map((t,j)=><div class="topic" id={t===next?"next-topic":undefined}>
+            <span>{labels[j]}</span>
+            {t.url ? <a href={t.url}>{t.label} ↗</a> : <div>{t.label}</div>}
+            <small class:list={{published:t.note}}>{t.note ? (zh?"✓ 已發表":"✓ Published") : (zh?"待撰寫":"Planned")}</small>
+          </div>)}
+        </details>)}
+      </section>)}
+      {extra.length>0 && <section><h2>{zh?"其他筆記":"Other notes"}</h2><ContentList entries={extra}/></section>}
+    </div>
+  </div>
+</div>
+<script>
+  const toggle = document.querySelector<HTMLButtonElement>("#expand");
+  if (toggle) {
+    const chapters = [...document.querySelectorAll<HTMLDetailsElement>(".course details")];
+    const zh = document.documentElement.lang.startsWith("zh");
+    const expanded = () => chapters.every(c=>c.open);
+    const sync = () => toggle.textContent = expanded() ? (zh?"收合全部章節":"Collapse all chapters") : (zh?"展開全部章節":"Expand all chapters");
+    toggle.hidden = false;
+    toggle.onclick = () => {
+      const open = !expanded();
+      chapters.forEach(c=>c.open=open);
+    };
+    chapters.forEach(c=>c.addEventListener("toggle",sync));
+    document.querySelector(".next")?.addEventListener("click",()=>document.querySelector("#next-topic")?.closest("details")?.setAttribute("open",""));
+  }
+</script>
+<style>
+  .map{--mint:#8ad7ba;padding:54px 0 90px}
+  header,.columns{display:grid;gap:5%}
+  header{grid-template-columns:1fr 30%;align-items:center;padding-bottom:36px;border-bottom:1px solid var(--border)}
+  h1{font-size:clamp(2rem,5vw,3.2rem);margin:6px 0}
+  p,.score,small,.topic span,summary span{color:#a5afbb}
+  small,summary span,nav span,.score{font-variant-numeric:tabular-nums;font-size:13px}
+  header small,section>small,.next small,nav span{color:var(--accent);letter-spacing:.12em}
+  .score strong{font-size:36px;color:var(--text)}
+  .score b{float:right;margin-top:20px;color:var(--mint);font-size:16px}
+  .bar{background:#29303a;height:4px;border-radius:3px;overflow:hidden}
+  i{display:block;height:100%;background:var(--mint)}
+  .columns{grid-template-columns:27% minmax(0,1fr);padding-top:32px}
+  nav{position:sticky;top:96px;align-self:start}
+  nav a,.next,summary,.topic{display:flex;align-items:center;gap:14px}
+  nav a{display:grid;grid-template-columns:auto 1fr auto;gap:9px 12px;padding:14px 8px;font-size:15px}
+  nav .bar{grid-column:2/-1;height:2px}
+  button{background:none;color:var(--accent);font:inherit;font-size:14px;cursor:pointer;border:1px solid var(--border);border-radius:6px;padding:9px;width:100%;margin-top:16px}
+  .next{background:var(--accent-soft);padding:15px 18px;border-left:3px solid var(--accent);margin-bottom:28px}
+  .next small,.topic span,.topic small,summary small{flex:none}
+  .next span,summary small,.topic small{margin-left:auto}
+  section,.topic{scroll-margin-top:105px}
+  section+section{margin-top:46px}
+  h2{font-size:24px;margin:3px 0 16px}
+  details{border-top:1px solid var(--border)}
+  details:last-child{border-bottom:1px solid var(--border)}
+  summary{list-style:none;cursor:pointer;padding:17px 10px;font-weight:600}
+  summary::-webkit-details-marker{display:none}
+  summary:after{content:"＋";color:var(--accent)}
+  details[open] summary:after{content:"−"}
+  summary:hover,nav a:hover,button:hover{background:var(--surface-2)}
+  .topic{background:var(--surface);padding:13px 18px;font-size:15px}
+  .topic+.topic{border-top:1px solid var(--border)}
+  .topic span{font-size:12px;min-width:3em}
+  .topic a,.published{color:var(--mint)}
+  .topic a:hover{text-decoration:underline}
+  .topic:target{outline:1px solid var(--accent);background:var(--accent-soft)}
+  @media(max-width:800px){
+    header,.columns{display:block}
+    .map{padding-top:30px}
+    .score{margin-top:20px}
+    nav{position:static;margin-bottom:22px}
+    nav a{padding:7px 4px;gap:4px 10px}
+    .columns{padding-top:14px}
+    .topic,summary,.next{gap:9px;padding:13px 8px}
+    .topic small{font-size:11px}
+  }
+</style>

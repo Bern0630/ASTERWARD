@@ -1,0 +1,30 @@
+Transactions and revenue|From order to cash|What remains unpaid at month-end?|When does a deposit become revenue?
+Costs and inventory|Are materials an immediate expense?|Record a 50,000 sale with 30,000 in costs|Who finances the gap between payments?
+Financial statements|Profit without cash|Reconcile earnings to operating cash flow|What changes with supplier credit?
+Time value of money|What is a future payment worth today?|Monthly versus annual compounding|Discounting instalments
+Returns and drawdowns|Comparing ETF drawdowns|Reinvesting dividends|Time-weighted versus money-weighted returns
+Probability and disclosure|Is the average typical?|Expected return and volatility across scenarios|What does a cherry-picked window hide?
+Output and prices|Real versus nominal growth|Why prices rise as inflation slows|CPI versus PCE
+Labour markets|When falling unemployment misleads|Employment and participation|Revisiting payroll revisions
+Growth and cycles|Why incomes diverge|Capital and productivity in the Solow model|Oil shocks versus demand shocks
+Banking and policy|How loans create deposits|Tracing reserves after a bond purchase|Rate hikes and borrowing costs
+Bond pricing|Coupon versus yield|Pricing bonds with present values|Two versus ten years after a rate shock
+Yield curves|Rate expectations and term premiums|Fed decisions and Treasury yields|Does the two-year yield tell the same story?
+Fiscal policy and competition|Public procurement and orders|Tax cuts versus debt-financed spending|Who can pass on rising costs?
+Open economies|Current accounts and capital flows|A stronger local currency and export revenue|Purchasing power and interest parity
+Reading filings|Audit opinions and disclosures|Depreciation assumptions and earnings|Comparing leases and inventory write-downs
+Earnings quality|Receivables outpacing sales|Financing extra inventory|Leverage and DuPont analysis
+Governance and capital budgeting|Whom does the board serve?|NPV versus IRR|Debt, equity or retained earnings?
+Forecasting|Price versus volume|Linking three statements|Liquidity under currency and rate shocks
+Statistical inference|Sampling uncertainty|Testing event returns|Multiple testing and selective reporting
+Markets and portfolios|Market versus limit orders|ETF correlations and volatility|Equal weights versus minimum variance
+Cost of capital|Beta versus volatility|Estimating equity costs with CAPM|Does leverage lower WACC?
+Equity valuation|Dividends, FCFE and FCFF|From enterprise value to value per share|Reconciling multiples and DCF
+Bonds and credit|Spot and forward rates|Duration and convexity errors|Do spreads cover expected losses?
+Hedging|Forwards versus futures|Fixing borrowing costs with swaps|Currency forwards versus options
+Alternative assets|REITs versus direct ownership|Private equity returns and multiples|Infrequent valuations and diversification
+Behaviour and ethics|Skill versus luck|Material nonpublic information|Conflicts in paid research
+Investment policy|Willingness versus ability to take risk|Funding tuition in three years|How pension constraints differ
+Asset allocation|From spending needs to weights|When stocks and bonds fall together|Currency hedges and alternatives
+Execution and attribution|Calendar versus threshold rebalancing|Allocation versus selection|Comparing risk-adjusted returns after fees
+Investment committee|Defending portfolio suitability|Responding to inflation and lost income|Reviewing decisions separately from outcomes
