@@ -1,5 +1,6 @@
 ---
 import type { MarkdownHeading } from "astro";
+import Share from "@/components/Share.astro";
 import Tags from "@/components/Tags.astro";
 import BaseLayout from "@/layouts/BaseLayout.astro";
 import { type Lang } from "@/data/site";
@@ -34,7 +35,7 @@ const {
   archive,
 } = Astro.props;
 const archiveLabels = {
-  learning: lang === "zh" ? "返回學習歷程" : "Back to the Learning Journal",
+  learning: lang === "zh" ? "返回研究筆記" : "Back to Research Notes",
   trends: lang === "zh" ? "返回研究" : "Back to Research",
   weekly: lang === "zh" ? "返回每週操盤筆記" : "Back to Weekly Trading Notes"
 };
@@ -92,7 +93,7 @@ const tocEntries = toc.map((heading) => {
 });
 ---
 
-<BaseLayout title={title} description={summary} lang={lang} alternateUrl={alternateUrl} activeSection={archive}>
+<BaseLayout title={title} description={summary} lang={lang} alternateUrl={alternateUrl} activeSection={archive==="learning"?"trends":archive}>
   <article class="article-grid" data-brief-tabs={hasBriefTabs ? "" : undefined}>
     <div>
       <header class="article-header">
@@ -100,6 +101,7 @@ const tocEntries = toc.map((heading) => {
         <h1>{title}</h1>
         <p class="article-summary">{summary}</p>
         <Tags tags={tags} />
+        <Share title={title} lang={lang}/>
         {
           showResearchLabels && (
             <div class="label-row" aria-label="Research labels">
@@ -155,7 +157,7 @@ const tocEntries = toc.map((heading) => {
       </div>
       {archive && (
         <div class="article-end">
-          <a class="article-return" href={withBase(localizedPath(`/${archive}/`, lang))}>
+          <a class="article-return" href={withBase(localizedPath(archive==="learning"?"/trends/#learning":`/${archive}/`, lang))}>
             <span class="archive-icon" aria-hidden="true"></span>
             <span>{archiveLabels[archive]}</span>
           </a>
@@ -329,32 +331,6 @@ const tocEntries = toc.map((heading) => {
     color: #f0f7ff;
     font-weight: 700;
     text-decoration: none;
-    transition: transform 180ms ease, box-shadow 220ms ease, border-color 220ms ease;
-  }
-
-  .article-return::before {
-    content: "";
-    position: absolute;
-    z-index: -1;
-    inset: 0;
-    background: linear-gradient(110deg, transparent 25%, #c4e8ff42 50%, transparent 75%);
-    transform: translateX(-110%);
-  }
-
-  .article-return:hover,
-  .article-return:focus-visible {
-    border-color: #b9e1ff;
-    box-shadow: inset 0 1px 0 #b9dfff45, 0 4px 24px #78a6c850;
-    transform: translateY(-2px);
-  }
-
-  .article-return:hover::before,
-  .article-return:focus-visible::before {
-    animation: archive-sheen 550ms ease-out;
-  }
-
-  .article-return:active {
-    transform: scale(0.98);
   }
 
   .article-return:focus-visible {
@@ -375,21 +351,4 @@ const tocEntries = toc.map((heading) => {
       linear-gradient(145deg, #c3e5ff, #79abc9);
   }
 
-  @keyframes archive-sheen {
-    to { transform: translateX(110%); }
-  }
-
-  @media (prefers-reduced-motion: reduce) {
-    .article-return,
-    .article-return:hover,
-    .article-return:focus-visible,
-    .article-return:active {
-      transition: none;
-      transform: none;
-    }
-
-    .article-return::before {
-      display: none;
-    }
-  }
 </style>

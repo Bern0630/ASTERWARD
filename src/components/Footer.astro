@@ -1,12 +1,4 @@
 ---
-import { SITE } from "@/data/site";
+const zh=Astro.props.lang!=="en";
 ---
-
-<footer class="site-footer">
-  <div class="site-shell footer-inner">
-    <div class="footer-brand">{SITE.name}</div>
-    <p>{SITE.tagline}</p>
-    <p>Independent research and market commentary. Not investment advice.</p>
-    <p>© 2026 {SITE.name}</p>
-  </div>
-</footer>
+<footer class="site-shell portfolio-footer"><div class="split"><div><b class="brand-name">ASTERWARD</b><p>Questions. Evidence. Follow-through.</p></div><a href="https://github.com/Bern0630" target="_blank" rel="noopener">GitHub ↗</a></div><div class="split bottom"><span>© 2026 ASTERWARD</span><span>{zh?"個人研究與交易紀錄，不構成投資建議。":"Independent research and trading records. Not investment advice."}</span></div></footer>

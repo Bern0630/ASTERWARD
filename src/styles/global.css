@@ -213,8 +213,8 @@ svg {
   background: var(--accent);
   content: "";
   opacity: 0;
-  transform: scaleX(0.35);
-  transition: opacity 160ms ease, transform 160ms ease;
+  transform: scaleX(0);
+  transition: opacity 180ms ease, transform 220ms cubic-bezier(0.22, 1, 0.36, 1);
 }
 
 .desktop-nav > a:not(.language-link):hover,
@@ -553,34 +553,40 @@ p {
   font-weight: 650;
 }
 
-:is(.text-link, .content-item h3 a, .feature-brief h3 a, .hero-feature h2 a) {
+/* One underline for navigation, editorial links and controls. */
+:is(.text-link, .content-item h3 a, .feature-brief h3 a, .hero-feature h2 a,
+    .week h3 a, .return, .links a, .work a, .portfolio-footer a, .archiveitem strong,
+    .result, .sharelist a, .sharelist button, .toc-list a, .mobile-nav-panel a,
+    .filters button, .monthline button, .method summary, .calhelp summary,
+    .sharing summary, .topic a, .article-return span:last-child, .language-link, .hero-intro a) {
   position: relative;
   text-decoration: none;
   transition: color 180ms ease;
-}
 
-:is(.text-link, .content-item h3 a, .feature-brief h3 a, .hero-feature h2 a)::after {
-  position: absolute;
-  right: 0;
-  bottom: -5px;
-  left: 0;
-  height: 1px;
-  background: var(--accent);
-  content: "";
-  opacity: 0;
-  pointer-events: none;
-  transform: scaleX(0);
-  transform-origin: center;
-  transition: opacity 180ms ease, transform 220ms cubic-bezier(0.22, 1, 0.36, 1);
+  &::after {
+    position: absolute;
+    inset: auto 0 -5px;
+    height: 1px;
+    background: var(--accent);
+    content: "";
+    opacity: 0;
+    pointer-events: none;
+    transform: scaleX(0);
+    transform-origin: center;
+    transition: opacity 180ms ease, transform 220ms cubic-bezier(0.22, 1, 0.36, 1);
+  }
+  &:is(:hover, :focus-visible) { color: var(--accent); }
+  &:is(:hover, :focus-visible)::after {
+    opacity: 1;
+    transform: scaleX(1);
+  }
 }
-
-:is(.text-link, .content-item h3 a, .feature-brief h3 a, .hero-feature h2 a):hover,
-:is(.text-link, .content-item h3 a, .feature-brief h3 a, .hero-feature h2 a):focus-visible {
-  color: var(--accent);
-}
-
-:is(.text-link, .content-item h3 a, .feature-brief h3 a, .hero-feature h2 a):hover::after,
-:is(.text-link, .content-item h3 a, .feature-brief h3 a, .hero-feature h2 a):focus-visible::after {
+:is(.week, .feature-brief, .content-item, .hero-feature) :is(h2,h3) a,
+.topic a { display: inline-block; }
+.archiveitem strong { width: fit-content; }
+.article-return:is(:hover,:focus-visible) span:last-child::after,
+.archiveitem:is(:hover,:focus-visible) strong::after,
+.cards .feature-brief:is(:hover,:focus-within) h3 a::after {
   opacity: 1;
   transform: scaleX(1);
 }
@@ -962,9 +968,14 @@ p {
 .article-body a {
   color: var(--accent);
   overflow-wrap: anywhere;
-  text-decoration: underline;
-  text-decoration-thickness: 1px;
-  text-underline-offset: 3px;
+  text-decoration: none;
+  background: linear-gradient(currentColor,currentColor) center bottom / 0% 1px no-repeat;
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
+  transition: background-size 220ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+.article-body a:is(:hover,:focus-visible) {
+  background-size: 100% 1px;
 }
 
 .article-body ul,

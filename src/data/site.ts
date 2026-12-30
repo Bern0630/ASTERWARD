@@ -33,15 +33,15 @@ export const SITE_COPY = {
 
 export const NAV_ITEMS = {
   zh: [
-    { label: "研究", href: "/trends/" },
-    { label: "每週操盤筆記", href: "/weekly/" },
-    { label: "學習歷程", href: "/learning/" },
-    { label: "關於", href: "/about/" }
+    { label: "市場研究", href: "/trends/" },
+    { label: "操盤筆記", href: "/weekly/" },
+    { label: "交易績效", href: "/performance/" },
+    { label: "關於我", href: "/about/" }
   ],
   en: [
     { label: "Research", href: "/trends/" },
     { label: "Weekly Trading Notes", href: "/weekly/" },
-    { label: "Learning Journal", href: "/learning/" },
+    { label: "Performance", href: "/performance/" },
     { label: "About", href: "/about/" }
   ]
 } satisfies Record<Lang, { label: string; href: string }[]>;

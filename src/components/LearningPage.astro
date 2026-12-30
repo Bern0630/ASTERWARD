@@ -14,8 +14,8 @@ interface Props {
 
 const { lang, entry, alternateUrl } = Astro.props;
 const copy = lang === "zh"
-  ? { title: "學習歷程", description: "我學習金融市場、企業財務與會計的筆記，包含歷史事件、模擬案例和中英術語。" }
-  : { title: "Learning Journal", description: "My notes on financial markets, corporate finance, and accounting, with historical cases, practice exercises, and bilingual terminology." };
+  ? { title: "研究筆記", description: "我學習金融市場、企業財務與會計的筆記，包含歷史事件、模擬案例和中英術語。" }
+  : { title: "Research Notes", description: "My notes on financial markets, corporate finance, and accounting, with historical cases, practice exercises, and bilingual terminology." };
 const topics = {
   "accounting-fundamentals": lang === "zh" ? "會計基礎" : "Accounting Fundamentals",
   "monetary-policy": lang === "zh" ? "貨幣政策與市場反應" : "Monetary Policy and Market Reactions",

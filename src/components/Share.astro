@@ -1,0 +1,14 @@
+---
+import { SITE } from "@/data/site";
+const {title,lang}=Astro.props;
+const url=new URL(Astro.url.pathname.replace(/^\/(?:ASTERWARD\/)?/, ""), SITE.url).href;
+const u=encodeURIComponent(url);
+---
+<details class="sharing"><summary>{lang==="zh"?"分享文章":"Share"} ↗</summary><div class="sharelist"><button data-copy={url}>{lang==="zh"?"複製連結":"Copy link"}</button>
+<a target="_blank" rel="noopener" href={"https://www.threads.net/intent/post?text="+encodeURIComponent(title+" "+url)}>Threads</a><a target="_blank" rel="noopener" href={"https://www.linkedin.com/sharing/share-offsite/?url="+u}>LinkedIn</a><a target="_blank" rel="noopener" href={"https://twitter.com/intent/tweet?url="+u}>X</a></div></details>
+<script>
+document.querySelectorAll<HTMLButtonElement>('[data-copy]').forEach(b=>b.onclick=async()=>{
+ try{await navigator.clipboard.writeText(b.dataset.copy!);b.textContent=document.documentElement.lang==="en"?"Copied":"已複製"}
+ catch{window.prompt("URL",b.dataset.copy)}
+});
+</script>

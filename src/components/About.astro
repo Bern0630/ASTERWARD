@@ -1,0 +1,13 @@
+---
+import BaseLayout from "@/layouts/BaseLayout.astro";
+import type { Lang } from "@/data/site";
+import { localizedPath } from "@/lib/content";
+import { withBase } from "@/lib/paths";
+interface Props {lang:Lang}
+const {lang}=Astro.props;
+const zh=lang==="zh",url=(p:string)=>withBase(localizedPath(p,lang));
+---
+<BaseLayout title={zh?"關於我":"About"} lang={lang} alternateUrl={zh?"/en/about/":"/about/"}>
+<section class="site-shell section extra"><a class="return" href={url("/")}>← {zh?"返回首頁":"Home"}</a><div class="folio"><div><p class="eyebrow">About　/　Bernard</p><h1>Bernard</h1><p class="lede">{zh?"我關注美國、台灣與馬來西亞市場。從公司財報到央行決策，我習慣先寫下自己的解釋，再找出最可能推翻它的證據。":"I follow markets in the US, Taiwan and Malaysia. From company filings to central bank decisions, I write down my interpretation and look for evidence that could overturn it."}</p><div class="links"><a href="https://github.com/Bern0630">GitHub ↗</a></div></div>
+<div class="bio"><p>{zh?"研究領域":"Research"}</p>{zh?"總體經濟、產業研究與交易風險":"Macroeconomics, industry research and trading risk"}<p>{zh?"分析工具":"Tools"}</p>Python　·　SQL　·　Excel　·　Git</div></div>
+<div class="sub"><p class="eyebrow">Selected Work</p><h3>{zh?"研究與實作":"Projects"}</h3><div class="work"><strong>ASTERWARD</strong><p>{zh?"用中英文記錄市場研究，逐週追蹤原先的判斷，回頭檢查哪些假設仍然成立。":"Bilingual market research and weekly reviews of my assumptions."}</p><a href={url("/trends/")}>{zh?"瀏覽研究":"Research"} →</a></div><div class="work"><strong>Ray Trading System</strong><p>{zh?"用 Python 與 SQLite 整理成交資料，核對重複紀錄，再把交易結果和自己的檢討放在一起。":"A Python and SQLite workflow to reconcile fills, detect duplicates and review decisions."}</p><a href={url("/performance/")}>{zh?"交易績效":"Performance"} →</a></div></div></section></BaseLayout>

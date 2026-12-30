@@ -10,6 +10,8 @@ const previousArticleSlugs = [
 
 const requiredFiles = [
   "dist/index.html",
+  "dist/performance/index.html",
+  "dist/en/performance/index.html",
   "dist/en/index.html",
   "dist/about/index.html",
   "dist/en/about/index.html",
@@ -103,7 +105,7 @@ export function verifyGeneratedSite(rootDir) {
     const previous = Array.from(home.matchAll(/<article class="feature-brief">([\s\S]*?)<\/article>/g));
     const expected = trendSources.filter((entry) => entry.language === lang && !entry.weekly)
       .sort((a, b) => b.timestamp - a.timestamp || a.id.localeCompare(b.id))
-      .slice(0, 3);
+      .slice(0, 4);
     const expectedHeroCount = Math.min(expected.length, 1);
     const expectedPreviousCount = Math.max(expected.length - 1, 0);
     if (featured.length !== expectedHeroCount) fail(`homepage-${lang}-hero`, `expected ${expectedHeroCount} hero feature(s), found ${featured.length}`);
@@ -123,18 +125,20 @@ export function verifyGeneratedSite(rootDir) {
 
   for (const [lang, home, research] of [["zh", zhHome, zhResearch], ["en", enHome, enResearch]]) {
     const prefix = lang === "en" ? "/en" : "";
+    // The global search dialog indexes every collection, independently of the archive.
+    const researchArchive = research?.replace(/<dialog id="lookup"[^>]*>[\s\S]*?<\/dialog>/g, "");
     const weeklyArchive = read(`dist${prefix}/weekly/index.html`);
     const weeklyNotes = trendSources.filter((entry) => entry.language === lang && entry.weekly)
       .sort((a, b) => b.timestamp - a.timestamp || a.id.localeCompare(b.id));
     for (const { slug } of weeklyNotes) {
       const link = `${prefix}/trends/${slug}/"`;
       const article = read(`dist${prefix}/trends/${slug}/index.html`);
-      if (!weeklyArchive?.includes(link) || !article?.includes(`${prefix}/weekly/"`)) {
+      if (!weeklyArchive?.match(/<main[^>]*>[\s\S]*?<\/main>/)?.[0].includes(link) || !article?.includes(`${prefix}/weekly/"`)) {
         fail("weekly-archive", `missing archive or return link for ${slug} (${lang})`);
       }
-      if (research?.includes(link)) fail("weekly-research", `${slug} appears in research (${lang})`);
+      if (researchArchive?.includes(link)) fail("weekly-research", `${slug} appears in research (${lang})`);
     }
-    if (weeklyNotes.length && !home?.includes(`${prefix}/trends/${weeklyNotes[0].slug}/"`)) {
+    if (weeklyNotes.length && !home?.match(/<main[^>]*>[\s\S]*?<\/main>/)?.[0].includes(`${prefix}/trends/${weeklyNotes[0].slug}/"`)) {
       fail("weekly-home", `latest weekly note is missing from the homepage (${lang})`);
     }
   }
@@ -164,7 +168,7 @@ export function verifyGeneratedSite(rootDir) {
 
   const archiveFiles = filesUnder("OLD_VERSION/src/content").filter((path) => path.endsWith(".md"));
   if (!exists("OLD_VERSION/README.md") || archiveFiles.length === 0) fail("archive", `README exists=${exists("OLD_VERSION/README.md")}; markdown files=${archiveFiles.length}`);
-  if (siteData !== undefined && (!siteData.includes('{ label: "研究", href: "/trends/" }') || !siteData.includes('{ label: "Research", href: "/trends/" }'))) fail("navigation", "primary navigation does not point to the research index");
+  if (siteData !== undefined && (!siteData.includes('{ label: "市場研究", href: "/trends/" }') || !siteData.includes('{ label: "Research", href: "/trends/" }'))) fail("navigation", "primary navigation does not point to the research index");
   if (header !== undefined && (!header.includes('class="brand-logo"') || !header.includes('class="brand-name"'))) fail("header-brand", "ASTERWARD header branding is incomplete");
   if (baseLayout !== undefined && (!baseLayout.includes("/brand/asterward-icon.png") || !exists("public/brand/asterward-icon.png"))) fail("brand-icon", "ASTERWARD brand icon is missing");
 

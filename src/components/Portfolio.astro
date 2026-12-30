@@ -1,0 +1,44 @@
+---
+import { getCollection } from "astro:content";
+import { byLang, latest, entryUrl, localizedPath, formatDate, baseSlugFromId } from "@/lib/content";
+import { withBase } from "@/lib/paths";
+import type { Lang } from "@/data/site";
+import BaseLayout from "@/layouts/BaseLayout.astro";
+import Performance from "./Performance.astro";
+import { cover } from "@/lib/covers";
+interface Props { lang: Lang }
+const {lang}=Astro.props;
+const zh=lang==="zh";
+const url=(path:string)=>withBase(localizedPath(path,lang));
+const [lead,...cards]=latest(byLang(await getCollection("trends"),lang),4);
+const notes=latest(byLang(await getCollection("weekly"),lang),3);
+const rates=lead?.data.translationKey==="2026-12-18-fed-rate-hike-treasury-yields";
+const labels=zh?["市場結構","金融史","市場觀察"]:["Market structure","History","Outlook"];
+---
+<BaseLayout lang={lang} alternateUrl={zh?"/en/":"/"}>
+<section class="site-shell hero">
+ <div class="hero-intro"><p class="eyebrow">Bernard　/　Research & Trading</p>
+ <h1 class="tagline">{zh?"從感興趣的問題，":"From a question"}<br/>{zh?"走到可以驗證的判斷":"to a testable view"}<span>{zh?"。":"."}</span></h1>
+ <p class="lede">{zh?"我是 Bernard。我用基本面研究和數據分析追蹤全球市場，再用實際交易檢驗自己的判斷。":"I’m Bernard. I study global markets through fundamental research and data analysis, then test my ideas through trading."}</p>
+ <div><a class="text-link" href={url("/about/")}>{zh?"關於我":"About me"} ↗</a></div></div>
+ {lead&&<article class="hero-feature"><div class="hero-feature-header"><p class="eyebrow">{zh?"最新研究":"Latest research"}</p><time datetime={lead.data.date.toISOString()}>{formatDate(lead.data.date)}</time></div>
+ <h2><a href={withBase(entryUrl("trends",lead.id,lang))}>{lead.data.title}</a></h2>
+ <p>{rates?(zh?"決策當天，10 年期美債殖利率下滑 9 個基點，其中 7 個基點來自實質殖利率。把時間拉長到一週，市場又透露了什麼？":"The 10-year yield fell nine basis points on decision day. Real yields accounted for seven. What does the full week tell us?"):lead.data.summary}</p>
+ {rates&&<div class="yield"><div class="split"><span>{zh?"美國公債殖利率":"US Treasury yields"}</span><span><i></i>10Y　<i class="gold"></i>2Y</span></div>
+ <svg viewBox="0 0 510 114" role="img" aria-label={zh?"12 月 7 至 11 日美債殖利率":"US yields, December 7–11"}>
+ {[5,4.9,4.8,4.7].map((v,i)=><g><path d={`M45 ${15+i*25}h440`} stroke="#283641"/><text x="0" y={19+i*25} fill="#95a4b1" font-size="11">{v.toFixed(1)}%</text></g>)}
+ {[7,8,9,10,11].map((d,i)=><text x={48+i*105} y="110" fill="#9aaab9" font-size="11">12/{String(d).padStart(2,"0")}</text>)}
+ {[[5.01,5.01,4.92,4.93,4.88],[4.79,4.83,4.78,4.78,4.74]].map((vs,j)=><g color={j?"#d5ba78":"#8dbde0"}><polyline points={vs.map((v,i)=>[62+i*105,15+(5-v)*250].join(",")).join(" ")} stroke="currentColor" fill="none" stroke-width="2.2"/>{vs.map((v,i)=><circle cx={62+i*105} cy={15+(5-v)*250} r="3.4" fill="currentColor"><title>{v}%</title></circle>)}</g>)}</svg></div>}
+ <div><a class="text-link" href={withBase(entryUrl("trends",lead.id,lang))}>{zh?"閱讀最新研究":"Read article"} →</a></div></article>}
+</section>
+<section class="site-shell section" id="research"><div class="section-header"><div><p class="eyebrow">Selected research</p><h2>{zh?"精選研究文章":"Featured articles"}</h2></div><a class="text-link" href={url("/trends/")}>{zh?"全部研究":"All research"} →</a></div>
+<div class="cards">{cards.map(e=>{
+ const href=withBase(entryUrl("trends",e.id,lang));
+ const k=["2026-11-12-rwa","2026-11-08-2008","2026-10-16-us-taiwan-market-q4-outlook"].indexOf(baseSlugFromId(e.id));
+ const mins=Math.max(1,Math.ceil(zh?(e.body||"").length/500:(e.body||"").split(/\s+/).length/220));
+ return <article class="feature-brief"><a href={href} aria-label={e.data.title} set:html={cover(k<0?2:k)}/><div class="split"><span class="eyebrow">{labels[k]||e.data.tags[0]}</span><span class="meta">{zh?`約 ${mins} 分鐘`:`${mins} min read`}</span></div><h3><a href={href}>{e.data.title}</a></h3><div class="split"><time class="meta" datetime={e.data.date.toISOString()}>{formatDate(e.data.date)}</time><span>↗</span></div></article>
+})}</div></section>
+<section class="site-shell section" id="weekly"><div class="section-header"><div><p class="eyebrow">Weekly Market Notes</p><h2>{zh?"每週操盤筆記":"Weekly notes"}</h2></div><a class="text-link" href={url("/weekly/")}>{zh?"歷期筆記":"All notes"} →</a></div>
+{notes.map(e=><article class="week"><time>{formatDate(e.data.date)}</time><div><h3><a href={withBase(entryUrl("trends",e.id,lang))}>{e.data.title.replace(/^每週操盤筆記｜/,"")} ↗</a></h3><p>{e.data.summary}</p></div></article>)}</section>
+<Performance lang={lang}/>
+</BaseLayout>

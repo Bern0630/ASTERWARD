@@ -1,0 +1,150 @@
+---
+import type { Lang } from "@/data/site";
+import { localizedPath } from "@/lib/content";
+import { withBase } from "@/lib/paths";
+import r from "@/data/performance.json";
+interface Props {lang: Lang; full?:boolean}
+const {lang,full=false}=Astro.props;
+const zh=lang==="zh";
+const pct=(v:number)=>(v>0?"+":"")+v.toFixed(2)+"%";
+const end=r.points[r.points.length-1].total;
+const metrics=[[zh?"累計報酬率":"Return",pct(end)],[zh?"最大回撤":"Max drawdown",pct(r.dd)],[zh?"勝率":"Win rate",(100*r.wins/r.count).toFixed(2)+"%"],[zh?"獲利因子":"Profit factor",r.factor.toFixed(2)]];
+if(full)metrics.push([zh?"平倉筆數":"Positions",String(r.count)],[zh?"交易天數":"Days traded",String(r.days)]);
+// Carry realized returns across dates without a close.
+const curve=[{date:r.from,total:r.points[0].total}];
+for(let t=Date.parse(r.from)+86400000;t<=Date.parse(r.asOf);t+=86400000){
+ const date=new Date(t).toISOString().slice(0,10);
+ const total=r.points.find(p=>p.date===date)?.total??curve[curve.length-1].total;
+ curve.push({date,total});
+}
+const latest=r.asOf.slice(0,7);
+const months=[...new Set(r.points.map(p=>p.date.slice(0,7)))].map(month=>{
+const points=r.points.filter(p=>p.date.startsWith(month));
+const count=points.reduce((n,p)=>n+p.count,0);
+const rate=100*(points.reduce((n,p)=>n*(1+p.value/100),1)-1);
+const [year,m]=month.split("-").map(Number);
+const offset=(new Date(Date.UTC(year,m-1,1)).getUTCDay()+6)%7;
+const dates=Array.from({length:new Date(Date.UTC(year,m,0)).getUTCDate()},(_,i)=>month+"-"+String(i+1).padStart(2,"0"));
+// A monthly closing peak starts at the opening value, even on a losing first day.
+let nav=1,peak=1;
+const history=dates.filter(date=>date>=r.from && date<=r.asOf).map(date=>{
+ const daily=points.find(p=>p.date===date)?.value??0;
+ nav*=1+daily/100;
+ peak=Math.max(peak,nav);
+ return {date,gain:(nav-1)*100,drawdown:(nav/peak-1)*100};
+});
+const charts=[
+ {key:"gain",label:zh?"累計報酬":"Return",value:rate,
+  note:zh?"以當月期初為基準，逐日複合計算。":"Daily returns compounded from the start of the month.",
+  series:history.map(({date,gain})=>({date,total:gain}))},
+ {key:"dip",label:zh?"回撤":"Drawdown",value:Math.min(...history.map(p=>p.drawdown)),
+  note:zh?"以當月期初及每日收盤高點計算回撤。上方全期間回撤則按逐筆平倉計算。":"Drawdown from the monthly opening value or highest daily close. The overall figure uses each closed position.",
+  series:history.map(({date,drawdown})=>({date,total:drawdown}))}
+];
+return {month,offset,dates,count,rate,points,charts};
+});
+const days=zh?Array.from("一二三四五六日"):["Mon","Tue","Wed","Thu","Fri","Sat","Sun"];
+const link=withBase(localizedPath(full?"/#trading":"/performance/",lang));
+---
+<section class:list={["site-shell","section","perf",{full}]} id="trading">
+{full&&<a class="return" href={link}>← {zh?"返回首頁":"Home"}</a>}
+<div class="section-header"><div><p class="eyebrow">Trading Performance　/　The5ers · {zh?"考試＋Funded":"Evaluation + Funded"}</p><h2>{zh?"交易績效":"Trading performance"}</h2></div>
+{!full&&<a class="text-link" href={link}>{zh?"完整績效":"Full performance"} →</a>}</div>
+<div class="folio"><div><div class="metrics">{metrics.map(([name,value])=><div>{name}<b>{value}</b></div>)}</div>
+<p class="fine dates">{r.from} – {r.asOf} · {r.count} {zh?"筆平倉 · Excel 快照 · 分段複合報酬":"closed positions · Excel snapshot · Linked returns"}</p></div>
+<div><div class="split fine"><span>{zh?"累計報酬率":"Cumulative return"}</span><span id="point">{r.asOf}　{pct(end)}</span></div><svg class="plot" data-series={JSON.stringify(curve)} role="img" aria-label={zh?"累計報酬率":"Cumulative return"}/></div></div>
+{full&&<>
+<div class="sub"><div class="split"><h3>{zh?"月度報酬率":"Monthly returns"}</h3><span class="fine">{zh?"選擇月份查看每日績效":"Select a month for daily returns"}</span></div>
+<div class="monthline">{months.map(({month,rate,dates})=>
+<button type="button" data-month={month} aria-pressed={month===latest?"true":"false"} aria-controls={"month-"+month}>
+<span>{month}{(dates[0] < r.from||dates[dates.length-1]>r.asOf)&&(zh?" · 部分月份":" · Partial")}</span><b class:list={{loss:rate < 0}}>{pct(rate)}</b></button>)}</div></div>
+<div class="sub" id="calendar">
+{months.map(({month,offset,dates,count,rate,points,charts},index)=>
+<div data-calendar={month} id={"month-"+month} hidden={month!==latest}>
+<div class="split"><h3>{zh?"每日報酬率":"Daily returns"}</h3><div class="month-nav">
+<button data-step="-1" disabled={index===0} aria-label={zh?"上個月":"Previous month"}>‹</button>
+<span>{month}</span>
+<button data-step="1" disabled={index===months.length-1} aria-label={zh?"下個月":"Next month"}>›</button>
+</div></div>
+<div class="calendar-grid">{days.map(d=><div class="weekday">{zh?"週":""}{d}</div>)}{dates.map((date,i)=>{
+ const p=points.find(t=>t.date===date),outside = date < r.from || date > r.asOf;
+ return <div class:list={["daycell",{outside,up:p&&p.value>0,down:p&&p.value<0}]} style={i===0?`grid-column:${offset+1}`:undefined}><span>{i+1}</span><strong>{p?<>{pct(p.value)} <small>({p.count})</small></>:outside?"":"—"}</strong></div>
+})}</div>
+<div class="split fine legend"><details class="calhelp"><summary>{zh?"日曆說明":"Calendar guide"}</summary><p>{zh?"括號內為當日平倉次數。藍色為正報酬，琥珀色為負報酬，— 表示沒有平倉，淡灰日期不在統計期間。":"Parentheses show closed positions. Blue indicates gains, amber indicates losses. A dash means no closes. Dim dates are outside the sample."}</p></details><span>{points.length} {zh?"個交易日":"trading days"} · {count} {zh?"筆平倉":"positions"} · {pct(rate)}</span></div>
+<div class="sub monthly-trend">
+ <div class="split">
+  <h3>{month} · {zh?"月內走勢":"Monthly trend"}</h3>
+  <div class="filters" role="group" aria-label={zh?"走勢指標":"Chart metric"}>
+   {charts.map(c=><button data-metric={c.key} aria-pressed={c.key==="gain"?"true":"false"}>{c.label}</button>)}
+  </div>
+ </div>
+ {charts.map(c=><div data-chart={c.key} hidden={c.key!=="gain"}>
+  <div class="split fine"><span>{c.key==="gain"?(zh?"當月累計報酬率":"Monthly return"):(zh?"月內最大回撤（日收盤）":"Maximum closing drawdown")}</span>
+  <span class="reading">{pct(c.value)}</span></div>
+  <svg class:list={["plot",{dip:c.key==="dip"}]} data-series={JSON.stringify(c.series)} role="img" aria-label={month+" "+c.label}/>
+  <p class="fine">{c.note}</p>
+ </div>)}
+</div>
+</div>)} </div>
+<div class="sub philosophy"><p class="eyebrow">Trading Philosophy</p><h3>{zh?"我怎麼看待風險":"How I think about risk"}</h3><p>{zh?"我會先寫下什麼情況代表判斷錯了，再決定願意承擔多少損失。回顧一段績效時，我會把報酬和回撤放在一起看。":"I define what would invalidate a trade before deciding how much to risk. I review returns alongside drawdowns."}</p><a class="text-link" href={withBase(localizedPath("/learning/week-02-risk-and-return/",lang))}>{zh?"延伸閱讀：期末報酬較高，途中跌了多少？":"Read the risk and return note"} →</a></div>
+<details class="method"><summary>{zh?"資料來源與計算方式":"Source and methodology"}</summary><p>{zh?"依 Ray Trading Report 的 Excel「交易紀錄」平倉時間（台北時間）歸日，包含考試 78 筆及 Funded 71 筆。四個帳戶各以 The5ers 該階段配置額度為基準，按平倉順序累加已實現損益，再將各階段報酬複合串接。報酬與回撤為推算值，並非單一帳戶實績。排除未實現損益、出入金及分潤。日報酬依前一日收盤至當日收盤計算，月報酬由日報酬複合計算。勝率為獲利平倉占比，獲利因子為總獲利除以總虧損絕對值。此快照不會即時更新。":"Ray Trading Report Excel close dates in Taipei time, covering 78 evaluation and 71 funded positions. Each of four accounts starts at its The5ers stage allocation. Realized P&L is applied in close order and stage returns are linked geometrically. Returns and drawdowns are derived across accounts. Open P&L, transfers and payouts are excluded. Daily returns are close to close and compounded by month. Win rate counts profitable closes. Profit factor divides gross gains by absolute gross losses. This snapshot is not live."}</p></details>
+</>}
+</section>
+<script>
+const selectors=document.querySelectorAll<HTMLButtonElement>('[data-month]');
+selectors.forEach(button=>button.addEventListener('click',()=>{
+ selectors.forEach(b=>b.setAttribute('aria-pressed',String(b===button)));
+ document.querySelectorAll<HTMLElement>('[data-calendar]').forEach(panel=>{
+  panel.hidden=panel.dataset.calendar!==button.dataset.month;
+ });
+}));
+document.querySelectorAll<HTMLButtonElement>('[data-step]').forEach(button=>button.onclick=()=>{
+ const index=Array.from(selectors).findIndex(b=>b.getAttribute('aria-pressed')==='true');
+ const step=Number(button.dataset.step);
+ selectors[index+step]?.click();
+ const nav=document.querySelector<HTMLElement>('[data-calendar]:not([hidden]) .month-nav')!;
+ (nav.querySelector<HTMLButtonElement>('button[data-step="'+step+'"]:enabled')??nav.querySelector<HTMLButtonElement>('button:enabled'))?.focus({preventScroll:true});
+});
+const metrics=document.querySelectorAll<HTMLButtonElement>('[data-metric]');
+metrics.forEach(button=>button.onclick=()=>{
+ metrics.forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.metric===button.dataset.metric)));
+ document.querySelectorAll<HTMLElement>('[data-chart]').forEach(panel=>{
+  panel.hidden=panel.dataset.chart!==button.dataset.metric;
+ });
+});
+document.querySelectorAll<SVGSVGElement>('svg[data-series]').forEach(svg=>{
+ const points: {date:string,total:number}[]=JSON.parse(svg.dataset.series!);
+ const dip=svg.classList.contains('dip'), out=svg.parentElement!.querySelector<HTMLElement>('.reading, #point')!;
+ const original=out.textContent;
+ const label=out.previousElementSibling!;
+ const defaultLabel=label.textContent;
+ svg.onpointerleave=()=>{out.textContent=original;label.textContent=defaultLabel};
+ function render(){
+ const w=svg.clientWidth,h=svg.clientHeight;
+ if(w<90)return;
+ const lo=Math.min(0,...points.map(p=>p.total)),hi=Math.max(0,...points.map(p=>p.total));
+ const bottom=h-29,start=Date.parse(points[0].date),span=Date.parse(points[points.length-1].date)-start||1;
+ const xy=points.map(p=>[52+(w-77)*(Date.parse(p.date)-start)/span,14+(hi-p.total)/(hi-lo||1)*(bottom-14)]);
+ const color=dip?'#dab482':'#90bfdf',id='fill-'+(svg.closest<HTMLElement>('[data-calendar]')?.dataset.calendar??'overall')+(dip?'-dip':'-gain');
+ let html=`<defs><linearGradient id="${id}" x2="0" y2="1"><stop stop-color="${color}" stop-opacity=".26"/><stop offset="1" stop-color="${color}" stop-opacity="0"/></linearGradient></defs>`;
+ for(let i=0;i<=4;i++){
+ const y=14+(bottom-14)*i/4;
+ html+=`<path d="M52 ${y}H${w-25}" stroke="#2c3843"/><text x="0" y="${y+4}">${(hi-(hi-lo)*i/4).toFixed(2)}%</text>`;
+ }
+ const ticks=Math.min(points.length,w<420?3:4);
+ for(let i=0;i<ticks;i++){
+ const date=new Date(start+Math.round(span/86400000*i/Math.max(1,ticks-1))*86400000);
+ html+=`<text text-anchor="middle" x="${52+(w-77)*i/Math.max(1,ticks-1)}" y="${h-6}">${date.toISOString().slice(5,10).replace('-','/')}</text>`;
+ }
+ html+=`<path d="M${xy.join(' L')}V${dip?14:bottom}H52Z" fill="url(#${id})"/><polyline points="${xy.join(' ')}" fill="none" stroke="${color}" stroke-width="2.2"/>`;
+ svg.innerHTML=html+xy.map(([x,y])=>`<circle cx="${x}" cy="${y}" r="3.5" fill="${color}"/>`).join('');
+ svg.onpointermove=e=>{
+ const x=e.clientX-svg.getBoundingClientRect().left;
+ const p=points[xy.reduce((a,v,i)=>Math.abs(x-v[0])<Math.abs(x-xy[a][0])?i:a,0)];
+ if(dip)label.textContent=document.documentElement.lang.startsWith("zh")?"當日收盤回撤":"Closing drawdown";
+ out.textContent=p.date+'　'+(p.total>0?'+':'')+p.total.toFixed(2)+'%';
+ };
+ }
+ new ResizeObserver(render).observe(svg);render();
+});
+</script>

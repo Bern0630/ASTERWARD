@@ -1,0 +1,26 @@
+---
+import {getCollection} from "astro:content";
+import BaseLayout from "@/layouts/BaseLayout.astro";
+import {byLang,sortByDateDesc,entryUrl,formatDate} from "@/lib/content";
+import {withBase} from "@/lib/paths";
+import type { Lang } from "@/data/site";
+interface Props {lang:Lang}
+const {lang}=Astro.props;
+const zh=lang==="zh", title=zh?"市場研究":"Market research";
+const entries=sortByDateDesc(byLang([...await getCollection("trends"),...await getCollection("learning")],lang));
+const names={all:zh?"全部":"All",trends:zh?"研究文章":"Research",learning:zh?"研究筆記":"Research notes"};
+---
+<BaseLayout title={title} lang={lang} alternateUrl={zh?"/en/trends/":"/trends/"}>
+<section class="site-shell section extra"><p class="eyebrow">Research Library</p><h1>{title}</h1>
+<div class="filters">{Object.entries(names).map(([key,label])=><button data-filter={key}>{label}</button>)}</div>
+{entries.map(e=><a class="archiveitem" data-kind={e.collection} href={withBase(entryUrl(e.collection,e.id,lang))}><small>{names[e.collection]}</small><strong>{e.data.title}</strong><time>{formatDate(e.data.date)}</time><b>↗</b></a>)}</section>
+</BaseLayout>
+<script>
+function apply(){
+ const f=location.hash==='#learning'?'learning':location.hash==='#trends'?'trends':'all';
+ document.querySelectorAll<HTMLElement>('[data-kind]').forEach(a=>a.hidden=f!=='all'&&a.dataset.kind!==f);
+ document.querySelectorAll<HTMLElement>('[data-filter]').forEach(b=>b.setAttribute('aria-pressed',String(f===b.dataset.filter)));
+}
+document.querySelectorAll<HTMLElement>('[data-filter]').forEach(b=>b.onclick=()=>location.hash=b.dataset.filter!);
+addEventListener('hashchange',apply);apply();
+</script>
