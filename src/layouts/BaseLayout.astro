@@ -12,6 +12,7 @@ interface Props {
   image?: string;
   lang?: Lang;
   alternateUrl?: string;
+  activeSection?: string;
 }
 
 const {
@@ -19,7 +20,8 @@ const {
   description = SITE.description,
   image = SITE.socialImage,
   lang = "zh",
-  alternateUrl
+  alternateUrl,
+  activeSection
 } = Astro.props;
 
 const pageTitle = title === SITE.name ? SITE.name + " | " + SITE.tagline : title + " | " + SITE.name;
@@ -58,7 +60,7 @@ const imageUrl = new URL(withBase(image), Astro.site ?? Astro.url.origin);
   </head>
   <body>
     <a class="skip-link" href="#main">Skip to content</a>
-    <Header lang={lang} alternateUrl={alternateUrl} />
+    <Header lang={lang} alternateUrl={alternateUrl} activeSection={activeSection} />
     <main id="main">
       <slot />
     </main>

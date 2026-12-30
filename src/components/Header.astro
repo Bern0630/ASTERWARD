@@ -6,14 +6,23 @@ import { withBase } from "@/lib/paths";
 interface Props {
   lang?: Lang;
   alternateUrl?: string;
+  activeSection?: string;
 }
 
-const { lang = "zh", alternateUrl } = Astro.props;
+const { lang = "zh", alternateUrl, activeSection } = Astro.props;
 const basePath = import.meta.env.BASE_URL.endsWith("/") ? import.meta.env.BASE_URL.slice(0, -1) : import.meta.env.BASE_URL;
 const currentPath = basePath && Astro.url.pathname.startsWith(basePath)
   ? Astro.url.pathname.slice(basePath.length) || "/"
   : Astro.url.pathname;
-const navItems = NAV_ITEMS[lang];
+const navPath = activeSection ? localizedPath(`/${activeSection}/`, lang) : currentPath;
+const navItems = NAV_ITEMS[lang].map((item) => {
+  const href = localizedPath(item.href, lang);
+  return {
+    label: item.label,
+    href: withBase(href),
+    current: navPath.startsWith(href)
+  };
+});
 const currentWithoutEnglishPrefix = currentPath.startsWith("/en") ? currentPath.slice(3) || "/" : currentPath;
 const languageTarget = alternateUrl ?? localizedPath(currentWithoutEnglishPrefix, lang === "zh" ? "en" : "zh");
 const isArticlePath = /^\/(?:en\/)?(?:trends|learning)\/[^/]+\/?$/.test(currentPath);
@@ -30,17 +39,9 @@ const showLanguageLink = Boolean(alternateUrl) || !isArticlePath;
 
     <nav class="desktop-nav" aria-label="Primary navigation">
       {
-        navItems.map((item) => {
-          const href = localizedPath(item.href, lang);
-          return (
-            <a
-              href={withBase(href)}
-              aria-current={currentPath === href || currentPath.startsWith(href) ? "page" : undefined}
-            >
-              {item.label}
-            </a>
-          );
-        })
+        navItems.map((item) => (
+          <a href={item.href} aria-current={item.current ? "page" : undefined}>{item.label}</a>
+        ))
       }
       {
         showLanguageLink && (
@@ -63,7 +64,7 @@ const showLanguageLink = Boolean(alternateUrl) || !isArticlePath;
       <nav class="mobile-nav-panel" aria-label="Mobile navigation">
         {
           navItems.map((item) => (
-            <a href={withBase(localizedPath(item.href, lang))}>{item.label}</a>
+            <a href={item.href} aria-current={item.current ? "page" : undefined}>{item.label}</a>
           ))
         }
         {showLanguageLink && <a href={withBase(languageTarget)}>{languageLabel}</a>}

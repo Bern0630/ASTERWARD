@@ -10,7 +10,7 @@ translationKey: week-01-fomc-rate-decision
 
 ## Learning notes
 
-On my first read, I mixed up the new rate with the size of the increase. The Fed raised the federal funds target range **to 2.25%–2.50%**. The increase was **0.75 percentage points, or 75 basis points**. Once I separated those numbers, I could compare the size of the hike with what the survey respondents had expected. [FOMC statement](https://www.federalreserve.gov/newsevents/pressreleases/monetary20220727a.htm) · [Powell press conference transcript](https://www.federalreserve.gov/mediacenter/files/FOMCpresconf20220727.pdf)
+On my first read, I mixed up the new rate with the size of the increase. The Fed raised the federal funds target range **to 2.25%-2.50%**. The increase was **0.75 percentage points, or 75 basis points**. Once I separated those numbers, I could compare the size of the hike with what the survey respondents had expected. [FOMC statement](https://www.federalreserve.gov/newsevents/pressreleases/monetary20220727a.htm) · [Powell press conference transcript](https://www.federalreserve.gov/mediacenter/files/FOMCpresconf20220727.pdf)
 
 ## Expectations and daily market data
 
@@ -18,7 +18,7 @@ The Fed announced the decision at **2:00 p.m. EDT on July 27, 2022**. The minute
 
 | Indicator | July 26 | July 27 | Change |
 | --- | ---: | ---: | ---: |
-| U.S. 10-year Treasury yield | 2.81% | 2.78% | −3 basis points |
+| U.S. 10-year Treasury yield | 2.81% | 2.78% | -3 basis points |
 | Nasdaq Composite close | 11,562.57 | 12,032.42 | +4.06% |
 
 Data sources: [FRED U.S. 10-year Treasury yield](https://fred.stlouisfed.org/data/DGS10) · [FRED Nasdaq Composite](https://fred.stlouisfed.org/data/NASDAQCOM).

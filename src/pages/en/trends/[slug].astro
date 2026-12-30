@@ -4,7 +4,7 @@ import ArticleLayout from "@/layouts/ArticleLayout.astro";
 import { baseSlugFromId, byLang, findTranslation } from "@/lib/content";
 
 export async function getStaticPaths() {
-  const allEntries = await getCollection("trends");
+  const allEntries = [...await getCollection("trends"), ...await getCollection("weekly")];
   const entries = byLang(allEntries, "en");
   return entries.map((entry) => ({
     params: { slug: baseSlugFromId(entry.id) },
@@ -24,7 +24,7 @@ const { Content, headings } = await render(entry);
   headings={headings}
   lang="en"
   alternateUrl={alternateUrl}
-  archive="trends"
+  archive={entry.collection}
 >
   <Content />
 </ArticleLayout>

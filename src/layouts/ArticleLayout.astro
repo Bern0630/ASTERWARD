@@ -17,7 +17,7 @@ interface Props {
   lang?: Lang;
   alternateUrl?: string;
   showResearchLabels?: boolean;
-  archive?: "trends" | "learning";
+  archive?: "trends" | "learning" | "weekly";
 }
 
 const {
@@ -33,9 +33,11 @@ const {
   showResearchLabels = false,
   archive,
 } = Astro.props;
-const archiveLabel = archive === "learning"
-  ? (lang === "zh" ? "返回學習歷程" : "Back to the Learning Journal")
-  : (lang === "zh" ? "返回研究" : "Back to Research");
+const archiveLabels = {
+  learning: lang === "zh" ? "返回學習歷程" : "Back to the Learning Journal",
+  trends: lang === "zh" ? "返回研究" : "Back to Research",
+  weekly: lang === "zh" ? "返回每週操盤筆記" : "Back to Weekly Trading Notes"
+};
 const toc = headings.filter((heading) => heading.depth === 2 || heading.depth === 3);
 const legacySessionTitles = lang === "zh"
   ? ["台股盤前", "主要市場晚間更新"]
@@ -90,7 +92,7 @@ const tocEntries = toc.map((heading) => {
 });
 ---
 
-<BaseLayout title={title} description={summary} lang={lang} alternateUrl={alternateUrl}>
+<BaseLayout title={title} description={summary} lang={lang} alternateUrl={alternateUrl} activeSection={archive}>
   <article class="article-grid" data-brief-tabs={hasBriefTabs ? "" : undefined}>
     <div>
       <header class="article-header">
@@ -155,7 +157,7 @@ const tocEntries = toc.map((heading) => {
         <div class="article-end">
           <a class="article-return" href={withBase(localizedPath(`/${archive}/`, lang))}>
             <span class="archive-icon" aria-hidden="true"></span>
-            <span>{archiveLabel}</span>
+            <span>{archiveLabels[archive]}</span>
           </a>
         </div>
       )}

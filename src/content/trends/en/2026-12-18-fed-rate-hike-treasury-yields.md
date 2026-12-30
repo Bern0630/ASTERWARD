@@ -8,7 +8,7 @@ lang: "en"
 translationKey: "2026-12-18-fed-rate-hike-treasury-yields"
 author: "ASTERWARD"
 ---
-On December 9, 2026, the Federal Reserve raised the federal funds target range by 25 basis points to **4.00%–4.25%**. Compared with the previous trading day, the 2-year Treasury yield fell from **4.83% to 4.78%** and the 10-year yield fell from **5.01% to 4.92%**.
+On December 9, 2026, the Federal Reserve raised the federal funds target range by 25 basis points to **4.00%-4.25%**. Compared with the previous trading day, the 2-year Treasury yield fell from **4.83% to 4.78%** and the 10-year yield fell from **5.01% to 4.92%**.
 
 That decline was already visible in the daily data before the November CPI release. Of the 9-basis-point drop in the 10-year nominal yield, 7 basis points showed up in the real yield. The next day's CPI release cannot explain the previous day's move. [Fed decision](https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm) · [Fed H.15](https://www.federalreserve.gov/releases/H15/)
 
@@ -24,7 +24,14 @@ That decline was already visible in the daily data before the November CPI relea
 
 *Source: Fed H.15 and the U.S. Treasury. Dates are observation dates. One basis point is 0.01 percentage point. Treasury estimates its nominal curve from indicative bid quotes around 3:30 p.m. ET, not individual trades.* [Treasury methodology](https://home.treasury.gov/policy-issues/treasury-borrowing/interest-rate-statistics/treasury-yield-curve-methodology)
 
-![Relative to December 8, the 2-year yield was down 5 bp and the 10-year yield was down 9 bp on December 9; on December 10 they were down 5 bp and 8 bp, respectively.](../../../assets/research/fed-treasury-yields-2026-12.png)
+<figure class="market-chart">
+  <figcaption><strong>Treasury yields fell on the day the Fed raised rates</strong><br>Change from December 8 in basis points (bp), December 8-11, 2026 (ET).</figcaption>
+  <div class="yield-legend"><span>2-year</span><span>10-year</span></div>
+
+![By December 9, 10 and 11, the 2-year yield had fallen 5, 5 and 9 bp from December 8. The 10-year yield had fallen 9, 8 and 13 bp.](../../../assets/research/fed-treasury-yields-2026-12.svg)
+
+  <small>The dashed line marks the December 9 rate decision. <a href="https://www.federalreserve.gov/releases/H15/">Federal Reserve H.15</a></small>
+</figure>
 
 The FOMC statement came out at **2:00 p.m. ET on December 9**; CPI followed at **8:30 a.m. ET on December 10**. The daily figures establish that yields fell before CPI was released. They do not show how much of the move happened before the statement, after it, or during the press conference.
 
@@ -40,9 +47,9 @@ Subtracting the 10-year real yield on inflation-protected Treasuries (TIPS) from
 
 | Dec. 8 to Dec. 9 | Dec. 8 | Dec. 9 | Change |
 |---|---:|---:|---:|
-| 10-year nominal yield | 5.01% | 4.92% | −9 bp |
-| 10-year real yield | 2.88% | 2.81% | −7 bp |
-| Nominal minus real yield | 2.13% | 2.11% | −2 bp |
+| 10-year nominal yield | 5.01% | 4.92% | -9 bp |
+| 10-year real yield | 2.88% | 2.81% | -7 bp |
+| Nominal minus real yield | 2.13% | 2.11% | -2 bp |
 
 This breakdown does not prove that investors expected weaker growth. Real yields can move with expected real short rates and term premia. Liquidity differences between nominal Treasuries and TIPS can also affect the spread, so inflation compensation is not a pure measure of inflation expectations. [Fed H.15](https://www.federalreserve.gov/releases/H15/)
 
@@ -54,5 +61,5 @@ Start with fed funds futures or overnight index swaps and compare implied rates 
 
 If expected short rates or the term premium fall further, long-bond prices could benefit. If core inflation stays sticky or investors demand more compensation for holding long bonds, yields could rise again. The missing evidence is the change in **market-implied 2027 policy rates over the same intraday window**.
 
-**Original daily series:** [2-year nominal](https://fred.stlouisfed.org/series/DGS2) · [10-year nominal](https://fred.stlouisfed.org/series/DGS10) · [10-year real](https://fred.stlouisfed.org/series/DFII10).  
+**Original daily series:** [FRED 2-year nominal](https://fred.stlouisfed.org/series/DGS2) · [FRED 10-year nominal](https://fred.stlouisfed.org/series/DGS10) · [FRED 10-year real](https://fred.stlouisfed.org/series/DFII10).\
 Historical market analysis, not individualized investment advice.

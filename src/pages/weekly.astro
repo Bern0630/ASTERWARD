@@ -1,0 +1,20 @@
+---
+import { getCollection } from "astro:content";
+import ContentList from "@/components/ContentList.astro";
+import BaseLayout from "@/layouts/BaseLayout.astro";
+import { byLang, sortByDateDesc } from "@/lib/content";
+
+const notes = await getCollection("weekly");
+const entries = sortByDateDesc(byLang(notes, "zh"));
+const description = "回顧上週的市場反應，整理本週的數據公布時間、預期值與值得追蹤的訊號。";
+---
+
+<BaseLayout title="每週操盤筆記" description={description} lang="zh" alternateUrl="/en/weekly/">
+  <section class="site-shell archive-header">
+    <h1>每週操盤筆記</h1>
+    <p>{description}</p>
+  </section>
+  <section class="site-shell archive-list">
+    <ContentList entries={entries} collectionPath="trends" />
+  </section>
+</BaseLayout>

@@ -22,6 +22,13 @@ const trends = defineCollection({
   })
 });
 
+const weekly = defineCollection({
+  loader: glob({ base: "./src/content/weekly", pattern: "**/*.{md,mdx}" }),
+  schema: baseSchema.extend({
+    type: z.literal("weekly")
+  })
+});
+
 const learning = defineCollection({
   loader: glob({ base: "./src/content/learning", pattern: "**/*.{md,mdx}" }),
   schema: baseSchema.omit({ type: true }).extend({
@@ -31,5 +38,6 @@ const learning = defineCollection({
 
 export const collections = {
   trends,
+  weekly,
   learning
 };

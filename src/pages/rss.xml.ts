@@ -2,9 +2,11 @@ import rss from "@astrojs/rss";
 import { getCollection } from "astro:content";
 import { SITE } from "@/data/site";
 import { entryUrl, sortByDateDesc } from "@/lib/content";
+import { withBase } from "@/lib/paths";
 
 export async function GET(context: { site: URL }) {
-  const entries = sortByDateDesc(await getCollection("trends")).slice(0, 25);
+  const articles = [...await getCollection("trends"), ...await getCollection("weekly")];
+  const entries = sortByDateDesc(articles).slice(0, 25);
 
   return rss({
     title: SITE.name,
@@ -14,7 +16,7 @@ export async function GET(context: { site: URL }) {
       title: entry.data.title,
       description: entry.data.summary,
       pubDate: entry.data.date,
-      link: entryUrl(entry.collection, entry.id, entry.data.lang)
+      link: withBase(entryUrl("trends", entry.id, entry.data.lang))
     }))
   });
 }

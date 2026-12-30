@@ -62,7 +62,7 @@ CPO 則把轉換位置往晶片靠近：
 
 ## 30W 與 9W 應該如何理解
 
-NVIDIA 在其 CPO 技術文章中，以特定 1.6 Tb/s 介面比較傳統可插拔方案與 CPO：前者常見功耗約 30W，CPO 可低至約 9W；同一架構下，電訊號損耗可由約 22dB 降至約 4dB，能源效率約提高 3.5 倍。[1]
+NVIDIA 在其 CPO 技術文章中，以特定 1.6 Tb/s 介面比較傳統可插拔方案與 CPO：前者常見功耗約 30W，CPO 可低至約 9W；同一架構下，電訊號損耗可由約 22dB 降至約 4dB，能源效率約提高 3.5 倍。 [NVIDIA 能效分析][ref-1]
 
 這些數字說明了 CPO 的工程價值，但不能直接改寫成「所有 CPO 都只用 9W」，更不能當成整台交換器或整座資料中心的耗電。它是特定廠商、特定介面與系統設計下的比較。
 
@@ -84,15 +84,15 @@ CPO 將交換晶片、光學引擎、電源與連接結構放進更緊密的系�
 | 封裝基板 | 承載晶片並提供高密度互連 | CPO 封裝複雜化後，規格要求可能提高 |
 | 玻璃核心基板 | 以玻璃作為核心材料的先進封裝方向 | 可提供平坦度與尺寸穩定性，但不是 CPO 的必要條件 |
 
-Intel 提出的玻璃基板路線，著重更大的封裝面積、更高互連密度與未來光學整合能力。[6] 這證明玻璃可能成為先進封裝的材料選項，卻不能反推所有 CPO 都必須使用玻璃基板。光纖中的玻璃，也與封裝基板使用玻璃核心是不同問題。
+Intel 提出的玻璃基板路線，著重更大的封裝面積、更高互連密度與未來光學整合能力。 [Intel][ref-6] 這證明玻璃可能成為先進封裝的材料選項，卻不能反推所有 CPO 都必須使用玻璃基板。光纖中的玻璃，也與封裝基板使用玻璃核心是不同問題。
 
 ## 技術已量產，但尚未全面取代可插拔模組
 
-產業已經跨過純概念階段。Broadcom 將第二代 TH5-Bailly 稱為業界首款進入量產的 CPO 解決方案，並列出 Corning、Delta、FIT、Micas 與 Twinstar 等合作夥伴的出貨或量產進度。[3]
+產業已經跨過純概念階段。Broadcom 將第二代 TH5-Bailly 稱為業界首款進入量產的 CPO 解決方案，並列出 Corning、Delta、FIT、Micas 與 Twinstar 等合作夥伴的出貨或量產進度。 [Broadcom][ref-3]
 
-NVIDIA 在 2026 年 5 月表示 Spectrum-X Ethernet Photonics 交換器已進入生產，但搭載於 Vera Rubin 平台的完整系統，量產出貨預計從同年秋季開始。[4] 這兩句話必須分開：網路產品進入生產，不等於所有終端系統已經大量交付。
+NVIDIA 在 2026 年 5 月表示 Spectrum-X Ethernet Photonics 交換器已進入生產，但搭載於 Vera Rubin 平台的完整系統，量產出貨預計從同年秋季開始。 [NVIDIA Rubin][ref-4] 這兩句話必須分開：網路產品進入生產，不等於所有終端系統已經大量交付。
 
-同時，NVIDIA 也明確表示光子交換器會與可插拔光收發器技術共同發展。[5] 可插拔模組具備成熟供應鏈、可維修性與部署彈性；CPO 則在最高頻寬、功耗與密度壓力下更有吸引力。兩者更可能長期分工，而不是一夕替代。
+同時，NVIDIA 也明確表示光子交換器會與可插拔光收發器技術共同發展。 [NVIDIA Spectrum-X][ref-5] 可插拔模組具備成熟供應鏈、可維修性與部署彈性；CPO 則在最高頻寬、功耗與密度壓力下更有吸引力。兩者更可能長期分工，而不是一夕替代。
 
 ## 哪些產業可能受影響
 
@@ -107,9 +107,9 @@ NVIDIA 在 2026 年 5 月表示 Spectrum-X Ethernet Photonics 交換器已進入
 | 交換器與系統整合 | Delta、Micas | Broadcom 公布 TH5-Bailly 相關生產進度 | 已進入產品化，但規模與毛利仍待公司數據驗證 |
 | 可插拔光模組 | Coherent、Fabrinet 等 | 既有光網路需求仍成長，且官方說法是與 CPO 並存 | 不應把 CPO 成長直接解讀成既有模組立即衰退 |
 
-Lumentum 與 Coherent 的合作有較強的商業訊號。NVIDIA 分別公布多年、數十億美元等級的採購承諾與 20 億美元投資，用來擴充美國光學產能。[7][8] Lumentum 在 2026 會計年度第四季也表示，高功率 CPO 雷射需求增加，並取得初始外部雷射光源訂單。[9]
+Lumentum 與 Coherent 的合作有較強的商業訊號。NVIDIA 分別公布多年、數十億美元等級的採購承諾與 20 億美元投資，用來擴充美國光學產能。 [Lumentum 合作公告][ref-7] · [Coherent 合作公告][ref-8] Lumentum 在 2026 會計年度第四季也表示，高功率 CPO 雷射需求增加，並取得初始外部雷射光源訂單。 [Lumentum 財報][ref-9]
 
-Coherent 同期營收成長，證明整體公司與資料中心相關需求強勁，但不能把整家公司營收增幅全部歸因於 CPO。[10] 同樣地，FOCI 公開的共同開發、ReLFACon 連接器與擴產計畫，屬於值得追蹤的驗證訊號，仍不是大規模 CPO 營收與獲利已實現的證明。[11]
+Coherent 同期營收成長，證明整體公司與資料中心相關需求強勁，但不能把整家公司營收增幅全部歸因於 CPO。 [Coherent 財報][ref-10] 同樣地，FOCI 公開的共同開發、ReLFACon 連接器與擴產計畫，屬於值得追蹤的驗證訊號，仍不是大規模 CPO 營收與獲利已實現的證明。 [FOCI][ref-11]
 
 還要分清楚公司與終端客戶的關係：直接供應商、共同開發夥伴、製造服務商與最終使用者，承擔的風險與可取得的價值都不同。
 
@@ -144,48 +144,29 @@ AI 不只需要更多算力，也需要更快、更密集且更省電的資料�
 
 所以，研究的下一步不是再找更多概念股，而是追蹤產品是否量產、由誰採購、收入是否入帳，以及毛利與現金流是否跟上。當這些證據逐步成立，技術趨勢才真正變成可以持續的生意。
 
-## 資料與文獻來源
+## 資料來源
 
-[1] NVIDIA Developer Blog，2025-08-18。  
-*Scaling AI Factories With Co-Packaged Optics for Better Power Efficiency.*  
-https://developer.nvidia.com/blog/scaling-ai-factories-with-co-packaged-optics-for-better-power-efficiency/
 
-[2] NVIDIA Developer Blog，2025-08-26。  
-*How Industry Collaboration Fosters NVIDIA Co-Packaged Optics.*  
-https://developer.nvidia.com/blog/how-industry-collaboration-fosters-nvidia-co-packaged-optics/
+- **NVIDIA Developer Blog，2025-08-18** — [Scaling AI Factories With Co-Packaged Optics for Better Power Efficiency][ref-1]
+- **NVIDIA Developer Blog，2025-08-26** — [How Industry Collaboration Fosters NVIDIA Co-Packaged Optics][ref-2]
+- **Broadcom** — [Broadcom Announces Third-Generation Co-Packaged Optics][ref-3]
+- **NVIDIA Newsroom，2026-05-31** — [NVIDIA Vera Rubin Platform in Full Production to Power the Next Generation of Agentic AI Factories][ref-4]
+- **NVIDIA Investor Relations，2025** — [NVIDIA Announces Spectrum-X Photonics Co-Packaged Optics Networking Switches][ref-5]
+- **Intel Newsroom** — [Intel Unveils Industry-Leading Glass Substrates to Meet Demand for More Powerful Compute][ref-6]
+- **Lumentum，2026** — [NVIDIA Announces Strategic Partnership With Lumentum to Develop State-of-the-Art Optics Technology][ref-7]
+- **Coherent，2026** — [NVIDIA and Coherent Announce Strategic Partnership][ref-8]
+- **Lumentum，2026** — [Lumentum Announces Fourth-Quarter and Full Fiscal Year 2026 Results][ref-9]
+- **Coherent，2026** — [Coherent Corp. Reports Fourth Quarter and Full Year Fiscal 2026 Results][ref-10]
+- **FOCI** — [共同封裝光學元件（CPO）與 ReLFACon 技術說明][ref-11]
 
-[3] Broadcom。  
-*Broadcom Announces Third-Generation Co-Packaged Optics.*  
-https://investors.broadcom.com/news-releases/news-release-details/broadcom-announces-third-generation-co-packaged-optics-cpo
-
-[4] NVIDIA Newsroom，2026-05-31。  
-*NVIDIA Vera Rubin Platform in Full Production to Power the Next Generation of Agentic AI Factories.*  
-https://nvidianews.nvidia.com/news/vera-rubin-full-production-agentic-ai-factory
-
-[5] NVIDIA Investor Relations，2025。  
-*NVIDIA Announces Spectrum-X Photonics Co-Packaged Optics Networking Switches.*  
-https://investor.nvidia.com/news/press-release-details/2025/NVIDIA-Announces-Spectrum-X-Photonics-Co-Packaged-Optics-Networking-Switches-to-Scale-AI-Factories-to-Millions-of-GPUs/default.aspx
-
-[6] Intel Newsroom。  
-*Intel Unveils Industry-Leading Glass Substrates to Meet Demand for More Powerful Compute.*  
-https://www.intel.com/content/www/us/en/newsroom/news/intel-unveils-industry-leading-glass-substrates.html
-
-[7] Lumentum，2026。  
-*NVIDIA Announces Strategic Partnership With Lumentum to Develop State-of-the-Art Optics Technology.*  
-https://investor.lumentum.com/financial-news-releases/news-details/2026/NVIDIA-Announces-Strategic-Partnership-With-Lumentum-to-Develop-State-of-the-Art-Optics-Technology/default.aspx
-
-[8] Coherent，2026。  
-*NVIDIA and Coherent Announce Strategic Partnership.*  
-https://www.coherent.com/news/press-releases/nvidia-and-coherent-announce-strategic-partnership
-
-[9] Lumentum，2026。  
-*Lumentum Announces Fourth-Quarter and Full Fiscal Year 2026 Results.*  
-https://investor.lumentum.com/financial-news-releases/news-details/2026/Lumentum-Announces-Fourth-Quarter-and-Full-Fiscal-Year-2026-Results/default.aspx
-
-[10] Coherent，2026。  
-*Coherent Corp. Reports Fourth Quarter and Full Year Fiscal 2026 Results.*  
-https://ir.coherent.com/news-releases/news-release-details/coherent-corp-reports-fourth-quarter-and-full-year-fiscal-2026
-
-[11] FOCI。  
-*共同封裝光學元件（CPO）與 ReLFACon 技術說明。*  
-https://www.foci.com.tw/zh-tw/article/22
+[ref-1]: https://developer.nvidia.com/blog/scaling-ai-factories-with-co-packaged-optics-for-better-power-efficiency/
+[ref-2]: https://developer.nvidia.com/blog/how-industry-collaboration-fosters-nvidia-co-packaged-optics/
+[ref-3]: https://investors.broadcom.com/news-releases/news-release-details/broadcom-announces-third-generation-co-packaged-optics-cpo
+[ref-4]: https://nvidianews.nvidia.com/news/vera-rubin-full-production-agentic-ai-factory
+[ref-5]: https://investor.nvidia.com/news/press-release-details/2025/NVIDIA-Announces-Spectrum-X-Photonics-Co-Packaged-Optics-Networking-Switches-to-Scale-AI-Factories-to-Millions-of-GPUs/default.aspx
+[ref-6]: https://www.intel.com/content/www/us/en/newsroom/news/intel-unveils-industry-leading-glass-substrates.html
+[ref-7]: https://investor.lumentum.com/financial-news-releases/news-details/2026/NVIDIA-Announces-Strategic-Partnership-With-Lumentum-to-Develop-State-of-the-Art-Optics-Technology/default.aspx
+[ref-8]: https://www.coherent.com/news/press-releases/nvidia-and-coherent-announce-strategic-partnership
+[ref-9]: https://investor.lumentum.com/financial-news-releases/news-details/2026/Lumentum-Announces-Fourth-Quarter-and-Full-Fiscal-Year-2026-Results/default.aspx
+[ref-10]: https://ir.coherent.com/news-releases/news-release-details/coherent-corp-reports-fourth-quarter-and-full-year-fiscal-2026
+[ref-11]: https://www.foci.com.tw/zh-tw/article/22

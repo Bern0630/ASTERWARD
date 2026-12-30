@@ -5,7 +5,8 @@ import BaseLayout from "@/layouts/BaseLayout.astro";
 import { byLang, sortByDateDesc } from "@/lib/content";
 
 let lang: "zh" | "en" = "zh";
-const entries = sortByDateDesc(byLang(await getCollection("trends"), lang));
+const research = await getCollection("trends");
+const entries = sortByDateDesc(byLang(research, lang));
 ---
 
 <BaseLayout title="研究" description="從感興趣的問題開始，拆解技術、供應鏈、商業化進度與可能失效的條件。" lang={lang} alternateUrl="/en/trends/">

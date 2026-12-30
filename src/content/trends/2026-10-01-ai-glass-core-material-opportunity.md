@@ -25,7 +25,7 @@ AI 帶來的半導體需求，可以先分成兩件事。
 
 但封裝愈大，製造難度不會只是等比例增加。基板在加熱、冷卻和加工時可能發生翹曲，線路與通孔的對位容許誤差也會縮小。只要平坦度、尺寸穩定性或金屬化品質不足，就可能影響良率、訊號傳輸與長期可靠度。
 
-所以，大廠研究新材料，不只是為了多生產一些產品，而是在準備下一代大型、高密度封裝需要的製造能力。Intel 公開的玻璃核心技術方向，就把低翹曲、尺寸穩定性與更高互連密度列為主要目標；台積電則持續放大 CoWoS、推進 SoIC 堆疊與共同封裝光學，從不同路線處理運算、記憶體與資料傳輸的整合問題。[1][7]
+所以，大廠研究新材料，不只是為了多生產一些產品，而是在準備下一代大型、高密度封裝需要的製造能力。Intel 公開的玻璃核心技術方向，就把低翹曲、尺寸穩定性與更高互連密度列為主要目標；台積電則持續放大 CoWoS、推進 SoIC 堆疊與共同封裝光學，從不同路線處理運算、記憶體與資料傳輸的整合問題。 [Intel][ref-1] · [台積電][ref-7]
 
 ## 為什麼開始考慮玻璃？
 
@@ -41,7 +41,7 @@ AI 帶來的半導體需求，可以先分成兩件事。
 - 如何切割、搬運與檢測大尺寸玻璃，又不造成裂痕；
 - 如何在達到性能要求後，把良率與成本降到客戶能接受的範圍。
 
-因此，不能把玻璃核心簡化成「舊材料不夠，所以換玻璃」，也不能因為玻璃原料本身不昂貴，就推論最終產品一定比較便宜。客戶真正比較的是整套製程完成後的效能、良率、可靠度與總成本。[1][8]
+因此，不能把玻璃核心簡化成「舊材料不夠，所以換玻璃」，也不能因為玻璃原料本身不昂貴，就推論最終產品一定比較便宜。客戶真正比較的是整套製程完成後的效能、良率、可靠度與總成本。 [Intel][ref-1] · [MKS／Atotech][ref-8]
 
 ### 幾個容易混淆的名詞
 
@@ -51,7 +51,7 @@ AI 帶來的半導體需求，可以先分成兩件事。
 - **玻璃載具或玻璃載板**：在面板級封裝製程中暫時承載晶片，完成後可能被移除。
 - **玻璃纖維布**：有機載板與銅箔基板常見的補強材料，不等於玻璃核心基板。
 
-ABF 也不是玻璃核心的同義詞。ABF 是 build-up 層使用的絕緣材料；核心換成玻璃，不代表 ABF 或其他有機材料一定全部消失，仍要看各家實際採用的封裝結構。[9][10]
+ABF 也不是玻璃核心的同義詞。ABF 是 build-up 層使用的絕緣材料；核心換成玻璃，不代表 ABF 或其他有機材料一定全部消失，仍要看各家實際採用的封裝結構。 [味之素精細技術][ref-9] · [Intel Foundry][ref-10]
 
 這項區分也直接影響公司研究。某家公司生產玻纖布，不代表它已經具備玻璃核心基板能力；某家公司擅長大型顯示玻璃加工，也不代表它已經通過半導體客戶認證。
 
@@ -59,9 +59,9 @@ ABF 也不是玻璃核心的同義詞。ABF 是 build-up 層使用的絕緣材�
 
 玻璃只是大型封裝可能採用的路線之一。
 
-改良樹脂與新的絕緣薄膜，可以延伸既有製程的能力。旭化成開發的面板級封裝感光聚醯亞胺薄膜，鎖定重布線層與多層絕緣結構，公告時仍處於客戶評估階段。[3]
+改良樹脂與新的絕緣薄膜，可以延伸既有製程的能力。旭化成開發的面板級封裝感光聚醯亞胺薄膜，鎖定重布線層與多層絕緣結構，公告時仍處於客戶評估階段。 [旭化成][ref-3]
 
-陶瓷則具有高剛性、耐熱與尺寸穩定等特性。京瓷已宣布推動多層陶瓷核心基板商用化，希望降低大型封裝翹曲並支援高密度配線。[4]
+陶瓷則具有高剛性、耐熱與尺寸穩定等特性。京瓷已宣布推動多層陶瓷核心基板商用化，希望降低大型封裝翹曲並支援高密度配線。 [京瓷][ref-4]
 
 面板級封裝、3D 晶片堆疊與共同封裝光學，處理的則分別是製造尺寸、垂直整合與資料傳輸問題。它們可能和玻璃核心共同出現在同一個系統中，也可能形成競爭路線。
 
@@ -88,19 +88,19 @@ ABF 也不是玻璃核心的同義詞。ABF 是 build-up 層使用的絕緣材�
 
 ### 友達與康寧：從展示走向製程驗證
 
-友達與康寧合作展示玻璃核心基板，由康寧提供半導體級玻璃，友達結合大尺寸玻璃加工、重布線層與金屬化能力。友達也表示正推進玻璃通孔形成、通孔金屬化與可靠度驗證。[5]
+友達與康寧合作展示玻璃核心基板，由康寧提供半導體級玻璃，友達結合大尺寸玻璃加工、重布線層與金屬化能力。友達也表示正推進玻璃通孔形成、通孔金屬化與可靠度驗證。 [友達][ref-5]
 
 這比只有概念更進一步，但目前公開資訊主要證明雙方具備合作開發與展示能力，還不能直接推論已取得大量訂單。下一步要看的是送樣、客戶認證、量產線與實際營收。
 
 ### MKS／Atotech：解決玻璃金屬化難題
 
-MKS 旗下 Atotech 推出的整合濕式金屬化流程，分別處理玻璃表面附著、無電鍍銅種子層與玻璃通孔填孔。這項技術的位置不是供應玻璃，而是讓玻璃能進入可量產的電路製造流程。[8]
+MKS 旗下 Atotech 推出的整合濕式金屬化流程，分別處理玻璃表面附著、無電鍍銅種子層與玻璃通孔填孔。這項技術的位置不是供應玻璃，而是讓玻璃能進入可量產的電路製造流程。 [MKS／Atotech][ref-8]
 
 這類公司可能比原料供應商更早受惠於試產線與產能建置，但設備或化學品進入產線，也不等於終端客戶已決定大規模採用玻璃核心。仍要觀察客戶數量、耗材收入以及相關業務占 MKS 整體營收的比重。
 
 ### 旭化成與京瓷：不同材料路線的延伸
 
-旭化成的新型感光薄膜仍在客戶評估，代表它目前較接近送樣與認證階段；京瓷則已使用「商用化」描述多層陶瓷核心基板，但實際出貨規模與客戶採用情況仍須另外確認。[3][4]
+旭化成的新型感光薄膜仍在客戶評估，代表它目前較接近送樣與認證階段；京瓷則已使用「商用化」描述多層陶瓷核心基板，但實際出貨規模與客戶採用情況仍須另外確認。 [旭化成][ref-3] · [京瓷][ref-4]
 
 這兩家公司也提醒我：先進封裝的材料機會不只存在於玻璃。即使玻璃核心導入速度較慢，絕緣薄膜、陶瓷與相關製程仍可能因封裝大型化而增加需求。
 
@@ -114,9 +114,9 @@ MKS 旗下 Atotech 推出的整合濕式金屬化流程，分別處理玻璃表�
 
 合作開發不等於正式採購；設備進入試產線，不代表終端產品已大量採用；建立供應體制，也不代表產能可以立即滿載。
 
-DNP 的玻璃核心基板計畫，就是很清楚的例子。公司先建立試產線並安排供樣，目標是在 2028 會計年度建立完整量產體制，同時強調仍會配合客戶與市場動向調整。[2]
+DNP 的玻璃核心基板計畫，就是很清楚的例子。公司先建立試產線並安排供樣，目標是在 2028 會計年度建立完整量產體制，同時強調仍會配合客戶與市場動向調整。 [DNP][ref-2]
 
-住友化學旗下東友精細化工與三星電機簽訂合資契約，規畫成立玻璃核心基板公司，並以 2027 會計年度下半年建立供應體制為目標。這項進度比單純技術展示更接近商業化，因為雙方已經投入資本並規畫製造與銷售；但公開資料仍沒有證明屆時的產能利用率、客戶分配與獲利水準。[6]
+住友化學旗下東友精細化工與三星電機簽訂合資契約，規畫成立玻璃核心基板公司，並以 2027 會計年度下半年建立供應體制為目標。這項進度比單純技術展示更接近商業化，因為雙方已經投入資本並規畫製造與銷售；但公開資料仍沒有證明屆時的產能利用率、客戶分配與獲利水準。 [住友化學][ref-6]
 
 所以，2027 至 2028 年值得注意，但它們首先是 **供應商建立能力的時間**，不一定是終端客戶大量採用的確定日期。
 
@@ -153,7 +153,7 @@ DNP 的玻璃核心基板計畫，就是很清楚的例子。公司先建立試�
 
 我一開始想到台玻，是在問傳統材料公司是否可能因為 AI 增加新的需求。
 
-台玻的玻纖布已有電子材料用途，但玻纖布與玻璃核心基板是不同產品。前者可作為有機載板或銅箔基板的補強材料，後者則是封裝載板中的玻璃核心結構。[11]
+台玻的玻纖布已有電子材料用途，但玻纖布與玻璃核心基板是不同產品。前者可作為有機載板或銅箔基板的補強材料，後者則是封裝載板中的玻璃核心結構。 [台玻][ref-11]
 
 因此，台玻可以作為材料產業延伸研究的起點，但在公司沒有公開相應產品、客戶認證或訂單之前，不能只因為名稱裡都有「玻璃」，就把它列為玻璃核心受益者。
 
@@ -196,39 +196,30 @@ DNP 的玻璃核心基板計畫，就是很清楚的例子。公司先建立試�
 
 以下資料主要用來確認企業公布的技術方向與商業化進度。公司公告能證明企業當時的說法與規畫，但不能單獨證明未來訂單、採用比例或獲利結果。
 
-1. **Intel｜玻璃核心基板的技術特性與發展方向**  
-   [Intel Unveils Industry-Leading Glass Substrates](https://www.intel.com/content/www/us/en/newsroom/news/intel-unveils-industry-leading-glass-substrates.html)
-
-2. **DNP｜玻璃核心基板試產線、供樣與量產體制規畫**  
-   [DNP Establishes Pilot Line for TGV Glass Core Substrates](https://www.global.dnp/en/news/detail/2025/12/1216_20177773/)
-
-3. **旭化成｜面板級封裝用感光聚醯亞胺薄膜**  
-   [Asahi Kasei Develops Photosensitive Polyimide Film](https://www.asahi-kasei.com/news/2026/e260521)
-
-4. **京瓷｜先進 AI 半導體用多層陶瓷核心基板**  
-   [Kyocera Commercializes Multilayer Ceramic Core Substrate](https://global.kyocera.com/newsroom/news/2026/001185.html)
-
-5. **友達｜與康寧展示玻璃核心基板與相關製程能力**  
-   [AUO Showcases Glass Core Substrates Technologies](https://www.auo.com/en-global/New_Archive/detail/News_Archive_Product_20260831)
-
-6. **住友化學｜與三星電機成立玻璃核心基板合資公司**  
-   [Sumitomo Chemical Subsidiary to Establish a Joint Venture with Samsung Electro-Mechanics](https://www.sumitomo-chem.co.jp/english/news/detail/20260702e_2.html)
-
-7. **台積電｜大型 CoWoS、SoIC 與 COUPE 技術方向**  
-   [台積公司 2026 年北美技術論壇](https://pr.tsmc.com/chinese/news/3302)
-
-8. **MKS／Atotech｜玻璃基板整合濕式金屬化製程**  
-   [Integrated Wet Metallization Process for Glass Substrates](https://www.atotech.com/mks-atotech-introduces-integrated-wet-metallization-process-for-glass-substrates/)
-
-9. **味之素精細技術｜ABF 絕緣薄膜用途**  
-   [Ajinomoto Build-up Film](https://www.aft-website.com/en/products/insulating_film-abf/)
-
-10. **Intel Foundry｜玻璃核心與有機載板方案說明**  
-    [Glass Core Substrates Product Brief](https://www.intel.com/content/dam/www/central-libraries/us/en/documents/2024-08/foundry-glass-core-substrates-pb.pdf)
-
-11. **台玻｜玻璃纖維布與電子材料用途**  
-    [台灣玻璃工業股份有限公司](https://www.taiwanglass.com/index.php?langeno=tw)
+- **Intel** — [Intel Unveils Industry-Leading Glass Substrates][ref-1]（玻璃核心基板的技術特性與發展方向）
+- **DNP** — [DNP Establishes Pilot Line for TGV Glass Core Substrates][ref-2]（玻璃核心基板試產線、供樣與量產體制規畫）
+- **旭化成** — [Asahi Kasei Develops Photosensitive Polyimide Film][ref-3]（面板級封裝用感光聚醯亞胺薄膜）
+- **京瓷** — [Kyocera Commercializes Multilayer Ceramic Core Substrate][ref-4]（先進 AI 半導體用多層陶瓷核心基板）
+- **友達** — [AUO Showcases Glass Core Substrates Technologies][ref-5]（與康寧展示玻璃核心基板與相關製程能力）
+- **住友化學** — [Sumitomo Chemical Subsidiary to Establish a Joint Venture with Samsung Electro-Mechanics][ref-6]（與三星電機成立玻璃核心基板合資公司）
+- **台積電** — [台積公司 2026 年北美技術論壇][ref-7]（大型 CoWoS、SoIC 與 COUPE 技術方向）
+- **MKS／Atotech** — [Integrated Wet Metallization Process for Glass Substrates][ref-8]（玻璃基板整合濕式金屬化製程）
+- **味之素精細技術** — [Ajinomoto Build-up Film][ref-9]（ABF 絕緣薄膜用途）
+- **Intel Foundry** — [Glass Core Substrates Product Brief][ref-10]（玻璃核心與有機載板方案說明）
+- **台玻** — [台灣玻璃工業股份有限公司][ref-11]（玻璃纖維布與電子材料用途）
 
 ---
 
 *本文依截至 2026 年 9 月 30 日可取得的公開資料整理。文中公司為研究案例，企業公布的技術、目標與時程不代表已取得訂單或必然實現獲利，本文亦非投資建議。*
+
+[ref-1]: https://www.intel.com/content/www/us/en/newsroom/news/intel-unveils-industry-leading-glass-substrates.html
+[ref-2]: https://www.global.dnp/en/news/detail/2025/12/1216_20177773/
+[ref-3]: https://www.asahi-kasei.com/news/2026/e260521
+[ref-4]: https://global.kyocera.com/newsroom/news/2026/001185.html
+[ref-5]: https://www.auo.com/en-global/New_Archive/detail/News_Archive_Product_20260831
+[ref-6]: https://www.sumitomo-chem.co.jp/english/news/detail/20260702e_2.html
+[ref-7]: https://pr.tsmc.com/chinese/news/3302
+[ref-8]: https://www.atotech.com/mks-atotech-introduces-integrated-wet-metallization-process-for-glass-substrates/
+[ref-9]: https://www.aft-website.com/en/products/insulating_film-abf/
+[ref-10]: https://www.intel.com/content/dam/www/central-libraries/us/en/documents/2024-08/foundry-glass-core-substrates-pb.pdf
+[ref-11]: https://www.taiwanglass.com/index.php?langeno=tw

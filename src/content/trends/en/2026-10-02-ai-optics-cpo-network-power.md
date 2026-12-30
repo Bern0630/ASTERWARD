@@ -13,7 +13,7 @@ I originally wanted to understand why Malaysia and Southeast Asia were attractin
 
 As I looked into data centers, I became more interested in the infrastructure demands created by GPU computing. Adding GPUs does more than raise electricity consumption. The chips must exchange enormous amounts of data, and if the network cannot keep up, more computing power may not be used efficiently.
 
-My question gradually shifted from “Why are data centers being built in Southeast Asia?” to “How do large numbers of GPUs communicate with one another?” That led to switches, optical modules, silicon photonics, and CPO, as well as the power and cooling needed to move more data. This article focuses on that part of the story: why the bottleneck moves from the individual chip into the network and power infrastructure as AI systems grow.
+My question gradually shifted from "Why are data centers being built in Southeast Asia?" to "How do large numbers of GPUs communicate with one another?" That led to switches, optical modules, silicon photonics, and CPO, as well as the power and cooling needed to move more data. This article focuses on that part of the story: why the bottleneck moves from the individual chip into the network and power infrastructure as AI systems grow.
 
 > Data in this article is current through October 2, 2026, Taiwan time. Companies are discussed as research examples, not investment recommendations or stock-price forecasts.
 
@@ -62,7 +62,7 @@ The goal is not to eliminate electrical signals completely. It is to shorten the
 
 ## How to Read the 30W and 9W Comparison
 
-In a technical article, NVIDIA compares a specific 1.6 Tb/s interface: a traditional pluggable solution often consumes about 30W, while a CPO implementation can consume as little as 9W. Within the same architecture, electrical signal loss can fall from roughly 22dB to 4dB, with about 3.5 times better power efficiency.[1]
+In a technical article, NVIDIA compares a specific 1.6 Tb/s interface: a traditional pluggable solution often consumes about 30W, while a CPO implementation can consume as little as 9W. Within the same architecture, electrical signal loss can fall from roughly 22dB to 4dB, with about 3.5 times better power efficiency. [NVIDIA efficiency analysis][ref-1]
 
 These figures demonstrate the engineering value of CPO, but they should not be generalized into a claim that every CPO interface always consumes 9W. Nor do they represent the power of an entire switch or data center. They are a vendor-specific comparison for a particular interface and system design.
 
@@ -84,15 +84,15 @@ Three structures should not be conflated:
 | Package substrate | Supports chips and provides high-density interconnects | Specifications may rise as CPO packaging becomes more complex |
 | Glass-core substrate | Uses glass as the core material in an advanced package | Can offer flatness and dimensional stability, but is not mandatory for CPO |
 
-Intel's glass-substrate roadmap emphasizes larger package sizes, higher interconnect density, and future optical integration.[6] That makes glass a potential advanced-packaging option, but it does not prove that every CPO design requires a glass-core substrate. Glass in optical fiber is also a different issue from glass used as the core of a package substrate.
+Intel's glass-substrate roadmap emphasizes larger package sizes, higher interconnect density, and future optical integration. [Intel][ref-6] That makes glass a potential advanced-packaging option, but it does not prove that every CPO design requires a glass-core substrate. Glass in optical fiber is also a different issue from glass used as the core of a package substrate.
 
 ## Production Has Begun, but Pluggable Optics Still Matter
 
-The industry has moved beyond a purely conceptual stage. Broadcom describes second-generation TH5-Bailly as the industry's first volume-production CPO solution and identifies shipment or production milestones involving Corning, Delta, FIT, Micas, and Twinstar.[3]
+The industry has moved beyond a purely conceptual stage. Broadcom describes second-generation TH5-Bailly as the industry's first volume-production CPO solution and identifies shipment or production milestones involving Corning, Delta, FIT, Micas, and Twinstar. [Broadcom][ref-3]
 
-In May 2026, NVIDIA said Spectrum-X Ethernet Photonics switches were in production, while production shipments of complete Vera Rubin systems were set to begin in the fall.[4] Those statements are not interchangeable: a networking product entering production does not mean every end system has already shipped at scale.
+In May 2026, NVIDIA said Spectrum-X Ethernet Photonics switches were in production, while production shipments of complete Vera Rubin systems were set to begin in the fall. [NVIDIA Rubin][ref-4] Those statements are not interchangeable: a networking product entering production does not mean every end system has already shipped at scale.
 
-NVIDIA has also stated that photonic switches will grow alongside pluggable optical-transceiver technologies.[5] Pluggable modules offer a mature supply chain, serviceability, and deployment flexibility. CPO is most attractive where bandwidth, power, and density pressure are greatest. The two are more likely to divide workloads over time than to experience an immediate, total replacement.
+NVIDIA has also stated that photonic switches will grow alongside pluggable optical-transceiver technologies. [NVIDIA Spectrum-X][ref-5] Pluggable modules offer a mature supply chain, serviceability, and deployment flexibility. CPO is most attractive where bandwidth, power, and density pressure are greatest. The two are more likely to divide workloads over time than to experience an immediate, total replacement.
 
 ## Which Industries Could Be Affected?
 
@@ -107,9 +107,9 @@ Companies placed under the same optical-networking or CPO theme can have very di
 | Switch and system integration | Delta, Micas | Broadcom reported TH5-Bailly production progress | Productization has started, while scale and margin still require company data |
 | Pluggable optical modules | Coherent, Fabrinet, and others | Existing optical demand continues to grow, and official statements describe coexistence with CPO | CPO growth should not be treated as proof of an immediate collapse in pluggable optics |
 
-The Lumentum and Coherent partnerships contain relatively strong commercial signals. NVIDIA announced multi-year, multibillion-dollar purchase commitments and $2 billion investments in each company to expand U.S. optical capacity.[7][8] Lumentum also said in its fiscal 2026 fourth-quarter results that demand for ultra-high-power CPO lasers was increasing and that it had received an initial external-laser-source order.[9]
+The Lumentum and Coherent partnerships contain relatively strong commercial signals. NVIDIA announced multi-year, multibillion-dollar purchase commitments and $2 billion investments in each company to expand U.S. optical capacity. [Lumentum partnership][ref-7] · [Coherent partnership][ref-8] Lumentum also said in its fiscal 2026 fourth-quarter results that demand for ultra-high-power CPO lasers was increasing and that it had received an initial external-laser-source order. [Lumentum earnings][ref-9]
 
-Coherent's revenue also grew in the same period, supporting the case for strong company-wide and data-center demand, but its entire revenue increase cannot be attributed to CPO.[10] Likewise, FOCI's disclosed co-development work, ReLFACon connector, and expansion plans are useful qualification signals, not proof that large-scale CPO revenue and profit have already been realized.[11]
+Coherent's revenue also grew in the same period, supporting the case for strong company-wide and data-center demand, but its entire revenue increase cannot be attributed to CPO. [Coherent earnings][ref-10] Likewise, FOCI's disclosed co-development work, ReLFACon connector, and expansion plans are useful qualification signals, not proof that large-scale CPO revenue and profit have already been realized. [FOCI][ref-11]
 
 The commercial relationship matters as well. A direct supplier, development partner, manufacturing-services provider, and end user capture different economics and bear different risks.
 
@@ -146,46 +146,27 @@ For me, a list of concept stocks is not enough. I want to know whether a product
 
 ## Sources
 
-[1] NVIDIA Developer Blog, August 18, 2025.  
-*Scaling AI Factories With Co-Packaged Optics for Better Power Efficiency.*  
-https://developer.nvidia.com/blog/scaling-ai-factories-with-co-packaged-optics-for-better-power-efficiency/
 
-[2] NVIDIA Developer Blog, August 26, 2025.  
-*How Industry Collaboration Fosters NVIDIA Co-Packaged Optics.*  
-https://developer.nvidia.com/blog/how-industry-collaboration-fosters-nvidia-co-packaged-optics/
+- **NVIDIA Developer Blog, August 18, 2025** — [Scaling AI Factories With Co-Packaged Optics for Better Power Efficiency][ref-1]
+- **NVIDIA Developer Blog, August 26, 2025** — [How Industry Collaboration Fosters NVIDIA Co-Packaged Optics][ref-2]
+- **Broadcom** — [Broadcom Announces Third-Generation Co-Packaged Optics][ref-3]
+- **NVIDIA Newsroom, May 31, 2026** — [NVIDIA Vera Rubin Platform in Full Production to Power the Next Generation of Agentic AI Factories][ref-4]
+- **NVIDIA Investor Relations, 2025** — [NVIDIA Announces Spectrum-X Photonics Co-Packaged Optics Networking Switches][ref-5]
+- **Intel Newsroom** — [Intel Unveils Industry-Leading Glass Substrates to Meet Demand for More Powerful Compute][ref-6]
+- **Lumentum, 2026** — [NVIDIA Announces Strategic Partnership With Lumentum to Develop State-of-the-Art Optics Technology][ref-7]
+- **Coherent, 2026** — [NVIDIA and Coherent Announce Strategic Partnership][ref-8]
+- **Lumentum, 2026** — [Lumentum Announces Fourth-Quarter and Full Fiscal Year 2026 Results][ref-9]
+- **Coherent, 2026** — [Coherent Corp. Reports Fourth Quarter and Full Year Fiscal 2026 Results][ref-10]
+- **FOCI** — [Co-Packaged Optics and ReLFACon Technology Overview][ref-11]
 
-[3] Broadcom.  
-*Broadcom Announces Third-Generation Co-Packaged Optics.*  
-https://investors.broadcom.com/news-releases/news-release-details/broadcom-announces-third-generation-co-packaged-optics-cpo
-
-[4] NVIDIA Newsroom, May 31, 2026.  
-*NVIDIA Vera Rubin Platform in Full Production to Power the Next Generation of Agentic AI Factories.*  
-https://nvidianews.nvidia.com/news/vera-rubin-full-production-agentic-ai-factory
-
-[5] NVIDIA Investor Relations, 2025.  
-*NVIDIA Announces Spectrum-X Photonics Co-Packaged Optics Networking Switches.*  
-https://investor.nvidia.com/news/press-release-details/2025/NVIDIA-Announces-Spectrum-X-Photonics-Co-Packaged-Optics-Networking-Switches-to-Scale-AI-Factories-to-Millions-of-GPUs/default.aspx
-
-[6] Intel Newsroom.  
-*Intel Unveils Industry-Leading Glass Substrates to Meet Demand for More Powerful Compute.*  
-https://www.intel.com/content/www/us/en/newsroom/news/intel-unveils-industry-leading-glass-substrates.html
-
-[7] Lumentum, 2026.  
-*NVIDIA Announces Strategic Partnership With Lumentum to Develop State-of-the-Art Optics Technology.*  
-https://investor.lumentum.com/financial-news-releases/news-details/2026/NVIDIA-Announces-Strategic-Partnership-With-Lumentum-to-Develop-State-of-the-Art-Optics-Technology/default.aspx
-
-[8] Coherent, 2026.  
-*NVIDIA and Coherent Announce Strategic Partnership.*  
-https://www.coherent.com/news/press-releases/nvidia-and-coherent-announce-strategic-partnership
-
-[9] Lumentum, 2026.  
-*Lumentum Announces Fourth-Quarter and Full Fiscal Year 2026 Results.*  
-https://investor.lumentum.com/financial-news-releases/news-details/2026/Lumentum-Announces-Fourth-Quarter-and-Full-Fiscal-Year-2026-Results/default.aspx
-
-[10] Coherent, 2026.  
-*Coherent Corp. Reports Fourth Quarter and Full Year Fiscal 2026 Results.*  
-https://ir.coherent.com/news-releases/news-release-details/coherent-corp-reports-fourth-quarter-and-full-year-fiscal-2026
-
-[11] FOCI.  
-*Co-Packaged Optics and ReLFACon Technology Overview.*  
-https://www.foci.com.tw/zh-tw/article/22
+[ref-1]: https://developer.nvidia.com/blog/scaling-ai-factories-with-co-packaged-optics-for-better-power-efficiency/
+[ref-2]: https://developer.nvidia.com/blog/how-industry-collaboration-fosters-nvidia-co-packaged-optics/
+[ref-3]: https://investors.broadcom.com/news-releases/news-release-details/broadcom-announces-third-generation-co-packaged-optics-cpo
+[ref-4]: https://nvidianews.nvidia.com/news/vera-rubin-full-production-agentic-ai-factory
+[ref-5]: https://investor.nvidia.com/news/press-release-details/2025/NVIDIA-Announces-Spectrum-X-Photonics-Co-Packaged-Optics-Networking-Switches-to-Scale-AI-Factories-to-Millions-of-GPUs/default.aspx
+[ref-6]: https://www.intel.com/content/www/us/en/newsroom/news/intel-unveils-industry-leading-glass-substrates.html
+[ref-7]: https://investor.lumentum.com/financial-news-releases/news-details/2026/NVIDIA-Announces-Strategic-Partnership-With-Lumentum-to-Develop-State-of-the-Art-Optics-Technology/default.aspx
+[ref-8]: https://www.coherent.com/news/press-releases/nvidia-and-coherent-announce-strategic-partnership
+[ref-9]: https://investor.lumentum.com/financial-news-releases/news-details/2026/Lumentum-Announces-Fourth-Quarter-and-Full-Fiscal-Year-2026-Results/default.aspx
+[ref-10]: https://ir.coherent.com/news-releases/news-release-details/coherent-corp-reports-fourth-quarter-and-full-year-fiscal-2026
+[ref-11]: https://www.foci.com.tw/zh-tw/article/22

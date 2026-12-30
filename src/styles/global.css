@@ -365,6 +365,7 @@ svg {
 }
 
 .mobile-nav-panel a:hover,
+.mobile-nav-panel a[aria-current="page"],
 .mobile-nav-panel a:focus-visible {
   background: var(--accent-soft);
   color: var(--text);
@@ -870,6 +871,50 @@ p {
 
 .article-body > * + * {
   margin-top: 1.05em;
+}
+
+.article-body .market-chart,
+.article-body .weekly-scenarios details {
+  margin: 1.25rem 0;
+  padding: clamp(0.75rem, 3vw, 1.5rem);
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+}
+
+.market-chart :is(img, svg) {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-width: 640px;
+  margin: 1rem auto;
+}
+
+.market-chart small {
+  display: block;
+  line-height: 1.6;
+}
+
+.yield-legend {
+  display: flex;
+  justify-content: center;
+  gap: 1.5rem;
+  margin-top: 1rem;
+  font-size: 0.9rem;
+}
+
+.yield-legend span::before {
+  content: "";
+  display: inline-block;
+  width: 1.5em;
+  height: 3px;
+  margin-right: 0.5em;
+  vertical-align: middle;
+  background: var(--accent);
+}
+
+.yield-legend span:last-child::before {
+  background: #5fc5b9;
 }
 
 .article-body h2 {

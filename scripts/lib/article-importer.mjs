@@ -152,7 +152,7 @@ export function deriveDefaults(parsed, sourcePath, now = new Date()) {
   return {
     title,
     date: String(parsed.frontmatter.date || localDateString(now)).slice(0, 10),
-    type: "trend",
+    type: parsed.frontmatter.type === "weekly" ? "weekly" : "trend",
     summary,
     tags: suppliedTags.length > 0 ? suppliedTags : suggestTags({ title, summary, body: parsed.body, lang }),
     lang,
@@ -180,7 +180,7 @@ export function serializeArticle(metadata, body) {
   const fields = [
     `title: ${quoteYaml(metadata.title)}`,
     `date: ${metadata.date}`,
-    `type: "trend"`,
+    `type: ${quoteYaml(metadata.type === "weekly" ? "weekly" : "trend")}`,
     `summary: ${quoteYaml(metadata.summary)}`,
     `tags: [${tags}]`,
     `lang: ${quoteYaml(metadata.lang || "zh")}`,

@@ -1,5 +1,5 @@
 import { existsSync, readFileSync, readdirSync } from "node:fs";
-import { join } from "node:path";
+import { dirname, join } from "node:path";
 
 const articleSlug = "2026-10-16-us-taiwan-market-q4-outlook";
 const previousArticleSlugs = [
@@ -14,6 +14,8 @@ const requiredFiles = [
   "dist/about/index.html",
   "dist/en/about/index.html",
   "dist/trends/index.html",
+  "dist/weekly/index.html",
+  "dist/en/weekly/index.html",
   "dist/en/trends/index.html",
   `dist/trends/${articleSlug}/index.html`,
   `dist/en/trends/${articleSlug}/index.html`,
@@ -48,13 +50,14 @@ export function verifyGeneratedSite(rootDir) {
   const missing = requiredFiles.filter((file) => !exists(file));
   if (missing.length > 0) fail("required-files", `missing required files:\n${missing.join("\n")}`);
 
-  const chineseArticleFiles = filesUnder("src/content/trends")
+  const articleFiles = ["trends", "weekly"].flatMap((collection) => filesUnder(`src/content/${collection}`));
+  const chineseArticleFiles = articleFiles
     .filter((path) => path.endsWith(".md") && !path.split(/[\\/]/).includes("en"));
   for (const sourcePath of chineseArticleFiles) {
     const slug = sourcePath.split(/[\\/]/).at(-1).replace(/\.md$/, "");
     const html = read(`dist/trends/${slug}/index.html`);
     if (html === undefined) continue;
-    const hasEnglishSource = exists(`src/content/trends/en/${slug}.md`);
+    const hasEnglishSource = exists(join(dirname(sourcePath), "en", `${slug}.md`));
     const hasEnglishLink = html.includes(`/en/trends/${slug}/`);
     if (hasEnglishSource !== hasEnglishLink) {
       fail("language-switch", `${slug} translation source=${hasEnglishSource}, generated link=${hasEnglishLink}`);
@@ -72,7 +75,7 @@ export function verifyGeneratedSite(rootDir) {
   const baseLayout = read("src/layouts/BaseLayout.astro");
   const globalStyles = read("src/styles/global.css");
 
-  const trendSources = filesUnder("src/content/trends")
+  const trendSources = articleFiles
     .filter((path) => /\.mdx?$/.test(path))
     .map((path) => {
       const parts = path.split(/[\\/]/);
@@ -80,6 +83,7 @@ export function verifyGeneratedSite(rootDir) {
       const frontmatter = read(path)?.match(/^---\r?\n([\s\S]*?)\r?\n---/)?.[1];
       const date = frontmatter?.match(/^date:[ \t]*["']?([^"'\s]+)["']?[ \t]*$/m)?.[1];
       const language = frontmatter?.match(/^lang:[ \t]*["']?(zh|en)["']?[ \t]*$/m)?.[1] ?? "zh";
+      const weekly = parts.includes("weekly");
       const timestamp = Date.parse(date ?? "");
       if (!Number.isFinite(timestamp)) {
         fail("homepage-source-date", `missing or invalid date: ${path}`);
@@ -87,7 +91,7 @@ export function verifyGeneratedSite(rootDir) {
       }
       return {
         id: parts.includes("en") ? `en/${slug}` : slug,
-        slug, timestamp, language
+        slug, timestamp, language, weekly
       };
     })
     .filter(Boolean);
@@ -97,7 +101,7 @@ export function verifyGeneratedSite(rootDir) {
     if (!home.includes("ASTERWARD") || home.includes("SECURRENT")) fail(`homepage-${lang}-brand`, "brand is invalid");
     const featured = Array.from(home.matchAll(/<article class="hero-feature">([\s\S]*?)<\/article>/g));
     const previous = Array.from(home.matchAll(/<article class="feature-brief">([\s\S]*?)<\/article>/g));
-    const expected = trendSources.filter((entry) => entry.language === lang)
+    const expected = trendSources.filter((entry) => entry.language === lang && !entry.weekly)
       .sort((a, b) => b.timestamp - a.timestamp || a.id.localeCompare(b.id))
       .slice(0, 3);
     const expectedHeroCount = Math.min(expected.length, 1);
@@ -115,6 +119,24 @@ export function verifyGeneratedSite(rootDir) {
     });
     if (!home.includes('class="hero-intro"')) fail(`homepage-${lang}-intro`, "editorial hero introduction is missing");
     if (!home.includes("fonts.googleapis.com/css2?family=Noto+Sans+TC")) fail(`homepage-${lang}-font`, "Noto Sans TC link is missing");
+  }
+
+  for (const [lang, home, research] of [["zh", zhHome, zhResearch], ["en", enHome, enResearch]]) {
+    const prefix = lang === "en" ? "/en" : "";
+    const weeklyArchive = read(`dist${prefix}/weekly/index.html`);
+    const weeklyNotes = trendSources.filter((entry) => entry.language === lang && entry.weekly)
+      .sort((a, b) => b.timestamp - a.timestamp || a.id.localeCompare(b.id));
+    for (const { slug } of weeklyNotes) {
+      const link = `${prefix}/trends/${slug}/"`;
+      const article = read(`dist${prefix}/trends/${slug}/index.html`);
+      if (!weeklyArchive?.includes(link) || !article?.includes(`${prefix}/weekly/"`)) {
+        fail("weekly-archive", `missing archive or return link for ${slug} (${lang})`);
+      }
+      if (research?.includes(link)) fail("weekly-research", `${slug} appears in research (${lang})`);
+    }
+    if (weeklyNotes.length && !home?.includes(`${prefix}/trends/${weeklyNotes[0].slug}/"`)) {
+      fail("weekly-home", `latest weekly note is missing from the homepage (${lang})`);
+    }
   }
 
   if (globalStyles !== undefined) {

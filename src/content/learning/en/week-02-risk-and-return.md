@@ -21,11 +21,11 @@ Each ETF starts at 100. There are no distributions, deposits, or withdrawals dur
 | A | 100 | 130 | 91 | 125 | +25% | 30% |
 | B | 100 | 110 | 104.5 | 118 | +18% | 5% |
 
-For cumulative return, I divide by the starting value of 100. For drawdown, I divide by the peak before the drop. A's deepest decline is (130 − 91) ÷ 130 = 30%. B's is (110 − 104.5) ÷ 110 = 5%. If the exercise limits maximum drawdown to 15%, only B qualifies. A finishes higher, but an investor holding it through the period sees a steeper drop along the way.
+For cumulative return, I divide by the starting value of 100. For drawdown, I divide by the peak before the drop. A's deepest decline is (130 - 91) ÷ 130 = 30%. B's is (110 - 104.5) ÷ 110 = 5%. If the exercise limits maximum drawdown to 15%, only B qualifies. A finishes higher, but an investor holding it through the period sees a steeper drop along the way.
 
 ## Compounding matters when annualizing
 
-In another exercise, an investment falls from 100 to 64 over two years. Its cumulative return is −36%. To annualize it, I need an annual growth factor that compounds to 0.64 over two years. The square root is 0.8, which gives an annualized return of −20%.
+In another exercise, an investment falls from 100 to 64 over two years. Its cumulative return is -36%. To annualize it, I need an annual growth factor that compounds to 0.64 over two years. The square root is 0.8, which gives an annualized return of -20%.
 
 ## Financial terminology
 

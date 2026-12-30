@@ -25,7 +25,7 @@ The second is technical improvement within each product. To raise computing perf
 
 Manufacturing difficulty does not rise in a simple straight line. Large substrates can warp during heating, cooling, and processing. Alignment tolerances for traces and vias also become tighter. Poor flatness, dimensional instability, or inconsistent metallization can reduce yield, signal integrity, and long-term reliability.
 
-This is why research into new materials is not merely about producing more units. It is also preparation for the manufacturing requirements of the next generation of large, high-density packages. Intel's public glass-core program emphasizes lower warpage, dimensional stability, and denser interconnects. TSMC is addressing the same broader integration challenge through larger CoWoS formats, SoIC stacking, and co-packaged optics.[1][7]
+This is why research into new materials is not merely about producing more units. It is also preparation for the manufacturing requirements of the next generation of large, high-density packages. Intel's public glass-core program emphasizes lower warpage, dimensional stability, and denser interconnects. TSMC is addressing the same broader integration challenge through larger CoWoS formats, SoIC stacking, and co-packaged optics. [Intel][ref-1] · [TSMC][ref-7]
 
 ## Why Consider Glass?
 
@@ -41,17 +41,17 @@ Glass, however, introduces its own manufacturing problems:
 - cutting, handling, and inspecting large glass panels without cracks;
 - reaching acceptable yield and cost after meeting the performance target.
 
-Glass core substrates therefore should not be reduced to a story in which an old material fails and glass simply replaces it. A low raw-material price also does not guarantee a low finished-product cost. Customers ultimately compare performance, yield, reliability, and total process cost.[1][8]
+Glass core substrates therefore should not be reduced to a story in which an old material fails and glass simply replaces it. A low raw-material price also does not guarantee a low finished-product cost. Customers ultimately compare performance, yield, reliability, and total process cost. [Intel][ref-1] · [MKS/Atotech][ref-8]
 
 ### Similar Terms That Describe Different Things
 
-Several uses of the word “glass” need to be separated:
+Several uses of the word "glass" need to be separated:
 
 - **Glass-core substrate:** glass remains as the permanent supporting core inside the package substrate.
 - **Glass carrier:** glass temporarily supports dies during panel-level packaging and may be removed later.
 - **Glass fiber cloth:** a reinforcement used in organic substrates and copper-clad laminates; it is not a glass core.
 
-ABF is not another name for a glass core either. ABF is an insulating material used in build-up layers. Replacing the core with glass does not necessarily eliminate ABF or every organic material; the answer depends on the package structure.[9][10]
+ABF is not another name for a glass core either. ABF is an insulating material used in build-up layers. Replacing the core with glass does not necessarily eliminate ABF or every organic material; the answer depends on the package structure. [Ajinomoto Fine-Techno][ref-9] · [Intel Foundry][ref-10]
 
 This distinction matters when evaluating companies. Producing glass fiber cloth does not demonstrate glass-core capability. Expertise in large display-glass processing does not prove that a company has passed semiconductor customer qualification.
 
@@ -59,9 +59,9 @@ This distinction matters when evaluating companies. Producing glass fiber cloth 
 
 Glass is one possible response to the constraints of larger packages.
 
-Improved resins and new insulating films may extend existing process architectures. Asahi Kasei has developed a photosensitive polyimide film for panel-level packaging, targeting redistribution and multilayer insulating structures. At the time of the announcement, the material remained under customer evaluation.[3]
+Improved resins and new insulating films may extend existing process architectures. Asahi Kasei has developed a photosensitive polyimide film for panel-level packaging, targeting redistribution and multilayer insulating structures. At the time of the announcement, the material remained under customer evaluation. [Asahi Kasei][ref-3]
 
-Ceramics offer high rigidity, heat resistance, and dimensional stability. Kyocera has announced the commercialization of a multilayer ceramic core substrate intended to reduce warpage and support high-density routing in large packages.[4]
+Ceramics offer high rigidity, heat resistance, and dimensional stability. Kyocera has announced the commercialization of a multilayer ceramic core substrate intended to reduce warpage and support high-density routing in large packages. [Kyocera][ref-4]
 
 Panel-level packaging, 3D stacking, and co-packaged optics address manufacturing scale, vertical integration, and data transmission respectively. They may coexist with glass cores in the same system, or create competing implementation paths.
 
@@ -88,23 +88,23 @@ This is why companies such as Asahi Kasei, Kyocera, Corning, DNP, MKS/Atotech, a
 
 ### AUO and Corning: From Demonstration Toward Process Validation
 
-AUO and Corning have jointly demonstrated glass-core substrate technology. Corning supplies semiconductor-grade glass, while AUO contributes large-format glass processing, redistribution-layer, and metallization capabilities. AUO also says it is advancing through-glass-via formation, via metallization, and reliability validation.[5]
+AUO and Corning have jointly demonstrated glass-core substrate technology. Corning supplies semiconductor-grade glass, while AUO contributes large-format glass processing, redistribution-layer, and metallization capabilities. AUO also says it is advancing through-glass-via formation, via metallization, and reliability validation. [AUO][ref-5]
 
 This is more substantial than a conceptual proposal, but the available evidence mainly demonstrates joint development and exhibition capability. It does not yet establish high-volume orders. The next evidence should be customer samples, qualification, dedicated production capacity, and revenue.
 
 ### MKS/Atotech: Solving the Metallization Problem
 
-Atotech, a strategic brand of MKS, has introduced an integrated wet-metallization flow that addresses glass adhesion, electroless copper seeding, and through-glass-via filling. Its position in the chain is not glass production; it is enabling glass to enter a manufacturable circuit process.[8]
+Atotech, a strategic brand of MKS, has introduced an integrated wet-metallization flow that addresses glass adhesion, electroless copper seeding, and through-glass-via filling. Its position in the chain is not glass production; it is enabling glass to enter a manufacturable circuit process. [MKS/Atotech][ref-8]
 
 Process suppliers may benefit from pilot lines and capacity construction before the material itself reaches broad end-market adoption. Yet placement of equipment or chemistry in a pilot line still does not prove that end customers have committed to glass cores at scale. Customer count, recurring chemistry revenue, and the contribution to MKS's overall business remain important.
 
 ### Asahi Kasei and Kyocera: Extending Different Materials Routes
 
-Asahi Kasei's new photosensitive film remains under customer evaluation, placing it closer to the sample and qualification stage. Kyocera uses the language of commercialization for its multilayer ceramic core, but shipment scale and customer adoption still need to be confirmed separately.[3][4]
+Asahi Kasei's new photosensitive film remains under customer evaluation, placing it closer to the sample and qualification stage. Kyocera uses the language of commercialization for its multilayer ceramic core, but shipment scale and customer adoption still need to be confirmed separately. [Asahi Kasei][ref-3] · [Kyocera][ref-4]
 
 These cases are a reminder that the advanced-packaging materials opportunity is not limited to glass. Insulating films, ceramics, and process materials may gain demand from larger packages even if glass-core adoption takes longer than expected.
 
-## “Working on It” Is Not the Same as “Making Money From It”
+## "Working on It" Is Not the Same as "Making Money From It"
 
 Technology news often encourages investors to skip the middle of the process and count an R&D result as future earnings. Commercialization normally proceeds through several separate stages:
 
@@ -114,15 +114,15 @@ Each step carries different information.
 
 Joint development is not a purchase commitment. Equipment installed in a pilot line does not mean the end product has reached mass adoption. Building a supply system does not guarantee immediate capacity utilization.
 
-DNP's glass-core program illustrates the distinction. The company established a pilot line and planned sample shipments, with the goal of building a full mass-production structure in fiscal 2028. It also said the plan would be adjusted in line with customer and market developments.[2]
+DNP's glass-core program illustrates the distinction. The company established a pilot line and planned sample shipments, with the goal of building a full mass-production structure in fiscal 2028. It also said the plan would be adjusted in line with customer and market developments. [DNP][ref-2]
 
-Dongwoo Fine-Chem, a Sumitomo Chemical subsidiary, has signed a joint-venture agreement with Samsung Electro-Mechanics to establish a glass-core substrate company. The venture targets a supply system in the second half of fiscal 2027. This is closer to commercialization than an exhibition because the partners are committing capital and planning development, manufacturing, and sales. Public information still does not establish future utilization, customer allocation, or profitability.[6]
+Dongwoo Fine-Chem, a Sumitomo Chemical subsidiary, has signed a joint-venture agreement with Samsung Electro-Mechanics to establish a glass-core substrate company. The venture targets a supply system in the second half of fiscal 2027. This is closer to commercialization than an exhibition because the partners are committing capital and planning development, manufacturing, and sales. Public information still does not establish future utilization, customer allocation, or profitability. [Sumitomo Chemical][ref-6]
 
-The 2027–2028 period is therefore worth watching, but these dates first represent **supplier readiness**, not confirmed dates for broad customer adoption.
+The 2027-2028 period is therefore worth watching, but these dates first represent **supplier readiness**, not confirmed dates for broad customer adoption.
 
 ## How I Would Decide Whether a Company Truly Benefits
 
-I separate companies into three groups rather than placing all of them inside an “AI beneficiary” basket.
+I separate companies into three groups rather than placing all of them inside an "AI beneficiary" basket.
 
 ### Companies With Existing Related Revenue
 
@@ -153,9 +153,9 @@ For every company, I return to four questions:
 
 Taiwan Glass was one of my first questions because I wanted to know whether a traditional materials company could gain new demand from AI.
 
-Its glass-fiber cloth already serves electronic-material applications, but glass-fiber cloth and glass-core substrates are different products. The former may reinforce organic substrates or copper-clad laminates; the latter uses glass as the package substrate's core structure.[11]
+Its glass-fiber cloth already serves electronic-material applications, but glass-fiber cloth and glass-core substrates are different products. The former may reinforce organic substrates or copper-clad laminates; the latter uses glass as the package substrate's core structure. [Taiwan Glass][ref-11]
 
-Taiwan Glass can therefore be a starting point for broader materials research. It should not be classified as a glass-core beneficiary merely because both products contain the word “glass.” Evidence of a relevant product, customer qualification, or order would be required.
+Taiwan Glass can therefore be a starting point for broader materials research. It should not be classified as a glass-core beneficiary merely because both products contain the word "glass." Evidence of a relevant product, customer qualification, or order would be required.
 
 The better method is to identify the exact layer a company supplies, determine whether it is developing a new product, and then ask whether a customer is willing to pay for it.
 
@@ -196,39 +196,30 @@ News about new materials will probably continue to multiply. What I want to know
 
 The following sources establish the technology directions and commercialization milestones disclosed by the companies. Corporate announcements document what a company said or planned at the time; they do not independently prove future orders, adoption shares, or profitability.
 
-1. **Intel | Glass-core substrate characteristics and development direction**  
-   [Intel Unveils Industry-Leading Glass Substrates](https://www.intel.com/content/www/us/en/newsroom/news/intel-unveils-industry-leading-glass-substrates.html)
-
-2. **DNP | Pilot line, sampling, and mass-production plan**  
-   [DNP Establishes Pilot Line for TGV Glass Core Substrates](https://www.global.dnp/en/news/detail/2025/12/1216_20177773/)
-
-3. **Asahi Kasei | Photosensitive polyimide film for panel-level packaging**  
-   [Asahi Kasei Develops Photosensitive Polyimide Film](https://www.asahi-kasei.com/news/2026/e260521)
-
-4. **Kyocera | Multilayer ceramic core substrate for advanced AI packages**  
-   [Kyocera Commercializes Multilayer Ceramic Core Substrate](https://global.kyocera.com/newsroom/news/2026/001185.html)
-
-5. **AUO | Glass-core substrate demonstration with Corning**  
-   [AUO Showcases Glass Core Substrates Technologies](https://www.auo.com/en-global/New_Archive/detail/News_Archive_Product_20260831)
-
-6. **Sumitomo Chemical | Glass-core joint venture with Samsung Electro-Mechanics**  
-   [Sumitomo Chemical Subsidiary to Establish a Joint Venture with Samsung Electro-Mechanics](https://www.sumitomo-chem.co.jp/english/news/detail/20260702e_2.html)
-
-7. **TSMC | Larger CoWoS, SoIC, and COUPE technology direction**  
-   [TSMC 2026 North America Technology Symposium](https://pr.tsmc.com/english/news/3302)
-
-8. **MKS/Atotech | Integrated wet metallization for glass substrates**  
-   [Integrated Wet Metallization Process for Glass Substrates](https://www.atotech.com/mks-atotech-introduces-integrated-wet-metallization-process-for-glass-substrates/)
-
-9. **Ajinomoto Fine-Techno | ABF insulating-film applications**  
-   [Ajinomoto Build-up Film](https://www.aft-website.com/en/products/insulating_film-abf/)
-
-10. **Intel Foundry | Glass-core and organic-substrate solutions**  
-    [Glass Core Substrates Product Brief](https://www.intel.com/content/dam/www/central-libraries/us/en/documents/2024-08/foundry-glass-core-substrates-pb.pdf)
-
-11. **Taiwan Glass | Glass-fiber cloth and electronic-material applications**  
-    [Taiwan Glass Ind. Corp.](https://www.taiwanglass.com/)
+- **Intel** — [Intel Unveils Industry-Leading Glass Substrates][ref-1] (Glass-core substrate characteristics and development direction)
+- **DNP** — [DNP Establishes Pilot Line for TGV Glass Core Substrates][ref-2] (Pilot line, sampling, and mass-production plan)
+- **Asahi Kasei** — [Asahi Kasei Develops Photosensitive Polyimide Film][ref-3] (Photosensitive polyimide film for panel-level packaging)
+- **Kyocera** — [Kyocera Commercializes Multilayer Ceramic Core Substrate][ref-4] (Multilayer ceramic core substrate for advanced AI packages)
+- **AUO** — [AUO Showcases Glass Core Substrates Technologies][ref-5] (Glass-core substrate demonstration with Corning)
+- **Sumitomo Chemical** — [Sumitomo Chemical Subsidiary to Establish a Joint Venture with Samsung Electro-Mechanics][ref-6] (Glass-core joint venture with Samsung Electro-Mechanics)
+- **TSMC** — [TSMC 2026 North America Technology Symposium][ref-7] (Larger CoWoS, SoIC, and COUPE technology direction)
+- **MKS/Atotech** — [Integrated Wet Metallization Process for Glass Substrates][ref-8] (Integrated wet metallization for glass substrates)
+- **Ajinomoto Fine-Techno** — [Ajinomoto Build-up Film][ref-9] (ABF insulating-film applications)
+- **Intel Foundry** — [Glass Core Substrates Product Brief][ref-10] (Glass-core and organic-substrate solutions)
+- **Taiwan Glass** — [Taiwan Glass Ind. Corp.][ref-11] (Glass-fiber cloth and electronic-material applications)
 
 ---
 
 *This article reflects public information available through September 30, 2026. The companies are research cases. Announced technologies, targets, and schedules do not establish orders or guarantee future profit. This article is not investment advice.*
+
+[ref-1]: https://www.intel.com/content/www/us/en/newsroom/news/intel-unveils-industry-leading-glass-substrates.html
+[ref-2]: https://www.global.dnp/en/news/detail/2025/12/1216_20177773/
+[ref-3]: https://www.asahi-kasei.com/news/2026/e260521
+[ref-4]: https://global.kyocera.com/newsroom/news/2026/001185.html
+[ref-5]: https://www.auo.com/en-global/New_Archive/detail/News_Archive_Product_20260831
+[ref-6]: https://www.sumitomo-chem.co.jp/english/news/detail/20260702e_2.html
+[ref-7]: https://pr.tsmc.com/english/news/3302
+[ref-8]: https://www.atotech.com/mks-atotech-introduces-integrated-wet-metallization-process-for-glass-substrates/
+[ref-9]: https://www.aft-website.com/en/products/insulating_film-abf/
+[ref-10]: https://www.intel.com/content/dam/www/central-libraries/us/en/documents/2024-08/foundry-glass-core-substrates-pb.pdf
+[ref-11]: https://www.taiwanglass.com/
